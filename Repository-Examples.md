@@ -1,19 +1,19 @@
-**1- Nursima Çelik: **
+1- Nursima Çelik: 
 https://github.com/FastLED/FastLED
 
-**2- Onur Enginer: **
+2- Onur Enginer: 
 https://github.com/github/glb-director
 
-**3- Göksu Başer: **
+3- Göksu Başer: 
 https://github.com/googlesamples/google-signin-unity
 
-**4- Afra Akbaş: **
+4- Afra Akbaş: 
 https://github.com/hfawaz/ijcnn19attacks
 
-**5- Yasin Kaya: **
+5- Yasin Kaya: 
 https://github.com/Netflix/Hystrix
 
-**6- Ali Alperen Durak: **
+6- Ali Alperen Durak: 
 https://github.com/facebook/react
 
  
