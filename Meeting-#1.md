@@ -26,6 +26,7 @@
 * Afra Akbaş has been selected to take meeting notes.
 * Nursima Çelik has been selected to create/edit two wiki pages: meeting notes and README page.
 * Göksu Başer has been selected to open a Doodle survey to ensure meeting date is suitable to everyone.
+* Göksu Başer will also create a Slack group.
 * Yasin Kaya, Onur Enginer, and Oğuzhan Özboyacı have been selected to prepare a communication plan and put it on github.
 * Emre Yılmaz and Burak Berk Özer have been selected to customize issue labels.
 * Ali Alperen Durak has been selected to create favourite repositories page using the information he gets from group members.
