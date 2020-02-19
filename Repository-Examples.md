@@ -3,10 +3,8 @@
 
 FastLED is a fast, efficient, easy-to-use Arduino library for programming addressable LED strips and pixels.
 
-What I like about it:
+What I like about the repository:
 
-* It provides a straightforward API for programming LEDs by hiding LED specific details. This makes programming part easier.
-* It is comprehensive, that is, supports a lot of LED types that can be found around.
 * The project is well documented. There are tutorials with simple instructions and even a FAQ page to address some of the most encountered problems while using LEDs. 
 * Huge community support
 
