@@ -8,8 +8,6 @@
 ---
 
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
-<div class="paragraph"><p><br>
-<br></p></div>
 
 <p align="center">
 <b>Research</b>
@@ -18,8 +16,7 @@
 ***
 
 * [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
-<div class="paragraph"><p><br>
-<br></p></div>
+
 
 <p align="center">
 <b>Group Members</b>
