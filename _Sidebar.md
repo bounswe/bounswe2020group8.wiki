@@ -1,18 +1,24 @@
-**Project Plan**
+<p align="center">
+<b>Project Plan</b>
+</p>
 
 ***
 
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 
 
-**Research**
+<p align="center">
+<b>Research</b>
+</p>
 
 ***
 
 * [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
 
 
-**Group Members**
+<p align="center">
+<b>Group Members</b>
+</p>
 
 ***
 
