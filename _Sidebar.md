@@ -1,8 +1,11 @@
+<div class="paragraph"><p><br>
+<br></p></div>
+
 <p align="center">
 <b>Project Plan</b>
 </p>
 
-***
+---
 
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 
