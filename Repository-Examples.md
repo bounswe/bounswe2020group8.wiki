@@ -25,4 +25,8 @@ https://github.com/Netflix/Hystrix
 6- Ali Alperen Durak: 
 https://github.com/facebook/react
 
- 
+7- Emre Yılmaz: [Linux kernel](https://github.com/torvalds/linux)
+* Opensource is it!
+* It's the first repository. We can use github because of it in some way.
+* It's alive from the beginning of github and have many contributors.
+* When the project is developed, almost all devices we use are affected by it. Because they are using linux kernel. 
