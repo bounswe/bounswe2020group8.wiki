@@ -15,7 +15,10 @@ https://github.com/github/glb-director
 https://github.com/googlesamples/google-signin-unity
 
 4- Afra Akbaş: 
-https://github.com/hfawaz/ijcnn19attacks
+[Adversarial attacks on on deep learning](https://github.com/hfawaz/ijcnn19attacks)
+This repository is about a paper about Adversarial attacks on deep learning for time series classification. It contains special points of the paper.
+* It's the topic that I'm curious about it.
+* It is well-prepared, and contains pictures, descriptions.
 
 5- Yasin Kaya: 
 https://github.com/Netflix/Hystrix
