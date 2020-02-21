@@ -29,8 +29,8 @@
 
 # Action List
 
-| Action No  | Action Name | Responsible | Deadline |
-| ------------- | ------------- | ------------- | ------------- |
+|  Action No  |  Action Name |  Responsible |  Deadline |
+| :---------: | ------------ | -------------| --------- |
 | 1 | Deciding name of our project  | Everyone | Until consensus |
 | 2 | Photo uploading  | Everyone | 27.02.2020 |
 | 3 | Create appropriate issue labels  | Burak Berk Özer | 27.02.2020 |
