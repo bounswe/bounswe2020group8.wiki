@@ -19,7 +19,8 @@ https://github.com/googlesamples/google-signin-unity
 
 This repository is about a paper about Adversarial attacks on deep learning for time series classification. It contains special points of the paper.
 * It's the topic that I'm curious about it.
-* It is well-prepared, and contains pictures, descriptions.
+* Adversarial attacks is one of the popular topics in deep learning. It explains this phenomenon in detail and with codes.
+* It is well-prepared and contains pictures, descriptions.
 
 5- Yasin Kaya: 
 [Hystrix](https://github.com/Netflix/Hystrix)
