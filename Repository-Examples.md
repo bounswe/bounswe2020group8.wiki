@@ -15,14 +15,21 @@ https://github.com/github/glb-director
 https://github.com/googlesamples/google-signin-unity
 
 4- Afra Akbaş:  
-[Adversarial attacks on on deep learning](https://github.com/hfawaz/ijcnn19attacks)
+[Adversarial attacks on deep learning](https://github.com/hfawaz/ijcnn19attacks)
 
 This repository is about a paper about Adversarial attacks on deep learning for time series classification. It contains special points of the paper.
 * It's the topic that I'm curious about it.
 * It is well-prepared, and contains pictures, descriptions.
 
 5- Yasin Kaya: 
-https://github.com/Netflix/Hystrix
+[Hystrix](https://github.com/Netflix/Hystrix)
+
+Hystrix is a latency and fault tolerance library designed for distributed systems. It is developed by Netflix. Some cons of the repository:
+
+* In its home wiki page, it explains what Hystrix is and why it is needed. In addition to that, it explains how Hystrix is working with some flow charts and pictures. As a result, it convinces you to use Hystrix and it also convinces you that Hystrix is really working. 
+* It has tutorial pages for configuration and commands of Hystrix.
+* Repository includes two end-to-end examples that used Hystrix. Therefore, it makes you feel more comfortable to use Hystrix.
+ 
 
 6- Ali Alperen Durak: 
 https://github.com/facebook/react
