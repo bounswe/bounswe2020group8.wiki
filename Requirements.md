@@ -1,5 +1,9 @@
 # GLOSSARY
-
+Customer User:  
+Vendor User:  
+.  
+.  
+.  
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
 ### 1.1 USER REQUIREMENTS
