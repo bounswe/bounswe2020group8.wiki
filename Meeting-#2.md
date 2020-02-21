@@ -34,6 +34,8 @@
 | 1 | Deciding name of our project  | Everyone | Until consensus |
 | 2 | Photo uploading  | Everyone | 27.02.2020 |
 | 3 | Create appropriate issue labels  | Burak Berk Özer | 27.02.2020 |
-| 4 | Create meeting note page  | Afra Akbaş | 22.02.2020 |
+| 4 | Create meeting page  | Afra Akbaş | 22.02.2020 |
 | 5 | Create requirements page with baselines  | Göksu Başer | 22.02.2020 |
-| 6 | Meeting customer  | Everyone | TBA |
+| 6 | Determine the questions for customer  | Everyone | No time limit |
+| 7 | Create questions page  | TBA | Until customer meeting |
+| 8 | Meeting customer  | Everyone | TBA |
