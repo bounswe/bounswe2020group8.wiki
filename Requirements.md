@@ -154,17 +154,21 @@ Vendor User:
 
 <details>
 <summary> <b> 2.1 SECURITY & PRIVACY </b> </summary>
+
 * **2.1.1** User data shall be processed according to 'Law on the Protection of Personal Data (KVKK)'.
 * **2.1.2** Both vendors' and customers' passwords shall be stored with encryption in the database (preferred encryption will be selected with the customer of the product).
+
 </details>
 
 <details>
 <summary> <b> 2.2 ACCESSIBILITY </b> </summary>
+
 * **2.2.1** Product shall be accessible from both native Android and web platforms. Details will be added after the meeting with the customer of the product.
 </details>
 
 <details>
 <summary> <b> 2.3 AVAILABILITY </b> </summary>
+
 * **2.3.1** Product shall have at least %X uptime.
 * **2.3.2** In every month/week there should be maintenance lasting X hours.
 * **2.3.3** Product shall be working in English/Turkish/Both. Details will be added after the meeting with the customer of the product
@@ -172,11 +176,13 @@ Vendor User:
 
 <details>
 <summary> <b> 2.4 PERFORMANCE </b> </summary>
+
 * **2.4.1** The system shall respond to the user under X ms. Details will be added after the meeting with the customer of the product. 
 </details>
 
 <details>
 <summary> <b> 2.5 RELIABILITY </b> </summary>
+
 * **2.5.1** System should guarantee to work for at least X user, Y request at a time without crushing.
  </details>
 
