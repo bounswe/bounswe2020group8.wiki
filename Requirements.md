@@ -1,3 +1,4 @@
+
 # GLOSSARY
 Customer User:  
 Vendor User:  
@@ -6,7 +7,9 @@ Vendor User:
 .  
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
-### 1.1 USER REQUIREMENTS
+
+<details>
+<summary> <b>  1.1 USER REQUIREMENTS </b> </summary>
 
 #### 1.1.1 Customer User 
 * **1.1.1.1** (Searching(semantically, exactly)(in vendor and product pages))  
@@ -81,7 +84,10 @@ Vendor User:
 * **1.1.4.10** (Forgot password prosedure)
 * **1.1.4.11** (Buying products in cart or lists with credit-card, debit-card,... using saved cards or new cards)
 * **1.1.4.12** (Viewing comments/rates on products and vendors)
-### 1.2 SYSTEM REQUIREMENTS
+
+</details>
+<details>
+<summary> <b> 1.2 SYSTEM REQUIREMENTS </b> </summary>
 
 #### 1.2.1 Registeration and Login
 * **1.2.1.1** (Registration via e-mail and password or google account as customer, vendor, admin)
@@ -141,6 +147,8 @@ Vendor User:
 
 #### 1.2.12 Admin Permissions
 * **1.2.12.1** Admins shall be allowed to delete or suspend accounts violating [terms of use]((Insert terms and conditions page here?)).(Deletion or suspension of an account)
+
+</details>
 
 ## 2. NON-FUNCTIONAL REQUIREMENTS
 ### 2.1 SECURITY
