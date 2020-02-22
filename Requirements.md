@@ -101,11 +101,11 @@ Vendor User:
 
 #### 1.2.4 Purchase
 * **1.2.4.1** (Gift-card, discount-code,...)
-* **1.2.3.2** (purchase via Credit card, Debit-card, EFT,...)
-* **1.2.3.3** (Credit-card save)
-* **1.2.3.4** (New adress or saved adress and bill adress)
-* **1.2.3.5** (Safely purchase with SMS check)
-* **1.2.3.5** (Short product informations for last check)
+* **1.2.4.2** (purchase via Credit card, Debit-card, EFT,...)
+* **1.2.4.3** (Credit-card save)
+* **1.2.4.4** (New adress or saved adress and bill adress)
+* **1.2.4.5** (Safely purchase with SMS check)
+* **1.2.4.5** (Short product informations for last check)
 
 #### 1.2.5 Comment and Rate
 * **1.2.5.1** (Rate on vendor and bought products)
@@ -122,6 +122,7 @@ Vendor User:
 * **1.2.7.2** (any product can be transfered to cart from any list to be purchased)
 * **1.2.7.3** (Products can be added in lists and cart)
 * **1.2.7.4** (Setting a notification for amount or price)
+
 #### 1.2.8 Google Accounts and Maps Synchronization
 * **1.2.8.1** (Google account and Maps are sported)
 
@@ -141,4 +142,10 @@ Vendor User:
 #### 1.2.12 Admin Permissions
 * **1.2.12.1** (Deletion or suspension of an account)
 
-# 2. NON-FUNCTIONAL REQUIREMENTS
+## 2. NON-FUNCTIONAL REQUIREMENTS
+### 2.1 SECURITY
+### 2.2 ACCESSIBILITY
+### 2.3 AVAILABILITY
+### 2.4 PRIVACY
+### 2.5 PERFORMANCE
+### 2.6 RELIABILITY
