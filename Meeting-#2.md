@@ -36,6 +36,10 @@
 | 3 | Create appropriate issue labels  | Burak Berk Özer | 27.02.2020 |
 | 4 | Create meeting page  | Afra Akbaş | 22.02.2020 |
 | 5 | Create requirements page with baselines  | Göksu Başer | 22.02.2020 |
-| 6 | Determine the questions for customer  | Everyone | No time limit |
-| 7 | Create questions page  | TBA | Until customer meeting |
-| 8 | Meeting customer  | Everyone | TBA |
+| 6 | Write customer and vendor user requirements  | Emre Yılmaz, Alperen Durak | 25.02.2020 |
+| 7 | Write admin and guest user requirements  | Ömer Topuz, Oğuzhan Özboyacı | 25.02.2020 |
+| 8 | Write system requirements  | Yasin Kaya, Nursima Çelik, Onur Enginer  | 25.02.2020 |
+| 9 | Write non-functional requirements  | Burak Berk Özer, Afra Akbaş | 25.02.2020 |
+| 10 | Determine the questions for customer  | Everyone | No time limit |
+| 11 | Create questions page  | Ömer Topuz | Until customer meeting |
+| 12 | Meeting customer  | Everyone | TBA |
