@@ -151,9 +151,17 @@ Vendor User:
 </details>
 
 ## 2. NON-FUNCTIONAL REQUIREMENTS
-### 2.1 SECURITY
+### 2.1 SECURITY & PRIVACY
+* **2.1.1** User data shall be processed according to 'Law on the Protection of Personal Data (KVKK)'.
+* **2.1.2** Both vendors' and customers' passwords shall be stored with encryption in the database (preferred encryption will be selected with the customer of the product).
 ### 2.2 ACCESSIBILITY
+* **2.2.1** Product shall be accessible from both native Android and web platforms. Details will be added after the meeting with the customer of the product. 
 ### 2.3 AVAILABILITY
-### 2.4 PRIVACY
-### 2.5 PERFORMANCE
-### 2.6 RELIABILITY
+* **2.3.1** Product shall have at least %X uptime.
+* **2.3.2** In every month/week there should be maintenance lasting X hours.
+* **2.3.3** Product shall be working in English/Turkish/Both. Details will be added after the meeting with the customer of the product
+### 2.4 PERFORMANCE
+* **2.4.1** The system shall respond to the user under X ms. Details will be added after the meeting with the customer of the product. 
+### 2.5 RELIABILITY
+* **2.5.1** System should guarantee to work for at least X user, Y request at a time without crushing.
+ 
