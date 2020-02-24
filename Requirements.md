@@ -44,7 +44,7 @@
 * **1.1.1.3**  Lists should be private for each user.
 
 #### 1.1.7. Order
-* **1.1.1.1.** There shall be an order page for each customer.
+* **1.1.1.1.** Each user shall have an order page.
 * **1.1.1.2.** Customers shall be able to see their active orders as well as the delivered ones with the sufficient information about the orders (order date, product price, cargo information, delivery date, etc.).
 * **1.1.1.3.** Customers shall be able to cancel their active orders and return the delivered ones in order page.
 * **1.1.1.4.** Customers should be able to see the total amount of money they spent on the platform.
