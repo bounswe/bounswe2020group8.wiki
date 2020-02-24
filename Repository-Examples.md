@@ -69,3 +69,5 @@ It is a bot can be trained talk like you.
 * It is a real application.
 * You can easily use because it describes step by step how to teach your bot.
 * Project doesn't contain wiki page.
+
+_Oğuzhan Özboyacı_
