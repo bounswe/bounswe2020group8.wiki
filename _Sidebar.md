@@ -8,6 +8,7 @@
 ---
 
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
+* [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
 
 <p align="center">
 <b>Research</b>
