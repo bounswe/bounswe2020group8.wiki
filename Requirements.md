@@ -1,8 +1,11 @@
 
 # GLOSSARY
-Customer User:  
-Vendor User:  
-.  
+* Customer: A registered user who can search, buy, and comment on products. (?)
+* Vendor: In addition to customers' functionalities, vendors are able to sell products. (?)
+* Guest: A user who is using the platform but has not signed in yet. 
+* Semantic Search:
+* Active Order:
+.
 .  
 .  
 # REQUIREMENTS
@@ -10,6 +13,71 @@ Vendor User:
 
 <details>
 <summary> <b>  1.1 USER REQUIREMENTS </b> </summary>
+
+
+#### 1.1.1. Sign Up
+* **1.1.1.1.** Guests shall be able to sign up by specifying their e-mail address and choosing a password. If a guest wants to register as a vendor, they shall also provide the location of their store through Google Maps.
+* **1.1.1.2.** Guests should be able to sign up with their Google account.
+* **1.1.1.3.** User's e-mail address shall be verified. (TODO)
+
+#### 1.1.2. Sign In
+* **1.1.1.1.** Users shall be able to sign in with their e-mail and password.
+* **1.1.2.2.** Users should be able to sign in with their Google account.
+
+#### 1.1.3. Profile
+* **1.1.1.1.** Vendor users shall have a profile page.
+
+#### 1.1.4. Search
+* **1.1.1.1.** Users shall be able to search for products and vendors. Searching  process  should consider all the information available in product pages and vendor profiles.
+* **1.1.1.2.** Users should be able to do semantic search.
+* **1.1.1.3.** Users should be able to filter results (according to average  customer  review,  brand,  vendor, price  range, etc.).
+* **1.1.1.4.** Users should be able to sort results (according to bestsellers,  newest  arrivals,  price,  average  customer  review, number of comments, rating, etc.).
+
+#### 1.1.5. Shopping Cart
+* **1.1.1.1.** Customer users shall be able to add products to their shopping cart.
+
+#### 1.1.6. Lists
+* **1.1.1.1**  Customer  users  shall  be  able  to  create,  name,  edit,  and  delete  lists.
+* **1.1.1.2**  Customers shall be able to add products to their lists.
+* **1.1.1.3**  Lists should be private for each user.
+
+#### 1.1.7. Order
+* **1.1.1.1.** There shall be an order page for each customer.
+* **1.1.1.2.** Customers shall be able to see their active orders as well as the delivered ones with the sufficient information about the orders (order date, product price, cargo information, delivery date, etc.).
+* **1.1.1.3.** Customers shall be able to cancel their active orders and return the delivered ones in order page.
+* **1.1.1.4.** Customers should be able to see the total amount of money they spent on the platform.
+* **1.1.1.5.** Vendor users shall be able to cancel an order during the order processing stage.
+
+#### 1.1.8. Products
+* **1.1.1.1.** Customers shall be able to comment on products.
+* **1.1.1.2.** Customers shall be able to rate products.
+* **1.1.1.3.** Users shall be able to view user comments about products.
+* **1.1.1.4.** Users shall be able to view rating of products.
+* **1.1.1.5.** Users shall be able to view price of products.
+* **1.1.1.6.** The same product shall be able to be sold by different vendors.
+* **1.1.1.7.** The products that is sold by different vendors shall have different product data (product  page,  comments,  and  ratings).
+
+#### 1.1.9. Notifications
+* **1.1.1.1.** Customer users shall be able to choose to get notifications for price changes.
+* **1.1.1.2.** Customer users shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
+
+#### 1.1.10. Recommendations
+* **1.1.1.1.** Customer users shall be able to view recommended products based on their activity.
+
+#### 1.1.11. Communication
+* **1.1.1.1.** Vendor users and admins shall be able to communicate with each other about a certain product or order.
+* **1.1.1.3.** Customer users and vendor users shall be able to message each other.
+
+#### 1.1.12. Admin Panel
+
+
+
+
+
+
+
+
+
 
 #### 1.1.1 Customer User 
 * **1.1.1.1** (Searching(semantically, exactly)(in vendor and product pages))  
