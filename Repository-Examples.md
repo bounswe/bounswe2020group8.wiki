@@ -1,5 +1,8 @@
-1- Nursima Çelik: 
-[FastLED Animation Library]( https://github.com/FastLED/FastLED)
+SOME INTRO TEXT
+
+***
+
+1- [FastLED Animation Library]( https://github.com/FastLED/FastLED)
 
 FastLED is a fast, efficient, easy-to-use Arduino library for programming addressable LED strips and pixels.
 
@@ -8,35 +11,52 @@ What I like about the repository:
 * The project is well documented. There are tutorials with simple instructions and even a FAQ page to address some of the most encountered problems while using LEDs. 
 * Huge community support
 
-2- Onur Enginer: 
-https://github.com/github/glb-director
+_Nursima ÇELİK_
 
-3- Göksu Başer: 
-https://github.com/googlesamples/google-signin-unity
+***
 
-4- Afra Akbaş:  
-[Adversarial attacks on deep learning](https://github.com/hfawaz/ijcnn19attacks)
+2- [Glb Director](https://github.com/github/glb-director)
+
+_Onur Enginer_
+
+***
+
+3- [Google Sign In Unity](https://github.com/googlesamples/google-signin-unity)
+
+_Göksu Başer_
+
+***
+
+4- [Adversarial attacks on deep learning](https://github.com/hfawaz/ijcnn19attacks)
 
 This repository is about a paper about Adversarial attacks on deep learning for time series classification. It contains special points of the paper.
 * It's the topic that I'm curious about it.
 * Adversarial attacks is one of the popular topics in deep learning. It explains this phenomenon in detail and with codes.
 * It is well-prepared and contains pictures, descriptions.
 
-5- Yasin Kaya: 
-[Hystrix](https://github.com/Netflix/Hystrix)
+_Afra Akbaş_
+
+***
+
+5- [Hystrix](https://github.com/Netflix/Hystrix)
 
 Hystrix is a latency and fault tolerance library designed for distributed systems. It is developed by Netflix. Some cons of the repository:
 
 * In its home wiki page, it explains what Hystrix is and why it is needed. In addition to that, it explains how Hystrix is working with some flow charts and pictures. As a result, it convinces you to use Hystrix and it also convinces you that Hystrix is really working. 
 * It has tutorial pages for configuration and commands of Hystrix.
 * Repository includes two end-to-end examples that used Hystrix. Therefore, it makes you feel more comfortable to use Hystrix.
- 
+
+_Yasin Kaya_
+
+***
 
 6- Ali Alperen Durak: 
 https://github.com/facebook/react
 
-7- Emre Yılmaz: [Linux kernel](https://github.com/torvalds/linux)
+7- [Linux kernel](https://github.com/torvalds/linux)
 * Opensource is it!
 * It's the first repository. We can use github because of it in some way.
 * It's alive from the beginning of github and have many contributors.
-* When the project is developed, almost all devices we use are affected by it. Because they are using linux kernel. 
+* When the project is developed, almost all devices we use are affected by it. Because they are using linux kernel.
+
+_Emre Yılmaz_
