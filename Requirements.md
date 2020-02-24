@@ -5,6 +5,7 @@
 * Guest: A user who is using the platform but has not signed in yet. 
 * Semantic Search:
 * Active Order:
+* Password:
 .
 .  
 .  
@@ -18,7 +19,6 @@
 #### 1.1.1. Sign Up
 * **1.1.1.1.** Guests shall be able to sign up by specifying their e-mail address and choosing a password. If a guest wants to register as a vendor, they shall also provide the location of their store through Google Maps.
 * **1.1.1.2.** Guests should be able to sign up with their Google account.
-* **1.1.1.3.** User's e-mail address shall be verified. (TODO)
 
 #### 1.1.2. Sign In
 * **1.1.1.1.** Users shall be able to sign in with their e-mail and password.
