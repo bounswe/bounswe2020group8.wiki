@@ -60,3 +60,12 @@ https://github.com/facebook/react
 * When the project is developed, almost all devices we use are affected by it. Because they are using linux kernel.
 
 _Emre Yılmaz_
+
+***
+
+8- [Facebook Massenger Bot](https://github.com/adeshpande3/Facebook-Messenger-Bot/blob/master/Word2Vec.py)
+It is a bot can be trained talk like you.
+* Every step of installation and the usage of the application is described in readme page.
+* It is a real application.
+* You can easily use because it describes step by step how to teach your bot.
+* Project doesn't contain wiki page.
