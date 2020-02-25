@@ -3,14 +3,16 @@
     Location: BM Lounge
 
 # Attendees
-1. Göksu Başer
-2. Nursima Çelik
-3. Afra Akbaş
-4. Onur Enginer
-5. Yasin Kaya
-6. Ali Alperen Durak
-7. Oğuzhan Özboyacı
-8. Abdurrahman Emre Yılmaz
+- [x] Yasin Kaya
+- [x] Göksu Başer
+- [ ] Burak Berk Özer
+- [x] Oğuzhan Özboyacı
+- [x] Onur Enginer
+- [x] Afra Akbaş
+- [x] Nursima Çelik
+- [x] Ali Alperen Durak
+- [x] Emre Yılmaz
+- [ ] Ömer Topuz 
 
 # Agenda
 * Introduce ourselves.
@@ -23,13 +25,16 @@
 * Communication platform is decided to be Slack.
 
 # Action List
-* Afra Akbaş has been selected to take meeting notes.
-* Nursima Çelik has been selected to create/edit two wiki pages: meeting notes and README page.
-* Göksu Başer has been selected to open a Doodle survey to ensure meeting date is suitable to everyone.
-* Göksu Başer will also create a Slack group.
-* Yasin Kaya, Onur Enginer, and Oğuzhan Özboyacı have been selected to prepare a communication plan and put it on github.
-* Emre Yılmaz and Burak Berk Özer have been selected to customize issue labels.
-* Ali Alperen Durak has been selected to create favourite repositories page using the information he gets from group members.
-* Everyone will decide a repository that they like and send it to Ali Alperen Durak.
-* Everyone will study git and share useful resources with the rest of the group.
-* Everyone will create a page where they introduce themselves.
+
+|  Action No  |  Action Name |  Responsible |  Deadline | Completion Time |
+| :---------: | ------------ | ------------ | --------- | :-------------: |
+| 1 | Taking meeting notes  | Afra Akbaş | During meeting | End of meeting |
+| 2 | Creation of meeting page and ReadMe page  | Nursima Çelik | 19.02.2020 23.59 | - |
+| 3 | Create a doodle survey | Göksu Başer | 19.02.2020 23.59 |  |
+| 4 | Create a slack group | Göksu Başer | 22.02.2020 |
+| 5 | Prepare a communication plan | Yasin Kaya, Onur Enginer, Oğuzhan Özboyacı | 19.02.2020 23.59 |  |
+| 6 | Customize issue labels | Emre Yılmaz, Burak Berk Özer | 19.02.2020 23.59 |  |
+| 7 | Create favorite repositories page  | Ali Alperen Durak | 19.02.2020 23.59 |  |
+| 8 | Send favorite repository to Ali Alperen Durak  | Everyone | 19.02.2020 23.59 |  |
+| 9 | Studying git and share useful resources  | Everyone | 19.02.2020 23.59 |  |
+| 10 | Create a personal wiki page  | Everyone | 19.02.2020 23.59 |  |
