@@ -2,7 +2,7 @@
 <br></p></div>
 
 <p align="center">
-<b>Project Plan</b>
+💻<b>Project Plan</b>
 </p>
 
 ---
@@ -20,7 +20,7 @@
 
 
 <p align="center">
-<b>Group Members</b>
+☎<b>Group Members</b>
 </p>
 
 ***
@@ -38,7 +38,7 @@
 ***
 
 <p align="center">
-<b>Meeting Notes</b>
+📃<b>Meeting Notes</b>
 </p>
 
 * [Meeting #1 (14.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%231)
