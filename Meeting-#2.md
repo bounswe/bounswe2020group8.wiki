@@ -3,13 +3,16 @@
     Location: BM Lounge
 
 # Attendees
-- [ ] Yasin Kaya
-- [ ] Göksu Başer
-- [ ] Burak Berk Özer
-- [ ] Oğuzhan Özboyacı
-- [ ] Onur Enginer
-- [ ] Afra Akbaş
-- [ ] Nursima Çelik
+- [x] Yasin Kaya
+- [x] Göksu Başer
+- [x] Burak Berk Özer
+- [x] Oğuzhan Özboyacı
+- [x] Onur Enginer
+- [x] Afra Akbaş
+- [x] Nursima Çelik
+- [ ] Ali Alperen Durak
+- [ ] Emre Yılmaz
+- [ ] Ömer Topuz 
 
 
 # Agenda
