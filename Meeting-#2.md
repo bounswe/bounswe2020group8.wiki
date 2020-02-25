@@ -3,13 +3,14 @@
     Location: BM Lounge
 
 # Attendees
-1. Yasin Kaya
-2. Göksu Başer
-3. Burak Berk Özer
-4. Oğuzhan Özboyacı
-5. Onur Enginer
-6. Afra Akbaş
-7. Nursima Çelik
+- [ ] Yasin Kaya
+- [ ] Göksu Başer
+- [ ] Burak Berk Özer
+- [ ] Oğuzhan Özboyacı
+- [ ] Onur Enginer
+- [ ] Afra Akbaş
+- [ ] Nursima Çelik
+
 
 # Agenda
 * Discussion about last week's event.
@@ -21,25 +22,25 @@
 
 # Meeting Notes
 * We went over what we did last week. We decided to make some enhancements on the wiki page and our favorite repo page.
-* We discussed our open issues and created some new labels that match with them.
+* We discussed our open issues and created some new labels that match with them. High-medium-low priority, status in progress-on hold-review needed are labels that we decide. 
 * We decided to upload a photo of ours on the wiki page.
-* We opened an issue for name recommendations.
+* We opened an issue for [name recommendations](https://github.com/bounswe/bounswe2020group8/issues/17).
 * Which requirements should be consider was argued.
 * Questions that will ask the customer were determined.
 
 # Action List
 
-|  Action No  |  Action Name |  Responsible |  Deadline |
-| :---------: | ------------ | -------------| --------- |
-| 1 | Deciding name of our project  | Everyone | Until consensus |
-| 2 | Photo uploading  | Everyone | 27.02.2020 |
-| 3 | Create appropriate issue labels  | Burak Berk Özer | 27.02.2020 |
-| 4 | Create meeting page  | Afra Akbaş | 22.02.2020 |
-| 5 | Create requirements page with baselines  | Göksu Başer | 22.02.2020 |
-| 6 | Write customer and vendor user requirements  | Emre Yılmaz, Alperen Durak | 25.02.2020 |
-| 7 | Write admin and guest user requirements  | Ömer Topuz, Oğuzhan Özboyacı | 25.02.2020 |
-| 8 | Write system requirements  | Yasin Kaya, Nursima Çelik, Onur Enginer  | 25.02.2020 |
-| 9 | Write non-functional requirements  | Burak Berk Özer, Afra Akbaş | 25.02.2020 |
-| 10 | Determine the questions for customer  | Everyone | No time limit |
+|  Action No  |  Action Name |  Responsible |  Deadline |  Completion Time  |
+| :---------: | ------------ | ------------ | :-------: |  :--------------:  |
+| 1 | Deciding name of our project  | Everyone | Until consensus | - |
+| 2 | Photo uploading  | Everyone | 27.02.2020 23.59 | - |
+| 3 | Create appropriate issue labels  | Burak Berk Özer | No time limit | - |
+| 4 | Create meeting page  | Afra Akbaş | 22.02.2020 23.59 |  22.02.2020 11.50 |
+| 5 | Create requirements page with baselines  | Göksu Başer | 22.02.2020 12.00 | 21.02.2020 23.00 |
+| 6 | Write customer and vendor user requirements  | Emre Yılmaz, Alperen Durak | 25.02.2020 |  |
+| 7 | Write admin and guest user requirements  | Ömer Topuz, Oğuzhan Özboyacı | 25.02.2020 |  |
+| 8 | Write system requirements  | Yasin Kaya, Nursima Çelik, Onur Enginer  | 25.02.2020 |  |
+| 9 | Write non-functional requirements  | Burak Berk Özer, Afra Akbaş | 25.02.2020 23.59 |  | 
+| 10 | Determine the questions for customer  | Everyone | No time limit | - |
 | 11 | Create questions page  | Ömer Topuz | Until customer meeting |
 | 12 | Meeting customer  | Everyone | TBA |
