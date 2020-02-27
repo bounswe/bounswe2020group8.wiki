@@ -11,7 +11,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
 
 <p align="center">
-<b>Research</b>
+🔍<b>Research</b>
 </p>
 
 ***
