@@ -11,6 +11,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
 
 
+
 <p align="center">
 🔍<b>Research</b>
 </p>
@@ -18,6 +19,7 @@
 ---
 
 * [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
+
 
 
 <p align="center">
@@ -35,6 +37,7 @@
 * [Oğuzhan Özboyacı](https://github.com/bounswe/bounswe2020group8/wiki/O%C4%9Fuzhan-%C3%96ZBOYACI)
 * [Onur Enginer](https://github.com/bounswe/bounswe2020group8/wiki/Onur-Enginer)
 * [Yasin Kaya](https://github.com/bounswe/bounswe2020group8/wiki/Yasin-Kaya)
+
 
 
 <p align="center">
