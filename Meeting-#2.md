@@ -25,11 +25,11 @@
 
 # Meeting Notes
 * We went over what we did last week. We decided to make some enhancements on the wiki page and our favorite repo page.
-* We discussed our open issues and created some new labels that match with them. High-medium-low priority, status in progress-on hold-review needed are labels that we decide. 
+* We discussed our open issues and [created some new labels](https://github.com/bounswe/bounswe2020group8/issues/15) that match with them. High-medium-low priority, status in progress-on hold-review needed are labels that we decide. 
 * We decided to upload a photo of ours on the wiki page.
 * We opened an issue for [name recommendations](https://github.com/bounswe/bounswe2020group8/issues/17).
 * Which requirements should be consider was argued.
-* Questions that will ask the customer were determined.
+* [Questions](https://github.com/bounswe/bounswe2020group8/issues/19) that will ask the customer were determined.
 
 # Action List
 
@@ -43,7 +43,7 @@
 | 6 | Write customer and vendor user requirements  | Emre Yılmaz, Alperen Durak | 25.02.2020 |  |
 | 7 | Write admin and guest user requirements  | Ömer Topuz, Oğuzhan Özboyacı | 25.02.2020 |  |
 | 8 | Write system requirements  | Yasin Kaya, Nursima Çelik, Onur Enginer  | 25.02.2020 |  |
-| 9 | Write non-functional requirements  | Burak Berk Özer, Afra Akbaş | 25.02.2020 23.59 |  | 
+| 9 | Write non-functional requirements  | Burak Berk Özer, Afra Akbaş | 25.02.2020 23.59 | 23.02.2020 23.00 | 
 | 10 | Determine the questions for customer  | Everyone | No time limit | - |
 | 11 | Create questions page  | Ömer Topuz | Until customer meeting |
 | 12 | Meeting customer  | Everyone | TBA |
