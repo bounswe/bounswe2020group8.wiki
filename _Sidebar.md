@@ -47,4 +47,4 @@
 
 * [Meeting #1 (14.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%231)
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%232)
-* [Meeting #3 (23.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%233)
+* [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%233)
