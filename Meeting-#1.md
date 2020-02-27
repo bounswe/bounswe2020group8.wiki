@@ -30,11 +30,11 @@
 | :---------: | ------------ | ------------ | --------- | :-------------: |
 | 1 | Taking meeting notes  | Afra Akbaş | During meeting | End of meeting |
 | 2 | Creation of meeting page and ReadMe page  | Nursima Çelik | 19.02.2020 23.59 | - |
-| 3 | Create a doodle survey | Göksu Başer | 19.02.2020 23.59 |  |
-| 4 | Create a slack group | Göksu Başer | 22.02.2020 |
+| 3 | Create a doodle survey | Göksu Başer | 19.02.2020 23.59 | 14.02.2020 20.00 |
+| 4 | Create a slack group | Göksu Başer | 22.02.2020 | 15.02.2020 18.30 |
 | 5 | Prepare a communication plan | Yasin Kaya, Onur Enginer, Oğuzhan Özboyacı | 19.02.2020 23.59 |  |
 | 6 | Customize issue labels | Emre Yılmaz, Burak Berk Özer | 19.02.2020 23.59 |  |
-| 7 | Create favorite repositories page  | Ali Alperen Durak | 19.02.2020 23.59 |  |
-| 8 | Send favorite repository to Ali Alperen Durak  | Everyone | 19.02.2020 23.59 |  |
-| 9 | Studying git and share useful resources  | Everyone | 19.02.2020 23.59 |  |
+| 7 | Send favorite repository to Ali Alperen Durak  | Everyone | 18.02.2020 23.59 | 18.02.2020 12.00 |
+| 8 | Create favorite repositories page  | Ali Alperen Durak | 19.02.2020 23.59 |  |
+| 9 | Studying git and share useful resources  | Everyone | No time limit | - |
 | 10 | Create a personal wiki page  | Everyone | 19.02.2020 23.59 |  |
