@@ -5,25 +5,23 @@
 💻<b>Project Plan</b>
 </p>
 
----
-
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
+
+---
 
 <p align="center">
 🔍<b>Research</b>
 </p>
 
-***
 
 * [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
 
+---
 
 <p align="center">
 ☎<b>Group Members</b>
 </p>
-
-***
 
 * [Afra Akbaş](https://github.com/bounswe/bounswe2020group8/wiki/Afra-Akba%C5%9F)
 * Ali Alperen Durak
@@ -35,7 +33,7 @@
 * [Onur Enginer](https://github.com/bounswe/bounswe2020group8/wiki/Onur-Enginer)
 * [Yasin Kaya](https://github.com/bounswe/bounswe2020group8/wiki/Yasin-Kaya)
 
-***
+---
 
 <p align="center">
 📃<b>Meeting Notes</b>
