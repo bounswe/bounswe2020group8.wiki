@@ -1,4 +1,5 @@
-SOME INTRO TEXT
+Here our repository examples! Everyone selected a different repo according to their interests and explained why it is his/her favorite repo.
+
 
 ***
 
@@ -29,10 +30,11 @@ _Göksu Başer_
 
 4- [Adversarial attacks on deep learning](https://github.com/hfawaz/ijcnn19attacks)
 
-This repository is about a paper about Adversarial attacks on deep learning for time series classification. It contains special points of the paper.
-* It's the topic that I'm curious about it.
-* Adversarial attacks is one of the popular topics in deep learning. It explains this phenomenon in detail and with codes.
-* It is well-prepared and contains pictures, descriptions.
+This repository is about a paper about Adversarial attacks on deep learning for time series classification. It is a pretty brand-new topic in this area, and this article explains this topic so clear. 
+It contains a general point of view for beginners.
+It's the topic that I'm curious about it.
+Adversarial attacks are interesting topics in deep learning. Therefore, a clear text provides a better understanding. In this repo, this phenomenon is illustrated in detail and with codes.
+It is well-prepared and contains pictures, descriptions.
 
 _Afra Akbaş_
 
