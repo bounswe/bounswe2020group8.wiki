@@ -36,7 +36,7 @@ Attendees
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
 | 1 | The suggestion about our projects | Everyone | 28.02.2020 23.59 | 28.02.2020 23.59 |
-| 2 | Creating doodle for name | Göksu Başer | 29.02.2020 10.00 | |
+| 2 | Creating doodle for name | Göksu Başer | 29.02.2020 10.00 | 28.02.2020 23.33 |
 | 3 | Completing the repo page | Everyone | 1.03.2020 23.59 |  |
 | 4 | Specifying our personal page | Everyone | 1.03.2020 23.59 |  |
 | 5 | Review of the user requirements | Emre Yılmaz | 1.03.2020 23.59 | |
