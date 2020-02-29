@@ -183,7 +183,8 @@
 </details>
 
 <details>
-<summary> <b> 2.6 STANDARTS </b> </summary>
+<summary> <b> 2.6 ANNOTATIONS </b> </summary>
 
 * **2.6.1** System shall follow the standards introduced by the World Wide Web Consortium (W3C).
+* **2.6.2** Platform should support the W3C Activity Streams protocol.
  </details>
