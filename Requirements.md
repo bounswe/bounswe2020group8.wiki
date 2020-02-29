@@ -163,6 +163,7 @@
 * **2.3.1** Product shall be accessible from any Android device that has Android 6.0+.
 * **2.3.2** Product shall support Google Chrome 70+, Safari 10+, Firefox 60+.
 
+</details>
 
 <details>
 <summary> <b> 2.4 AVAILABILITY </b> </summary>
