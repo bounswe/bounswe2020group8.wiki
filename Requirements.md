@@ -140,38 +140,49 @@
 ## 2. NON-FUNCTIONAL REQUIREMENTS
 
 <details>
-<summary> <b> 2.1 SECURITY & PRIVACY </b> </summary>
+<summary> <b> 2.1 SECURITY </b> </summary>
 
-* **2.1.1** User data shall be processed according to 'Law on the Protection of Personal Data (KVKK)'.
-* **2.1.2** Each user should have a password that contains numbers or characters between 6 and 20; must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
-* **2.1.3** Both vendors' and customers' passwords shall be stored with encryption in the database (preferred encryption will be selected with the customer of the product).
-* **2.1.4** The system should send an information message to the user after 5 unsuccessful login attempts.(?)
+* **2.1.1** Each user should have a password that contains numbers or characters between 6 and 20; must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
+* **2.1.2** Both vendors' and customers' passwords shall be stored with encryption in the database using SHA-256. 
+* **2.1.3** The system should send an information message to the user after 5 unsuccessful login attempts.
+* **2.1.4** The system shall give a warning when the user tries to signup with a weak password.
 
 </details>
 
 <details>
-<summary> <b> 2.2 ACCESSIBILITY </b> </summary>
+<summary> <b> 2.2 PRIVACY </b> </summary>
 
-* **2.2.1** Product shall be accessible from both native Android and web platforms. Details will be added after the meeting with the customer of the product.
+* **2.2.1** User data shall be processed according to KVKK and GDPR.
+* **2.2.1** To store the location of the user, the system shall take consent from the user.
+</details>
+
+
+<details>
+<summary> <b> 2.3 ACCESSIBILITY </b> </summary>
+
+* **2.3.1** Product shall be accessible from any Android device that has Android 6.0+.
+* **2.3.2** Product shall support Google Chrome 70+, Safari 10+, Firefox 60+.
+
+
+<details>
+<summary> <b> 2.4 AVAILABILITY </b> </summary>
+
+* **2.4.1** Product shall have at least %99 uptime.
+* **2.4.2** In every month there shall be maintenance lasting 2 hours.
+* **2.4.3** Product shall be available in both English and Turkish.
+
 </details>
 
 <details>
-<summary> <b> 2.3 AVAILABILITY </b> </summary>
+<summary> <b> 2.5 PERFORMANCE </b> </summary>
 
-* **2.3.1** Product shall have at least %X uptime.
-* **2.3.2** In every month/week there should be maintenance lasting X hours.
-* **2.3.3** Product shall be working in English/Turkish/Both. Details will be added after the meeting with the customer of the product
+* **2.5.1** System shall respond to any user under 3 seconds. 
+* **2.5.2** System should guarantee to work for at least 10000 users simultaneously, without crushing.
+
 </details>
 
 <details>
-<summary> <b> 2.4 PERFORMANCE </b> </summary>
+<summary> <b> 2.6 STANDARTS </b> </summary>
 
-* **2.4.1** The system shall respond to the user under X ms. Details will be added after the meeting with the customer of the product. 
-</details>
-
-<details>
-<summary> <b> 2.5 RELIABILITY </b> </summary>
-
-* **2.5.1** System should guarantee to work for at least X user, Y request at a time without crushing.
+* **2.6.1** System shall follow the standards introduced by the World Wide Web Consortium (W3C).
  </details>
-
