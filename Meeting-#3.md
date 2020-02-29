@@ -25,7 +25,7 @@ Attendees
 # Meeting Notes
 
 * The deadline for the project name is set.
-* Creating a Doodle to vote for names.
+* Creating a [Doodle](https://doodle.com/poll/b3iw8fzyr9pd8e27) to vote for names.
 * The deadlines of old tasks are set. For example, completing the requirements page and explaining repositories.
 * According to feedbacks, we decided to make some updates and enhancements on meeting notes and our wiki page.
 * We split the tasks of the new assignment. The six of us will create 3 scenarios. After that, we create mock-ups for them.
