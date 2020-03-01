@@ -92,7 +92,7 @@
 * **1.2.3.3** System shall allow sorting of search results by their selling numbers, date of release, price, amount of user interaction and average rating.
 * **1.2.3.4** System shall have categories for products has similar future.
 * **1.2.3.5** System shall allow costumer to search products categorilically.
-* **1.2.3.6.. System shall distinguish the same products which are sold by different vendors.
+* **1.2.3.6** System shall distinguish the same products which are sold by different vendors.
 
 #### 1.2.4 Purchase
 * **1.2.4.1** System shall support usage of gift cards and discount codes.
