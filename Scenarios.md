@@ -1,6 +1,7 @@
 # Scenario 1
 
 ## User - Menekşe Madenciler 
+Menekşe is 30 years old. She is a lawyer, and she needs brand-new shoes on her way to work. She is one of the customers on our Platform. She bought a pair of shoes last week, and now she wants to share her comments with other users.
 
 ## Preconditions
 * She is a customer user. She has an account and logged in the system with her account information. (Requirement 1.1.1.3)
