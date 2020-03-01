@@ -1,10 +1,15 @@
 
 # GLOSSARY
-* Customer: A registered user who can search, buy, and comment on products. (?)
-* Vendor: In addition to customers' functionalities, vendors are able to sell products. (?)
+* User: A person who is using web service or mobile app.
+* Customer: A registered user who wants to buy.
+* Vendor:  A registered user who wants to sell.
 * Guest: A user who is using the platform but has not signed in yet. 
+* Admin: A registered user who can manage the platform.
 * Semantic Search:
-* Active Order:
+* Product: Thing that is sold or bought.
+* List: A list that customers can add products that they want to buy.
+* Chart:
+* Active Order: 
 * Password:
 .
 .  
