@@ -87,11 +87,11 @@
 * **1.2.2.3** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names of each registered admin.
 
 #### 1.2.3 Search
-* **1.2.3.1** System shall allow keyword and semantic search for vendor and product.
-* **1.2.3.2** System shall allow filtering of products by product-rate, brand, vendor-rate, price, color and shipment information.
-* **1.2.3.3** System shall allow sorting of search results by their selling numbers, date of release, price, amount of user interaction and average rating.
+* **1.2.3.1** System shall allow keyword and semantic search for users.
+* **1.2.3.2** System shall allow users to filter products by product-rate, brand, vendor-rate, price, color and shipment information.
+* **1.2.3.3** System shall allow users to sort by search results by their selling numbers, date of release, price, amount of user interaction and average rating.
 * **1.2.3.4** System shall have categories for products has similar future.
-* **1.2.3.5** System shall allow costumer to search products categorilically.
+* **1.2.3.5** System shall allow users to search products categorilically.
 * **1.2.3.6** System shall distinguish the same products which are sold by different vendors.
 
 #### 1.2.4 Purchase
