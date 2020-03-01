@@ -76,64 +76,81 @@
 <summary> <b> 1.2 SYSTEM REQUIREMENTS </b> </summary>
 
 #### 1.2.1. Registration and Login
-* **1.2.1.1.** System shall allow guests to register via e-mail and password or google account as customer, vendor, or admin.
-* **1.2.1.2.** System shall allow users to login via e-mail and password or google account.
-* **1.2.1.3.** System shall require users to verify their e-mail in order to allow certain functionalities. (E-mail verification)
+* **1.2.1.1** System shall allow guests to register via e-mail and password or their google account as customer, vendor, or admin.
+* **1.2.1.2** System shall allow users to login via their e-mail and password or their google account.
+* **1.2.1.3** System shall require users to verify their e-mail via a link sent to their e-mail.
+
 
 #### 1.2.2 Profile Management
-* **1.2.2.1** System shall store profile pictures, user names, e-mail addresses, passwords, addresses, phone numbers, full names, birth dates of each registered user.(Profile picture, nickname/store-name, e-mail, password, address, full name, birth date, (store location) edition)
-* **1.2.2.2** System shall keep track of transactions of users and show the amount of money spent/made for customer/vendor users.  (Total money spend on products purchased with returned ones)
+* **1.2.2.1**  System shall store profile pictures, user names, e-mail addresses, passwords, addresses, phone numbers, full names, birth dates of each registered customer.
+* **1.2.2.2** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names, location from Google Maps of each registered vendor.
+* **1.2.2.3** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names of each registered admin.
 
 #### 1.2.3 Search
-* **1.2.3.1** System shall allow keyword and semantic search for vendor and product pages.(semantic or exact search in vendor or product pages)
-* **1.2.3.2** System shall allow filtering of products by rate, brand, vendor-rate, price, color and shipment information. (Filtering(rate, brand, vendor-rate, price, color, shipment,...)(Filtering according to product)??)
-* **1.2.3.3** System shall allow sorting of search results by their selling numbers, date of release, price, amount of user interaction and average rating.(Sorting(bestseller, new/old, price range, comment rate/amount, rating vendor/product,...))
-* **1.2.3.4** System shall have categories for products which users shall be able to use for filtering products.(Category Selection) 
-* **1.2.3.5** System shall distinguish the same products by different vendors.(Same Products from different vendor should be distinguishable)
+* **1.2.3.1** System shall allow keyword and semantic search for vendor and product.
+* **1.2.3.2** System shall allow filtering of products by product-rate, brand, vendor-rate, price, color and shipment information.
+* **1.2.3.3** System shall allow sorting of search results by their selling numbers, date of release, price, amount of user interaction and average rating.
+* **1.2.3.4** System shall have categories for products has similar future.
+* **1.2.3.5** System shall allow costumer to search products categorilically.
+* **1.2.3.6.. System shall distinguish the same products which are sold by different vendors.
 
 #### 1.2.4 Purchase
-* **1.2.4.1** System shall support usage of gift cards and discount codes.(Gift-card, discount-code,...)
-* **1.2.4.2** System shall support different types of purchase methods such as credit card, debit card and EFT.(purchase via Credit card, Debit-card, EFT,...)
-* **1.2.4.3** System shall give the registered users the option to save their credit card information.(Credit-card save)
-* **1.2.4.4** System shall give options for using a new address or a saved address for the purchase.(New adress or saved address and bill address)
-* **1.2.4.5** System shall support two-factor authentication for purchases which sends an SMS to buyer's registered phone number for confirmation of purchase.(Safely purchase with SMS check)
-* **1.2.4.5** (Short product information for last check)
+* **1.2.4.1** System shall support usage of gift cards and discount codes.
+* **1.2.4.2** System shall support different types of purchase methods such as credit card, debit card and EFT.
+* **1.2.4.3** System shall give the registered users the option to save their credit card information.
+* **1.2.4.4** System shall give options for using a new address or a saved address for the purchase.
+* **1.2.4.5** System shall support two-factor authentication for purchases which sends an SMS to buyer's registered phone number for confirmation of purchase.
+* **1.2.4.6** System shall allow customers to add products to their charts.
+* **1.2.4.7** System shall allow customers to remove products from their charts.
+* **1.2.4.8** System shall allow customers to buy products which is just in their charts.
 
 #### 1.2.5 Comment and Rate
-* **1.2.5.1** System shall have a rating system for vendors and products.(Rate on vendor and bought products)
-* **1.2.5.2** System shall allow users to comment on vendors and bought products.(Comment on vendor and bought products)
+* **1.2.5.1** System shall have a rating system out of ten for vendors and products.
+* **1.2.5.2** System shall allow registered customers, who are ordered a product, to comment on product which they bought.
+* **1.2.5.3** System shall allow registered customers, who are ordered a product, to comment on vendors that seller of the product they bought.
+* **1.2.5.4** System shall allow  customers, who are ordered a product, to rate on products that they bought.
+* **1.2.5.5** System shall allow  customers, who are ordered a product, to rate on vendors that seller of the product they bought.
 
 #### 1.2.6 Product pages
-* **1.2.6.1** System shall hold product info on product's page.(product info)
-* **1.2.6.2** System shall have (mandatory??) pictures of products.(product pictures)
-* **1.2.6.3** System shall support comments for products (rating on comments? sorting comments?).(product comments)
-* **1.2.6.4** System shall hold details of product on product's page.(product details)
+* **1.2.6.1** System shall hold product info on product's page.
+* **1.2.6.2** System shall have pictures of products.
+* **1.2.6.3** System shall support comments for products.
+* **1.2.6.4** System shall support product rate.
+* **1.2.6.5** System shall hold property of product.
+* **1.2.6.6** System shall support vendor rate.
 
 #### 1.2.7 Lists
-* **1.2.7.1** System shall allow users to create, edit, delete and set privacy settings on lists.(created, edited, deleted, private)
-* **1.2.7.2** System shall allow products to be transferred from lists to cart.(any product can be transfered to cart from any list to be purchased)
-* **1.2.7.3** System shall allow products to be added in lists and carts.(Products can be added in lists and cart)
-* **1.2.7.4** (Setting a notification for amount or price)
-* **1.2.7.5** (lists being private)
+* **1.2.7.1** System shall allow users to create, edit, delete lists.
+* **1.2.7.2** System shall allow products to be transferred from lists to cart.
+* **1.2.7.3** System shall allow products to be added in lists.
+* **1.2.7.4** System shall keep the lists private for each user.
 
 #### 1.2.8 Google Accounts and Maps Synchronization
-* **1.2.8.1** System shall support synchronization of Google accounts and Google Maps.(Google account and Maps are sported)
+* **1.2.8.1** System shall support Google Maps
+* **1.2.8.2** System shall support synchronization of Google accounts and Google Maps.
 
 #### 1.2.9 Recommendation System
-* **1.2.9.1** System shall recommend users products related to their search history.(Related products are recommended to users)
+* **1.2.9.1** System shall recommend users products related to their search history.
 
 #### 1.2.10 Messaging System
-* **1.2.10.1** System shall have a private chat platform for customer and vendor communication.(Customer can start a DM with any vendor)
-* **1.2.10.2** System shall allow users to ask for live help from admins.(Any user can start live chat/help with admin)
+* **1.2.10.1** System shall have a private chat platform for customer and vendor communication.
+* **1.2.10.2** System shall allow customers and vendors to ask for live help from admins.
 
-#### 1.2.11 Order
-* **1.2.11.1** System shall allow cancellation of order.(Active order cancel)
-* **1.2.11.2** System shall support returning and refunding of products.(Delivered cargo return)
-* **1.2.11.3** System shall contain order information accessible by customers and vendors.(Information viewed by customer and vendor)
-* **1.2.11.4** System shall have options for different shipment choices.(Different cargo choices may be chosen)
+#### 1.2.11 Order Page
+* **1.2.11.1** System shall allow customers and vendors to see their active and delivered orders.
+* **1.2.11.2** System shall allow custumers to cancel of active order.
+* **1.2.11.3** System shall support returning and refunding of delivered products for customer.
+* **1.2.11.4** System shall contain shipment information accessible by customers and vendors.
+* **1.2.11.5** System shall allow customers to see the total amount of money they spent considering cancelled and returned orders.
+* **1.2.11.6** System shall allow vendors to see the total amount of money they earn considering cancelled and returned orders.
 
 #### 1.2.12 Admin Permissions
-* **1.2.12.1** Admins shall be allowed to delete or suspend accounts violating [terms of use]((Insert terms and conditions page here?)).(Deletion or suspension of an account)
+* **1.2.12.1** Admins shall be allowed to delete or suspend accounts violating.
+* **1.2.12.2** Admins shall be allowed to create new category.
+
+#### 1.2.13 Notification System
+* **1.2.13.1** System shall provide e-mail notification for any product if the price of the product decreases.
+* **1.2.13.2** System shall allow customers to set alarm for any product for a certain price and notify them via e-mail.
 
 </details>
 
