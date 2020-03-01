@@ -103,6 +103,7 @@
 * **1.2.4.6** System shall allow customers to add products to their charts.
 * **1.2.4.7** System shall allow customers to remove products from their charts.
 * **1.2.4.8** System shall allow customers to buy products which is just in their charts.
+* **1.2.4.9** System shall allow customers to buy the products in their cart after they supply the information about their payment and address.
 
 #### 1.2.5 Comment and Rate
 * **1.2.5.1** System shall have a rating system out of ten for vendors and products.
