@@ -2,7 +2,13 @@
 <br></p></div>
 
 <p align="center">
-💻<b>Project Plan</b>
+:house: <b><a href="https://github.com/bounswe/bounswe2020group8/wiki">Home</a></b>
+</p>
+
+***
+
+<p align="center">
+:computer: <b>Project Plan</b>
 </p>
 
 ---
@@ -14,7 +20,7 @@
 
 
 <p align="center">
-🔍<b>Research</b>
+:mag: <b>Research</b>
 </p>
 
 ---
@@ -24,7 +30,7 @@
 
 
 <p align="center">
-☎<b>Group Members</b>
+:phone: <b>Group Members</b>
 </p>
 
 ---
@@ -43,7 +49,7 @@
 
 
 <p align="center">
-📃<b>Meeting Notes</b>
+:page_with_curl: <b>Meeting Notes</b>
 </p>
 
 ---
