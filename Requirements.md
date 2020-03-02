@@ -192,7 +192,7 @@
 
 * **2.4.1** Product shall have at least %99 uptime.
 * **2.4.2** In every month there shall be maintenance lasting 2 hours.
-* **2.4.3** Product shall be available in both English and Turkish.
+* **2.4.3** Product information shall be available in both English and Turkish.
 
 </details>
 
