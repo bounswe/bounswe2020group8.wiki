@@ -40,9 +40,9 @@
 | 3 | Create appropriate issue labels  | Burak Berk Özer | No time limit | - |
 | 4 | Create meeting page  | Afra Akbaş | 22.02.2020 23.59 |  22.02.2020 11.50 |
 | 5 | Create requirements page with baselines  | Göksu Başer | 22.02.2020 12.00 | 21.02.2020 23.00 |
-| 6 | Write customer and vendor user requirements  | Emre Yılmaz, Alperen Durak | 25.02.2020 |  |
+| 6 | Write customer and vendor user requirements  | ~~Emre Yılmaz, Alperen Durak~~ Nursima Çelik | 25.02.2020 |  24.02.2020 19.00|
 | 7 | Write admin and guest user requirements  | Ömer Topuz, Oğuzhan Özboyacı | 25.02.2020 |  |
-| 8 | Write system requirements  | Yasin Kaya, Nursima Çelik, Onur Enginer  | 25.02.2020 |  |
+| 8 | Write system requirements  | Yasin Kaya, ~~Nursima Çelik~~, Onur Enginer  | 25.02.2020 |  |
 | 9 | Write non-functional requirements  | Burak Berk Özer, Afra Akbaş | 25.02.2020 23.59 | 23.02.2020 22.00 | 
 | 10 | Determine the questions for customer  | Everyone | No time limit | - |
 | 11 | Create questions page  | Ömer Topuz | Until customer meeting |
