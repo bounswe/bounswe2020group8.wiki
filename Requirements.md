@@ -36,22 +36,22 @@
 
 #### 1.1.4. Search
 * **1.1.4.1.** Users shall be able to search for products and vendors.
-* **1.1.4.2.** Users should be able to do semantic search.
-* **1.1.4.3.** Users should be able to filter results (according to average  customer  review,  brand,  vendor, price  range, etc.).
-* **1.1.4.4.** Users should be able to sort results (according to bestsellers,  newest  arrivals,  price,  average  customer  review, number of comments, rating, etc.).
+* **1.1.4.2.** Users should be able to do a semantic search.
+* **1.1.4.3.** Users should be able to filter results (according to the average customer review,  brand,  vendor, price range, etc.).
+* **1.1.4.4.** Users should be able to sort results (according to bestsellers,  newest arrivals,  price,  average customer review, number of comments, ratings, etc.).
 
 #### 1.1.5. Shopping Cart
 * **1.1.5.1.** Customer users shall be able to add products to their shopping cart.
 
 #### 1.1.6. Lists
-* **1.1.6.1**  Customer  users  shall  be  able  to  create,  name,  edit,  and  delete  lists.
+* **1.1.6.1**  Customer  users  shall  be able to create,  name,  edit,  and delete lists.
 * **1.1.6.2**  Customers shall be able to add products to their lists.
 * **1.1.6.3**  Lists should be private for each user.
 
 #### 1.1.7. Order
 * **1.1.7.1.** Each user shall have an order page.
-* **1.1.7.2.** Customers shall be able to see their active orders as well as the delivered ones with the sufficient information about the orders (order date, product price, cargo information, delivery date, etc.).
-* **1.1.7.3.** Customers shall be able to cancel their active orders and return the delivered ones in order page.
+* **1.1.7.2.** Customers shall be able to see their active orders as well as the delivered ones with sufficient information about the orders (order date, product price, cargo information, delivery date, etc.).
+* **1.1.7.3.** Customers shall be able to cancel their active orders and return the delivered ones on the order page.
 * **1.1.7.4.** Customers should be able to see the total amount of money they spent on the platform.
 * **1.1.7.5.** Vendor users shall be able to cancel an order during the order processing stage.
 
@@ -65,7 +65,7 @@
 
 #### 1.1.10. Notifications
 * **1.1.10.1.** Customer users shall be able to choose to get notifications for price changes.
-* **1.1.10.2.** Customer users shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
+* **1.1.10.2.** Customer users shall be able to set an alarm for a certain price and choose to be notified if the price of the product goes below the chosen price.
 
 #### 1.1.11. Recommendations
 * **1.1.11.1.** Customer users shall be able to view recommended products based on their activity.
@@ -94,10 +94,10 @@
 
 #### 1.2.3 Search
 * **1.2.3.1** System shall allow keyword and semantic search for users.
-* **1.2.3.2** System shall allow users to filter products by product-rate, brand, vendor-rate, price, color and shipment information.
+* **1.2.3.2** System shall allow users to filter products by product-rate, brand, vendor-rate, price, color, and shipment information.
 * **1.2.3.3** System shall allow users to sort by search results by their selling numbers, date of release, price, amount of user interaction and average rating.
-* **1.2.3.4** System shall have categories for products has similar future.
-* **1.2.3.5** System shall allow users to search products categorilically.
+* **1.2.3.4** System shall have categories for products has a similar feature.
+* **1.2.3.5** System shall allow users to search for products categorically.
 * **1.2.3.6** System shall distinguish the same products which are sold by different vendors.
 
 #### 1.2.4 Purchase
@@ -108,22 +108,22 @@
 * **1.2.4.5** System shall support two-factor authentication for purchases which sends an SMS to buyer's registered phone number for confirmation of purchase.
 * **1.2.4.6** System shall allow customers to add products to their charts.
 * **1.2.4.7** System shall allow customers to remove products from their charts.
-* **1.2.4.8** System shall allow customers to buy products which is just in their charts.
+* **1.2.4.8** System shall allow customers to buy products that are just in their charts.
 * **1.2.4.9** System shall allow customers to buy the products in their cart after they supply the information about their payment and address.
 
 #### 1.2.5 Comment and Rate
 * **1.2.5.1** System shall have a rating system out of ten for vendors and products.
-* **1.2.5.2** System shall allow registered customers, who are ordered a product, to comment on product which they bought.
-* **1.2.5.3** System shall allow registered customers, who are ordered a product, to comment on vendors that seller of the product they bought.
-* **1.2.5.4** System shall allow  customers, who are ordered a product, to rate on products that they bought.
-* **1.2.5.5** System shall allow  customers, who are ordered a product, to rate on vendors that seller of the product they bought.
+* **1.2.5.2** System shall allow registered customers, who ordered a product, to comment on the product which they bought.
+* **1.2.5.3** System shall allow registered customers, who ordered a product, to comment on vendors that sellers of the product they bought.
+* **1.2.5.4** System shall allow customers, who ordered a product, to rate on products that they bought.
+* **1.2.5.5** System shall allow customers, who ordered a product, to rate on vendors that sellers of the product they bought.
 
 #### 1.2.6 Product pages
-* **1.2.6.1** System shall hold product info on product's page.
+* **1.2.6.1** System shall hold product info on the product's page.
 * **1.2.6.2** System shall have pictures of products.
 * **1.2.6.3** System shall support comments for products.
 * **1.2.6.4** System shall support product rate.
-* **1.2.6.5** System shall hold property of product.
+* **1.2.6.5** System shall hold the property of the products.
 * **1.2.6.6** System shall support vendor rate.
 
 #### 1.2.7 Lists
@@ -134,10 +134,10 @@
 
 #### 1.2.8 Google Accounts and Maps Synchronization
 * **1.2.8.1** System shall support Google Maps
-* **1.2.8.2** System shall support synchronization of Google accounts and Google Maps.
+* **1.2.8.2** System shall support the synchronization of Google accounts and Google Maps.
 
 #### 1.2.9 Recommendation System
-* **1.2.9.1** System shall recommend users products related to their search history.
+* **1.2.9.1** System shall recommend users similar products related to their search history.
 
 #### 1.2.10 Messaging System
 * **1.2.10.1** System shall have a private chat platform for customer and vendor communication.
@@ -145,15 +145,15 @@
 
 #### 1.2.11 Order Page
 * **1.2.11.1** System shall allow customers and vendors to see their active and delivered orders.
-* **1.2.11.2** System shall allow custumers to cancel of active order.
-* **1.2.11.3** System shall support returning and refunding of delivered products for customer.
+* **1.2.11.2** System shall allow customers to cancel an active order.
+* **1.2.11.3** System shall support returning and refunding of delivered products.
 * **1.2.11.4** System shall contain shipment information accessible by customers and vendors.
-* **1.2.11.5** System shall allow customers to see the total amount of money they spent considering cancelled and returned orders.
-* **1.2.11.6** System shall allow vendors to see the total amount of money they earn considering cancelled and returned orders.
+* **1.2.11.5** System shall allow customers to see the total amount of money they spent considering canceled and returned orders.
+* **1.2.11.6** System shall allow vendors to see the total amount of money they earn considering canceled and returned orders.
 
 #### 1.2.12 Admin Permissions
 * **1.2.12.1** Admins shall be allowed to delete or suspend accounts violating.
-* **1.2.12.2** Admins shall be allowed to create new category.
+* **1.2.12.2** Admins shall be allowed to create a new category.
 
 #### 1.2.13 Notification System
 * **1.2.13.1** System shall provide e-mail notification for any product if the price of the product decreases.
