@@ -1,3 +1,4 @@
 I am a junior computer engineering student at Boğaziçi University.
 
-[GitHub](https://github.com/OnurEnginer)
+E-Mail: onurenginer1@gmail.com
+GitHub: [GitHub](https://github.com/OnurEnginer)
