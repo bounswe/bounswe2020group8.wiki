@@ -29,7 +29,7 @@
 |  Action No  |  Action Name |  Responsible |  Deadline | Completion Time |
 | :---------: | ------------ | ------------ | --------- | :-------------: |
 | 1 | Taking meeting notes  | Afra Akbaş | During meeting | End of meeting |
-| 2 | Creation of meeting page and ReadMe page  | Nursima Çelik | 19.02.2020 23.59 | - |
+| 2 | Creation of meeting page and ReadMe page  | Nursima Çelik | 19.02.2020 23.59 | 15.02.2020 |
 | 3 | Create a doodle survey | Göksu Başer | 19.02.2020 23.59 | 14.02.2020 20.00 |
 | 4 | Create a slack group | Göksu Başer | 22.02.2020 | 15.02.2020 18.30 |
 | 5 | Prepare a communication plan | Yasin Kaya, Onur Enginer, Oğuzhan Özboyacı | 19.02.2020 23.59 |  |
