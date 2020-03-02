@@ -18,6 +18,13 @@ _Nursima ÇELİK_
 
 2- [Glb Director](https://github.com/github/glb-director)
 
+The GitHub Load Balancer (GLB) Director is a set of components used in production to serve all traffic from GitHub's datacenters.
+
+I liked this repository because:
+
+* It has nice charts to show how the design is made.
+* It is GitHub's repository, when I didn't know what to look for in a repository I just thought whatever GitHub engineers are doing must be right.
+
 _Onur Enginer_
 
 ***
