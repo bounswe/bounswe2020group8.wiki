@@ -10,7 +10,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
 * [Scenarios](https://github.com/bounswe/bounswe2020group8/wiki/Scenarios)
-* [Questions For Customer](https://github.com/bounswe/bounswe2020group8/wiki/Questions-for-customer)
+* [Questions for Customer](https://github.com/bounswe/bounswe2020group8/wiki/Questions-for-customer)
 
 
 <p align="center">
