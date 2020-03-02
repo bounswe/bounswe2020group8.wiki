@@ -166,7 +166,7 @@
 <details>
 <summary> <b> 2.1 SECURITY </b> </summary>
 
-* **2.1.1** Each user should have a password that contains numbers or characters between 6 and 20; must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
+* **2.1.1** Each user should have a password that contains numbers or characters between 6 and 20; the password must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
 * **2.1.2** All user passwords shall be stored with encryption in the database using SHA-256. 
 
 </details>
