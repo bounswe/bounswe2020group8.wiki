@@ -92,7 +92,7 @@ _Oğuzhan Özboyacı_
 ***
 
 9- [Universal Extractor 2](https://github.com/Bioruebe/UniExtract2)
-Universal Extractor 2 is designed to extract files from a very long list of file formats, including standard archives such as <code> .zip </code> and .rar, application installers and disk images.
+Universal Extractor 2 is designed to extract files from a very long list of file formats, including standard archives such as <code> .zip </code> and <code>.rar</code>, application installers and disk images.
 
 _Ömer Topuz_
 
