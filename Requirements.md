@@ -28,51 +28,51 @@
 * **1.1.2.4.** Users should be able to login with their Google account.
 
 #### 1.1.2. Profile
-* **1.1.1.1.** Vendor users shall have a profile page.
+* **1.1.2.1.** Vendor users shall have a profile page.
 
 #### 1.1.3. Products
-* **1.1.1.1.** Users shall be able to view price of products in the product page.
-* **1.1.1.2.** Vendors shall be able to sell same product.
+* **1.1.3.1.** Users shall be able to view price of products in the product page.
+* **1.1.3.2.** Vendors shall be able to sell same product.
 
 #### 1.1.4. Search
-* **1.1.1.1.** Users shall be able to search for products and vendors.
-* **1.1.1.2.** Users should be able to do semantic search.
-* **1.1.1.3.** Users should be able to filter results (according to average  customer  review,  brand,  vendor, price  range, etc.).
-* **1.1.1.4.** Users should be able to sort results (according to bestsellers,  newest  arrivals,  price,  average  customer  review, number of comments, rating, etc.).
+* **1.1.4.1.** Users shall be able to search for products and vendors.
+* **1.1.4.2.** Users should be able to do semantic search.
+* **1.1.4.3.** Users should be able to filter results (according to average  customer  review,  brand,  vendor, price  range, etc.).
+* **1.1.4.4.** Users should be able to sort results (according to bestsellers,  newest  arrivals,  price,  average  customer  review, number of comments, rating, etc.).
 
 #### 1.1.5. Shopping Cart
-* **1.1.1.1.** Customer users shall be able to add products to their shopping cart.
+* **1.1.5.1.** Customer users shall be able to add products to their shopping cart.
 
 #### 1.1.6. Lists
-* **1.1.1.1**  Customer  users  shall  be  able  to  create,  name,  edit,  and  delete  lists.
-* **1.1.1.2**  Customers shall be able to add products to their lists.
-* **1.1.1.3**  Lists should be private for each user.
+* **1.1.6.1**  Customer  users  shall  be  able  to  create,  name,  edit,  and  delete  lists.
+* **1.1.6.2**  Customers shall be able to add products to their lists.
+* **1.1.6.3**  Lists should be private for each user.
 
 #### 1.1.7. Order
-* **1.1.1.1.** Each user shall have an order page.
-* **1.1.1.2.** Customers shall be able to see their active orders as well as the delivered ones with the sufficient information about the orders (order date, product price, cargo information, delivery date, etc.).
-* **1.1.1.3.** Customers shall be able to cancel their active orders and return the delivered ones in order page.
-* **1.1.1.4.** Customers should be able to see the total amount of money they spent on the platform.
-* **1.1.1.5.** Vendor users shall be able to cancel an order during the order processing stage.
+* **1.1.7.1.** Each user shall have an order page.
+* **1.1.7.2.** Customers shall be able to see their active orders as well as the delivered ones with the sufficient information about the orders (order date, product price, cargo information, delivery date, etc.).
+* **1.1.7.3.** Customers shall be able to cancel their active orders and return the delivered ones in order page.
+* **1.1.7.4.** Customers should be able to see the total amount of money they spent on the platform.
+* **1.1.7.5.** Vendor users shall be able to cancel an order during the order processing stage.
 
 #### 1.1.8. Purchase
 
 #### 1.1.9. Comment and Rate
-* **1.1.1.1.** Customers shall be able to comment on products and vendors.
-* **1.1.1.2.** Customers shall be able to rate products and vendors.
-* **1.1.1.3.** Users shall be able to view user comments about products and vendors.
-* **1.1.1.4.** Users shall be able to view rating of products and vendors.
+* **1.1.9.1.** Customers shall be able to comment on products and vendors.
+* **1.1.9.2.** Customers shall be able to rate products and vendors.
+* **1.1.9.3.** Users shall be able to view user comments about products and vendors.
+* **1.1.9.4.** Users shall be able to view rating of products and vendors.
 
 #### 1.1.10. Notifications
-* **1.1.1.1.** Customer users shall be able to choose to get notifications for price changes.
-* **1.1.1.2.** Customer users shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
+* **1.1.10.1.** Customer users shall be able to choose to get notifications for price changes.
+* **1.1.10.2.** Customer users shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
 
 #### 1.1.11. Recommendations
-* **1.1.1.1.** Customer users shall be able to view recommended products based on their activity.
+* **1.1.11.1.** Customer users shall be able to view recommended products based on their activity.
 
 #### 1.1.12. Messaging System
-* **1.1.1.1.** Vendor users and admins shall be able to communicate with each other about a certain product or order.
-* **1.1.1.2.** Customer users and vendor users shall be able to message each other.
+* **1.1.12.1.** Vendor users and admins shall be able to communicate with each other about a certain product or order.
+* **1.1.12.2.** Customer users and vendor users shall be able to message each other.
 
 #### 1.1.13. Admin Panel
 
