@@ -81,10 +81,11 @@
 <summary> <b> 1.2 SYSTEM REQUIREMENTS </b> </summary>
 
 #### 1.2.1. Registration and Login
-* **1.2.1.1** System shall allow guests to register via e-mail and password or their google account as customer, vendor, or admin.
+* **1.2.1.1** System shall allow guests to register via e-mail and password or their google account as a customer, vendor, or admin.
 * **1.2.1.2** System shall allow users to login via their e-mail and password or their google account.
 * **1.2.1.3** System shall require users to verify their e-mail via a link sent to their e-mail.
-
+* **1.2.1.4** System shall send an information message to the user after 5 unsuccessful login attempts.
+* **1.2.1.5** System shall give a warning when the user tries to signup with a weak password.
 
 #### 1.2.2 Profile Management
 * **1.2.2.1**  System shall store profile pictures, user names, e-mail addresses, passwords, addresses, phone numbers, full names, birth dates of each registered customer.
@@ -166,17 +167,15 @@
 <summary> <b> 2.1 SECURITY </b> </summary>
 
 * **2.1.1** Each user should have a password that contains numbers or characters between 6 and 20; must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
-* **2.1.2** Both vendors' and customers' passwords shall be stored with encryption in the database using SHA-256. 
-* **2.1.3** The system should send an information message to the user after 5 unsuccessful login attempts.
-* **2.1.4** The system shall give a warning when the user tries to signup with a weak password.
+* **2.1.2** All user passwords shall be stored with encryption in the database using SHA-256. 
 
 </details>
 
 <details>
 <summary> <b> 2.2 PRIVACY </b> </summary>
 
-* **2.2.1** User data shall be processed according to KVKK and GDPR.
-* **2.2.1** To store the location of the user, the system shall take consent from the user.
+* **2.2.1** All user data shall be processed according to KVKK and GDPR.
+* **2.2.1** The system shall take consent from the user to store the location of the user.
 </details>
 
 
