@@ -8,7 +8,8 @@ Computer Engineering Student at Boğaziçi University. Former software engineer 
 * Programming Languages: C, C++, Java, Pyhton etc.
 * Project Architecture: Maven, Spring Boot etc.
 
-***
+
 
 **Contact**
+***
 * Mail: abdurrahmanemreyilmaz@gmail.com
