@@ -28,11 +28,11 @@
 * **1.1.2.4.** Users should be able to login with their Google account.
 
 #### 1.1.2. Profile
-* **1.1.2.1.** Vendor users shall have a profile page.
+* **1.1.2.1.** Vendor users shall be able to edit certain fields in their profile page: name of the person, name of the company, //TODO
 
 #### 1.1.3. Products
-* **1.1.3.1.** Users shall be able to view price of products in the product page.
-* **1.1.3.2.** Vendors shall be able to sell same product.
+* **1.1.3.1.** Users shall be able to view product page of products.
+* **1.1.3.2.** Vendors shall be able to sell the same product.
 
 #### 1.1.4. Search
 * **1.1.4.1.** Users shall be able to search for products and vendors.
