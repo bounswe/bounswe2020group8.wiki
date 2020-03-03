@@ -24,8 +24,15 @@ Menekşe is 30 years old. She is a lawyer, and she needs brand-new shoes on her 
 
 # Scenario 2
 
+## User
+## Preconditions
+## Actions
+## Acceptance Criteria
+
+# Scenario 3
+
 ## User - Mehmet Erden 
-Mehmet is a 21 years old University student studying economics. He loves reading and he wants to buy a Kindle. He discovers our website, then he wants to filter the Kindle brand and sort them by the price, ascending. Then buy one that fits his needs and budget.
+Mehmet is a 21 years old University student studying economics. He loves reading and he wants to buy a Kindle. He discovers our website, then he wants to filter the Kindle brand and sort them by the price, ascending. Then buy one that fits his needs and budget.  
 ## Preconditions
 * He is a guest user. He hasn't logged in to an account yet.
 ## Actions
@@ -46,9 +53,3 @@ Mehmet is a 21 years old University student studying economics. He loves reading
 * The user can view the comments about a product. (Requirement 1.1.9.3.)
 * The user can login using their Google account. (Requirement 1.1.2.4.)
 * The logged in user can make a purchase. (Requirement 1.1.8.) 
-# Scenario 3
-
-## User  
-## Preconditions
-## Actions
-## Acceptance Criteria
