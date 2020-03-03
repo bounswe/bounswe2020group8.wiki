@@ -13,6 +13,6 @@ Currently I am part of Boğaziçi University Blockchain-Iot Research Group. My r
 * Mininet
 
 # Contact
-[Email] (burakberkozer@gmail.com)
-[Linkedin] (https://www.linkedin.com/in/burakberkozer)
-[Github] (https://github.com/burakberk)
+[Email](burakberkozer@gmail.com)
+[Linkedin](https://www.linkedin.com/in/burakberkozer)
+[Github](https://github.com/burakberk)
