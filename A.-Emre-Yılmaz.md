@@ -6,7 +6,7 @@ Computer Engineering Student at Boğaziçi University. Former software engineer 
 **Computer Skills**
 ***
 * Programming Languages: C, C++, Java, Pyhton etc.
-* Project Architecture: Maven, Sprint Boot etc.
+* Project Architecture: Maven, Spring Boot etc.
 
 ***
 
