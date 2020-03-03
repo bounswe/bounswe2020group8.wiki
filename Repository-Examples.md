@@ -99,6 +99,12 @@ Universal Extractor 2 is designed to extract files from a very long list of file
 _Ömer Topuz_
 
 ***
-10-
+10- [Block[Chain] Alchemy Lab](https://github.com/BAlchemyLab/bal.git)
+
+Block[Chain] Alchemy Lab aims to provide a toolkit for experimenting with blockchain systems. This toolkit includes programming framework and tools for modelling different blockchain systems. 
+* Open source
+* Developers are still active and willing to help you achieve your goal.
+* Even though this is a niche topic, these repo is newb friendly.
+* Have wiki that guides you through fundamentals.
 
 _Burak Berk Özer_
