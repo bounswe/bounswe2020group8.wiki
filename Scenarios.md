@@ -12,7 +12,7 @@ Menekşe is 30 years old. She is a lawyer specialized on commercial law, living 
 
 ## Actions
 1. She visits her order page and sees all her orders up to now.
-1. She clicks on the order with shoes that she wants to return. An order details page pops up.
+1. She clicks on the order with shoes that she wants to return. An order details page opens up.
 1. She clicks the return button on the order details page. An information box appears saying success and giving information about the procedure.
 1. She clicks on the product to go to its page.
 1. She writes a comment and shares it.
