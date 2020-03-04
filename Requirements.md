@@ -1,61 +1,93 @@
 
 # GLOSSARY
-* User: A person who is using web service or mobile app.
-* Customer: A registered user who wants to buy.
-* Vendor:  A registered user who wants to sell.
-* Guest: A user who is using the platform but has not signed in yet. 
-* Admin: A registered user who can manage the platform.
-* Semantic Search:
-* Product: Thing that is sold or bought.
-* List: A list that customers can add products that they want to buy.
-* Chart:
-* Active Order: 
-* Password:
-.
-.  
-.  
+* **User**: A person who is using web service or mobile app.
+* **Customer**: A user who registered as a customer and wants to buy.
+* **Vendor**:  A user who registered as a vendor and wants to sell.
+* **Guest**: A user who is using the platform but has not signed in yet.
+* **Admin**: A registered user who can manage the platform.
+* **Product**: Thing that is sold or bought.
+* **List**: A list that customers can add products that they want to buy.
+* **Active Order**: An order that is not delivered yet.
+* **Inactive Order**: An order that is either delivered or canceled.
+
+
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
 
 <details>
 <summary> <b>  1.1 USER REQUIREMENTS </b> </summary>
 
+Our platform has four types of users: **guest**, **customer**, **vendor**, or **admin**. Registered user includes customer, vendor, and admin.
 
 #### 1.1.1. Registration and Login
-* **1.1.1.1.** Guest users shall be able to register by specifying their e-mail address and choosing a password. If a guest user wants to register as a vendor, they shall also provide the location of their store through Google Maps.
+* **1.1.1.1.** Guest users shall be able to register by providing their e-mail address and choosing a password. If a guest user wants to register as a vendor, they shall also provide the location of their store through Google Maps.
 * **1.1.1.2.** Guest users should be able to sign up with their Google account.
 * **1.1.1.3.** Users shall be able to login with their e-mail and password.
 * **1.1.2.4.** Users should be able to login with their Google account.
 
 #### 1.1.2. Profile
-* **1.1.2.1.** Vendor users shall be able to edit certain fields in their profile page: name of the person, name of the company, //TODO
+* **1.1.2.1.** Vendor users shall be able to edit certain fields in their profile page:
+    * **1.1.2.1.1** Name of the person.
+    * **1.1.2.1.2** Name of the company.
+    * **1.1.2.1.3** Location of the store through Google Maps.
 
 #### 1.1.3. Products
-* **1.1.3.1.** Users shall be able to view product page of products.
+* **1.1.3.1.** Users shall be able to view page of products.
 * **1.1.3.2.** Vendors shall be able to sell the same product.
 
+
 #### 1.1.4. Search
-* **1.1.4.1.** Users shall be able to search for products and vendors.
-* **1.1.4.2.** Users should be able to do a semantic search.
-* **1.1.4.3.** Users should be able to filter results (according to the average customer review,  brand,  vendor, price range, etc.).
-* **1.1.4.4.** Users should be able to sort results (according to bestsellers,  newest arrivals,  price,  average customer review, number of comments, ratings, etc.).
+* **1.1.4.1.** Users shall be able to search for products and vendors based on a match between keyword and :
+    * **1.1.4.1.1** Product information: name, categories, material, brand, vendor, description, color, size.
+    * **1.1.4.1.1** Vendor information: name, information related to products that vendor is selling.
+* **1.1.4.2.** Users should be able to filter results according to:
+    * **1.1.4.2.1.** The average customer review
+    * **1.1.4.2.2.** Brand name
+    * **1.1.4.2.3.** Vendor name
+    * **1.1.4.2.4.** Minimum and maximum price
+    * **1.1.4.2.5.** Color
+* **1.1.4.3.** Users should be able to sort results according to:
+    * **1.1.4.3.1.** Hot sellers
+    * **1.1.4.3.2.** Newest ones
+    * **1.1.4.3.3.** Price, increasing or decreasing
+    * **1.1.4.3.4.** Average customer review
+    * **1.1.4.3.5.** Number of comments
 
 #### 1.1.5. Shopping Cart
-* **1.1.5.1.** Customer users shall be able to add products to their shopping cart.
+* **1.1.5.1.** Customers shall be able to add products to their shopping cart.
+* **1.1.5.1.** Customers shall be able to see the price of each product in the cart.
+* **1.1.5.1.** Customers shall be able to increase or decrease the quantity of the products.
+* **1.1.5.1.** Customers shall be able to delete products from their cart.
+* **1.1.5.1.** Customers shall be able to see the total price of the cart.
 
 #### 1.1.6. Lists
-* **1.1.6.1**  Customer  users  shall  be able to create,  name,  edit,  and delete lists.
-* **1.1.6.2**  Customers shall be able to add products to their lists.
-* **1.1.6.3**  Lists should be private for each user.
+* **1.1.6.1**  Customers shall perform these operations on the lists: creating, naming, deleting.
+* **1.1.6.2**  Customers shall be able to add/remove products to/from their lists.
 
 #### 1.1.7. Order
-* **1.1.7.1.** Each user shall have an order page.
-* **1.1.7.2.** Customers shall be able to see their active orders as well as the delivered ones with sufficient information about the orders (order date, product price, cargo information, delivery date, etc.).
-* **1.1.7.3.** Customers shall be able to cancel their active orders and return the delivered ones on the order page.
-* **1.1.7.4.** Customers should be able to see the total amount of money they spent on the platform.
-* **1.1.7.5.** Vendor users shall be able to cancel an order during the order processing stage.
+* **1.1.7.1.** Registered users shall have an order page.
+* **1.1.7.2.** Registered users shall be able to see their active/inactive orders in the order page.
+* **1.1.7.3.** Registered users shall be able to see information about the orders:
+    * **1.1.7.3.1.** Order date
+    * **1.1.7.3.2.** Products' name
+    * **1.1.7.3.3.** Products' picture
+    * **1.1.7.3.4.** Total price
+    * **1.1.7.3.5.** Customer/Vendor name
+    * **1.1.7.3.6.** Cargo brand
+    * **1.1.7.3.7.** Delivery date
+    * **1.1.7.3.8.** Status: being prepared, on the way, delivered, cancelled, or returned
+* **1.1.7.4.** Customers shall be able to cancel any active order on the order page.
+* **1.1.7.5.** Customers shall be able to return an inactive order within 30 days after delivery.
+* **1.1.7.6.** Customers should be able to see all the money that they spent so far.
+* **1.1.7.7.** Vendors shall be able to cancel any active order.
 
 #### 1.1.8. Purchase
+* **1.1.8.1.** Customers shall be able to purchase the products on their shopping cart.
+* **1.1.8.2.** Customers shall choose between those payment methods: credit/debit card, or EFT.
+* **1.1.8.3.** Customers shall provide card information or use a saved one if they chose credit/debit card.
+* **1.1.8.4.** Customers shall be able to view account number if they chose EFT.
+* **1.1.8.5.** Customers shall enter a new address or use a saved one.
+* **1.1.8.6.** Customers shall be able to use 3D secure system.
 
 #### 1.1.9. Comment and Rate
 * **1.1.9.1.** Customers shall be able to comment on products and vendors.
@@ -64,17 +96,24 @@
 * **1.1.9.4.** Users shall be able to view rating of products and vendors.
 
 #### 1.1.10. Notifications
-* **1.1.10.1.** Customer users shall be able to choose to get notifications for price changes.
-* **1.1.10.2.** Customer users shall be able to set an alarm for a certain price and choose to be notified if the price of the product goes below the chosen price.
+* **1.1.10.1.** Customers shall be able to choose to get notifications concerning one product or any product in a list, for certain events:
+    * **1.1.10.1.1** A change in price
+    * **1.1.10.1.2** Price of the product goes below a threshold
+    * **1.1.10.1.3** An unavailable product becomes available
+    * **1.1.10.1.4** A campaign
 
 #### 1.1.11. Recommendations
-* **1.1.11.1.** Customer users shall be able to view recommended products based on their activity.
+* **1.1.11.1.** Customer users shall receive recommendations based on their activity.
 
 #### 1.1.12. Messaging System
-* **1.1.12.1.** Vendor users and admins shall be able to communicate with each other about a certain product or order.
-* **1.1.12.2.** Customer users and vendor users shall be able to message each other.
+* **1.1.12.1.** Vendors and admins shall be able to communicate via messaging.
+* **1.1.12.2.** Customers and vendors shall be able to communicate via messaging.
 
 #### 1.1.13. Admin Panel
+* **1.1.13.1.** Admins shall be able to add/remove categories.
+* **1.1.13.2.** Admins shall be able to delete or suspend accounts.
+* **1.1.13.3.** Admins shall be able to delete products.
+* **1.1.13.4.** Admins shall be able to delete comments.
 
 </details>
 <details>
@@ -106,9 +145,9 @@
 * **1.2.4.3** System shall give the registered users the option to save their credit card information.
 * **1.2.4.4** System shall give options for using a new address or a saved address for the purchase.
 * **1.2.4.5** System shall support two-factor authentication for purchases which sends an SMS to buyer's registered phone number for confirmation of purchase.
-* **1.2.4.6** System shall allow customers to add products to their charts.
-* **1.2.4.7** System shall allow customers to remove products from their charts.
-* **1.2.4.8** System shall allow customers to buy products that are just in their charts.
+* **1.2.4.6** System shall allow customers to add products to their carts.
+* **1.2.4.7** System shall allow customers to remove products from their carts.
+* **1.2.4.8** System shall allow customers to buy products that are just in their carts.
 * **1.2.4.9** System shall allow customers to buy the products in their cart after they supply the information about their payment and address.
 
 #### 1.2.5 Comment and Rate
@@ -119,7 +158,7 @@
 * **1.2.5.5** System shall allow customers, who ordered a product, to rate on vendors that sellers of the product they bought.
 
 #### 1.2.6 Product pages
-* **1.2.6.1** System shall hold product info on the product's page.
+* **1.2.6.1** System shall hold product information on the product's page.
 * **1.2.6.2** System shall have pictures of products.
 * **1.2.6.3** System shall support comments for products.
 * **1.2.6.4** System shall support product rate.
@@ -166,7 +205,7 @@
 <details>
 <summary> <b> 2.1 SECURITY </b> </summary>
 
-* **2.1.1** Each user should have a password that contains numbers or characters between 6 and 20; the password must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
+* **2.1.1** Each user should have a password that contains numbers or characters between 6 and 20; the password must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
 * **2.1.2** All user passwords shall be stored with encryption in the database using SHA-256. 
 
 </details>
