@@ -2,23 +2,30 @@
 
 <img align="right" width="400" height="500" src="https://www.abajournal.com/images/mag_images/0218FFASHION_ABA_Schivek_750px.jpg">
 
-## User - Menekşe Madenciler 
-Menekşe is 30 years old. She is a lawyer, and she needs brand-new shoes on her way to work. She is one of the customers on our Platform. She bought a pair of shoes last week, and now she wants to share her comments with other users.
+# Menekşe Madenciler (Customer)
+## Persona
+Menekşe is 30 years old. She is a lawyer specialized on commercial law, living in Istanbul. Since she meets with business people all the time, she wants to look perfect. She is a regular customer on our platform. Last week, she saw that pair of shoes which she fell in love with immediately. She bought them but she is not satisfied with what she got. The color was much brighter in the photos. Now she wants to return them. She also wants to share this issue with other users in a comment.
 
 ## Preconditions
 * She is a customer user. She has an account and logged in the system with her account information.
 * She has given an order to buy a product. After a while, she took her product.
 
 ## Actions
-1. She visits her order page.
-2. She sees all her orders up to now.
-3. She clicks on the product she wants to comment on.
-4. She comments on and rates the product.
+1. She visits her order page and sees all her orders up to now.
+1. She clicks on the order with shoes that she wants to return. An order details page pops up.
+1. She clicks the return button on the order details page. An information box appears saying success and giving information about the procedure.
+1. She clicks on the product to go to its page.
+1. She writes a comment and shares it.
+1. She rates the product.
 
 ## Acceptance Criteria
-* The customer can view her order page. (Requirement 1.1.7.2)
-* The customer can comment on the product. (Requirement 1.1.9.1)
-* The customer can rate a product. (Requirement 1.1.9.2)
+1. Customer can view her order page. (Requirement 1.1.7.2)
+1. Customer can view orders in her order page.
+1. Customer can view details of an order.
+1. Customer can return a product within 30 days after delivery date.
+1. System provides information about return procedure upon a return request.
+1. Customer can comment on the product. (Requirement 1.1.9.1)
+1. Customer can rate a product. (Requirement 1.1.9.2)
 
 
 
