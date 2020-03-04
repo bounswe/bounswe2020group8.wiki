@@ -2,15 +2,15 @@
 
 <img align="right" width="400" height="500" src="https://www.abajournal.com/images/mag_images/0218FFASHION_ABA_Schivek_750px.jpg">
 
-# Menekşe Madenciler (Customer)
-## Persona
+## Menekşe Madenciler (Customer)
+### Persona
 Menekşe is 30 years old. She is a lawyer specialized on commercial law, living in Istanbul. Since she meets with business people all the time, she wants to look perfect. She is a regular customer on our platform. Last week, she saw that pair of shoes which she fell in love with immediately. She bought them but she is not satisfied with what she got. The color was much brighter in the photos. Now she wants to return them. She also wants to share this issue with other users in a comment.
 
-## Preconditions
+### Preconditions
 * She is a customer user. She has an account and logged in the system with her account information.
 * She has given an order to buy a product. After a while, she took her product.
 
-## Actions
+### Actions
 1. She visits her order page and sees all her orders up to now.
 1. She clicks on the order with shoes that she wants to return. An order details page opens up.
 1. She clicks the return button on the order details page. An information box appears saying success and giving information about the procedure.
@@ -18,7 +18,7 @@ Menekşe is 30 years old. She is a lawyer specialized on commercial law, living 
 1. She writes a comment and shares it.
 1. She rates the product.
 
-## Acceptance Criteria
+### Acceptance Criteria
 1. Customer can view her order page. (Requirement 1.1.7.2)
 1. Customer can view orders in her order page.
 1. Customer can view details of an order.
@@ -31,18 +31,21 @@ Menekşe is 30 years old. She is a lawyer specialized on commercial law, living 
 
 # Scenario 2
 
-## User
-## Preconditions
-## Actions
-## Acceptance Criteria
+## Name and Role
+
+### Persona
+### Preconditions
+### Actions
+### Acceptance Criteria
 
 # Scenario 3
 
-## User - Mehmet Erden 
+## Mehmet Erden (Guest)
+### Persona
 Mehmet is a 21 years old University student studying economics. He loves reading and he wants to buy a Kindle. He discovers our website, then he wants to filter the Kindle brand and sort them by the price, ascending. Then buy one that fits his needs and budget.  
-## Preconditions
+### Preconditions
 * He is a guest user. He hasn't logged in to an account yet.
-## Actions
+### Actions
 1. He searches for Kindle.
 2. He sorts by price, in ascending order.
 3. He goes to the specific page of Kindle he wants to buy.
@@ -52,7 +55,7 @@ Mehmet is a 21 years old University student studying economics. He loves reading
 7. He signs in with his google account.
 8. He goes to chart page and confirms.
 9. He gives his address info for shipment and payment info then completes the purchase.
-## Acceptance Criteria
+### Acceptance Criteria
 * The user can search for products. (Requirement 1.1.4.1.)
 * The user can sort search results. (Requirement 1.1.4.4.)
 * The user can view the product page. (Requirement 1.1.3.1.)
