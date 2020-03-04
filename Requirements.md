@@ -1,8 +1,8 @@
 
 # GLOSSARY
-* **User**: A person who is using web service or mobile app.
-* **Customer**: A user who registered as a customer and wants to buy.
-* **Vendor**:  A user who registered as a vendor and wants to sell.
+* **User**: A person who is using the platform.
+* **Customer**: A registered user who wants to buy.
+* **Vendor**:  A registered user who wants to sell.
 * **Guest**: A user who is using the platform but has not signed in yet.
 * **Admin**: A registered user who can manage the platform.
 * **Product**: Thing that is sold or bought.
