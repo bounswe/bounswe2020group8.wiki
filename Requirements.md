@@ -14,7 +14,7 @@
 * **Inactive Order**: An order that is either delivered or canceled.
 * **Two-factor Authentication**: Requiring more than one method to grant access. More secure than traditional methods.
 * **Product Page**: Individual page that is showcasing one special product.
-
+* **Uptime**: The percentage of time the platform has been working and available.
 
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
