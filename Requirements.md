@@ -2,6 +2,7 @@
 # GLOSSARY
 * **User**: A person who is using the platform.
 * **Customer**: A registered user who wants to buy.
+* **Profile**: An outline of user or customer's information. Holds personalised settings.
 * **Vendor**:  A registered user who wants to sell.
 * **Guest**: A user who is using the platform but has not signed in yet.
 * **Admin**: A registered user who can manage the platform.
@@ -9,6 +10,7 @@
 * **List**: A list that customers can add products that they want to buy.
 * **Active Order**: An order that is not delivered yet.
 * **Inactive Order**: An order that is either delivered or canceled.
+
 
 
 # REQUIREMENTS
