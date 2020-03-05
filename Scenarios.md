@@ -1,8 +1,10 @@
 # Scenario 1
 
-<img align="right" width="400" height="500" src="https://www.abajournal.com/images/mag_images/0218FFASHION_ABA_Schivek_750px.jpg">
 
 ## Menekşe Madenciler (Customer)
+
+<img align="right" width="400" height="500" src="https://www.abajournal.com/images/mag_images/0218FFASHION_ABA_Schivek_750px.jpg">
+
 ### Persona
 Menekşe is 30 years old. She is a lawyer specialized on commercial law, living in Istanbul. Since she meets with business people all the time, she wants to look perfect. She is a regular customer on our platform. Last week, she saw that pair of shoes which she fell in love with immediately. She bought them but she is not satisfied with what she got. The color was much brighter in the photos. Now she wants to return them. She also wants to share this issue with other users in a comment.
 
@@ -19,13 +21,13 @@ Menekşe is 30 years old. She is a lawyer specialized on commercial law, living 
 1. She rates the product.
 
 ### Acceptance Criteria
-1. Customer can view her order page. (Requirement 1.1.7.2)
-1. Customer can view orders in her order page.
-1. Customer can view details of an order.
-1. Customer can return a product within 30 days after delivery date.
-1. System provides information about return procedure upon a return request.
-1. Customer can comment on the product. (Requirement 1.1.9.1)
-1. Customer can rate a product. (Requirement 1.1.9.2)
+1. The customer can view her order page. (Requirement 1.1.7.1)
+1. The customer can view orders on her order page. (Requirement 1.1.7.2)
+1. The customer can view details of an order. (Requirement 1.1.7.3)
+1. The customer can return a product within 30 days after delivery date. 
+1. The system provides information about return procedure upon a return request.
+1. The customer can comment on the product. (Requirement 1.1.9.1)
+1. The customer can rate a product. (Requirement 1.1.9.2)
 
 
 
