@@ -39,13 +39,13 @@ Attendees
 | 2 | Creating doodle for name | Göksu Başer | 29.02.2020 10.00 | 28.02.2020 23.33 |
 | 3 | Completing the repo page | Everyone | 1.03.2020 23.59 |  |
 | 4 | Specifying our personal page | Everyone | 1.03.2020 23.59 |  |
-| 5 | Review of the user requirements | Emre Yılmaz | 1.03.2020 23.59 | |
-| 6 | Review of the system requirements | Oğuzhan Özboyacı | 1.03.2020 23.59 |  |
-| 7 | Update of the non-functional requirements | Yasin Kaya | 1.03.2020 23.59 | 29.02.2020 12.00|
-| 8 | Review of the non-functional requirements | Göksu Başer | 1.03.2020 23.59 |  |
-| 9 | Review of the glosary | Ali Alperen Durak, Burak Berk Özer | 1.03.2020 23.59 |  |
-| 10 | Making enhancement in communication plan | Onur Enginer, Yasin Kaya | 1.03.2020 23.59 | 29.02.2020 12.00|
+| 5 | Review of the user requirements | ~Emre Yılmaz~ Nursima Çelik | 1.03.2020 23.59 | 4.03.2020 23.55 |
+| 6 | Review of the system requirements | Oğuzhan Özboyacı | 1.03.2020 23.59 | 1.03.2020 21.35 |
+| 7 | Update of the non-functional requirements | Yasin Kaya | 1.03.2020 23.59 | 29.02.2020 12.00 |
+| 8 | Review of the non-functional requirements | Göksu Başer | 1.03.2020 23.59 | 1.03.2020 22.50 |
+| 9 | Review of the glosary | Ali Alperen Durak, Burak Berk Özer | 1.03.2020 23.59 | 4.03.2020 23.45 |
+| 10 | Making enhancement in communication plan | Onur Enginer, Yasin Kaya | 1.03.2020 23.59 | 29.02.2020 12.00 |
 | 11 | Creating meeting note page | Afra Akbaş | 28.02.2020 12.00 | 27.02.2020 21.30 |
 | 12 | Creating customer scenario #1 | Afra Akbaş, Nursima Çelik | 3.03.2020 23.59 | 2.03.2020 14.30 | 
-| 13 | Creating customer scenario #2 | Emre Yılmaz, Ömer Topuz | 3.03.2020 23.59 | |
-| 14 | Creating customer scenario #3 | Onur Enginer, Oğuzhan Özboyacı | 3.03.2020 23.59 | | 
+| 13 | Creating customer scenario #2 | ~Emre Yılmaz, Ömer Topuz~ | 3.03.2020 23.59 | reassigned |
+| 14 | Creating customer scenario #3 | Onur Enginer, Oğuzhan Özboyacı | 3.03.2020 23.59 | 2.03.2020 22.05 | 
