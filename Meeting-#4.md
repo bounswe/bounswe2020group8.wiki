@@ -17,16 +17,16 @@ Attendees
 
 # Agenda
 
-* Going over scenarios
-* Creating mockups
-* Preparation for the customer meeting
+1. Going over scenarios
+1. Creating mockups
+1. Preparation for the customer meeting
 
 # Meeting Notes
 
-* We went over last week's events.
-* We reassigned the scenario-2 since it was not completed yet.
-* We split the task of preparing mockups.
-* We went over questions that we will ask the customer.
+1. We went over last week's events.
+1. We reassigned the scenario-2 since it was not completed yet.
+1. We split the task of preparing mockups.
+1. We went over questions that we will ask to the customer.
 
 
 # Action List
@@ -37,3 +37,5 @@ Attendees
 | 2 | Creating mockup#1 | Göksu Başer, Burak Berk Özer | 8.03.2020 23.59 |  |
 | 3 | Creating mockup#2 | Oğuzhan Özboyacı, Nursima Çelik | 8.03.2020 23.59 |  |
 | 4 | Creating mockup#3 | Yasin Kaya, Afra Akbaş | 8.03.2020 23.59 |  |
+| 5 | Taking notes on customer meeting | Yasin Kaya | During customer meeting | During customer meeting |
+| 6 | Editing requirements according to customer meeting | Nursima Çelik | 8.03.2020 23.59 |  |
