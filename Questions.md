@@ -30,6 +30,3 @@
 1. Validation of requirement 1.1.4.1.
 1. Validation of requirement 1.1.7.3.
 1. Validation of requirement 1.1.7.5.
-1. Validation of requirement 1.1.7.3.
-1. Validation of requirement 1.1.7.3.
-1. 
