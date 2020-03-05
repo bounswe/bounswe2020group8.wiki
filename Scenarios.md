@@ -51,15 +51,18 @@ Mehmet is a 21 years old University student studying economics. He loves reading
 3. He goes to the specific page of Kindle he wants to buy.
 4. He looks at the rate of vendor and product.
 5. He goes to the comments and reads comments about product.
-6. He adds this Kindle to his chart gets a warning like you should be logged in or sign in with google account to add a product to your chart.
-7. He signs in with his google account.
-8. He goes to chart page and confirms.
-9. He gives his address info for shipment and payment info then completes the purchase.
+6. He adds this Kindle to his cart gets a warning saying you should be logged in or sign in with google account to add a product to your cart.
+7. He signs up with his google account.
+8. He goes to cart page and confirms.
+9. He gives his address info for shipment and chooses to pay by credit card then completes the purchase.
 ### Acceptance Criteria
 * The user can search for products. (Requirement 1.1.4.1.)
 * The user can sort search results. (Requirement 1.1.4.4.)
 * The user can view the product page. (Requirement 1.1.3.1.)
 * The user can view the rate of product. (Requirement 1.1.9.4.)
 * The user can view the comments about a product. (Requirement 1.1.9.3.)
-* The user can login using their Google account. (Requirement 1.1.2.4.)
-* The logged in user can make a purchase. (Requirement 1.1.8.) 
+* The user can add items to the cart. (Requirement 1.1.5.1.)
+* The user can sign up for a customer account by using their Google account. (Requirement 1.1.1.2.)
+* Customer can pay via credit card. (Requirement 1.1.8.2.)
+* Customer can enter a new address. (Requirement 1.1.8.5.)
+* Customer can purchase the items in the cart. (Requirement 1.1.8.1.) 
