@@ -4,6 +4,7 @@
 * **Customer**: A registered user who wants to buy.
 * **Profile**: An outline of user or customer's information. Holds personalised settings.
 * **Vendor**:  A registered user who wants to sell.
+* **Shopping Cart**: List of products that user's intending to buy. Can be proceed to checkout.
 * **Guest**: A user who is using the platform but has not signed in yet.
 * **Admin**: A registered user who can manage the platform.
 * **Product**: Thing that is sold or bought.
