@@ -1,6 +1,6 @@
 # Question List
 
-1.  Can a vendor user buy, comment or rate other products or is he need to open a customer account to do these?
+1. Can a vendor user buy, comment or rate other products or is he need to open a customer account to do these?
 1. Which categories should the program support or can the category tags be designed by vendors themselves? (this causes a big category pool generation and also lots of repetition)
 1. Can a vendor direct message another user (customer or vendor or admin)? Or just can reply?
 1. Can a guest user add products to the cart and buy without an account?
@@ -10,7 +10,7 @@
 1. What is the desired performance in terms of response time?
 1. Is there any preferred encryption algorithm to store passwords?
 1. In which versions of Android should the product work?
-1. In which web browsers should the product work? (And it versions)
+1. In which web browsers should the product work? (And its versions)
 1. What should be the least uptime percentage?
 1. Should there be maintenance on regular basis? If so, what should be the frequency? What should be the duration of the maintenance?
 1. What should be the language of the product? English, Turkish or both?
@@ -21,7 +21,15 @@
 1. Will it be a local website or global?
 1. Will the sold products 2nd hand(used) or brand new?
 1. Can a guest user rate a product?
-
-
-
-
+1. Should vendors be able to see the total amount of money they gained on the platform?
+1. Is semantic search mandatory or a preferable?
+1. What is the return policy? Is cargo charge on the customer? If not, is a cargo code OK?
+1. Will return reason be asked?
+1. Is this kind of notification possible: New arrivals that matches a set of properties: category, color, size.
+1. Vendor: is name of person necessary?
+1. Validation of requirement 1.1.4.1.
+1. Validation of requirement 1.1.7.3.
+1. Validation of requirement 1.1.7.5.
+1. Validation of requirement 1.1.7.3.
+1. Validation of requirement 1.1.7.3.
+1. 
