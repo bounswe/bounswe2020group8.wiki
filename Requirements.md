@@ -7,12 +7,13 @@
 * **Shopping Cart**: List of products that user's intending to buy. Can be proceed to checkout.
 * **Guest**: A user who is using the platform but has not signed in yet.
 * **Admin**: A registered user who can manage the platform.
-* **Admin Panel**: A tool that enables vendors to manage their products/categories.
+* **Admin Panel**: A tool that enables platform managers to control products/categories.
 * **Product**: Thing that is sold or bought.
 * **List**: A list that customers can add products that they want to buy.
 * **Active Order**: An order that is not delivered yet.
 * **Inactive Order**: An order that is either delivered or canceled.
-
+* **Two-factor Authentication**: Requiring more than one method to grant access. More secure than traditional methods.
+* **Product Page**: Individual page that is showcasing one special product.
 
 
 # REQUIREMENTS
