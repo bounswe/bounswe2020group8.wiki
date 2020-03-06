@@ -40,7 +40,17 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 ### Persona
 Altan is 63 years old. He is a veteran, who served Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood carfts. One day he looked all the stuff accumulated in his workplace and decided to find new home for them using our platform. He is registered as a vendor some time ago.
 ### Preconditions
+* He recently received a new custom order, a wooden bowl.
+
 ### Actions
+
+1. He checks the orders he received.
+1. He chooses one of them and reads the detailed explanation.
+1. He sends a message to his customer to ask a specific detail. 
+1. He visits his inbox.
+1. He opens customer's response and reads it.
+1. He finishes the product and sends it and updates the current state of order to inform the customer.
+
 ### Acceptance Criteria
 
 # Scenario 3
