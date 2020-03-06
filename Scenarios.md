@@ -33,11 +33,12 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 
 # Scenario 2
 
-## Name and Role
+## Altan Doğuş
 
 <img align="right" width="400" height="200" src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/avengers-endgame-old-captain-america-chris-evans-1566566101.jpg">
 
 ### Persona
+Altan is 63 years old. He is a veteran, who served Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood carfts.
 ### Preconditions
 ### Actions
 ### Acceptance Criteria
