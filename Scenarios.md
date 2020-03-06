@@ -49,7 +49,7 @@ Altan is 63 years old. He is a veteran, who served Turkish Military for 30 years
 1. He sends a message to his customer to ask a specific detail. 
 1. He visits his inbox.
 1. He opens customer's response and reads it.
-1. He finishes the product and sends it, also updates the current state of the order to inform the customer.
+1. He updates the current state of the order to inform the customer.
 
 ### Acceptance Criteria
 
