@@ -35,6 +35,8 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 
 ## Name and Role
 
+<img align="right" width="400" height="500" src="https://www.abajournal.com/images/mag_images/0218FFASHION_ABA_Schivek_750px.jpg">
+
 ### Persona
 ### Preconditions
 ### Actions
@@ -44,7 +46,7 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 
 ## Mehmet Erden (Guest)
 
-<img align="right" width="400" height="380" src="https://0.academia-photos.com/2407255/781525/3851108/s200_anil.askin.jpeg">
+<img align="right" width="400" height="380" src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/avengers-endgame-old-captain-america-chris-evans-1566566101.jpg?crop=1.00xw:1.00xh">
 
 ### Persona
 Mehmet is a 21 years old University student studying economics. He loves reading and he wants to buy a Kindle. He discovers our website, then he wants to filter the Kindle brand and sort them by the price, ascending. Then buy one that fits his needs and budget. 
