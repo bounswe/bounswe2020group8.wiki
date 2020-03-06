@@ -15,6 +15,10 @@
 * **Two-factor Authentication**: Requiring more than one method to grant access. More secure than traditional methods.
 * **Product Page**: Individual page that is showcasing one special product.
 * **Uptime**: The percentage of time the platform has been working and available.
+* **Order Tracking Number**: A unique 9 digit number associated to an order.
+* **Orders Page**: A page where all the order history can be seen. Customers and vendors have an orders page.
+* **Order Details Page**: A page associated with one order, that contains Order Details.
+* **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, cancelled by customer, cancelled by vendor, returned), order date, delivery date if delivered.
 
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
@@ -25,16 +29,16 @@
 Our platform has four types of users: **guest**, **customer**, **vendor**, or **admin**. Registered user includes customer, vendor, and admin.
 
 #### 1.1.1. Registration and Login
-* **1.1.1.1.** Guest users shall be able to register by providing their e-mail address and choosing a password. If a guest user wants to register as a vendor, they shall also provide the location of their store through Google Maps.
+* **1.1.1.1.** Guest users shall be able to register by providing an e-mail address and a password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
 * **1.1.1.2.** Guest users should be able to sign up with their Google account.
 * **1.1.1.3.** Users shall be able to login with their e-mail and password.
 * **1.1.2.4.** Users should be able to login with their Google account.
+* **1.1.2.5.** A customer shall be able to create a vendor account with the same credentials and vice versa.
 
 #### 1.1.2. Profile
 * **1.1.2.1.** Vendor users shall be able to edit certain fields in their profile page:
-    * **1.1.2.1.1** Name of the person.
-    * **1.1.2.1.2** Name of the company.
-    * **1.1.2.1.3** Location of the store through Google Maps.
+    * **1.1.2.1.1** Name of the company.
+    * **1.1.2.1.2** Location of the store through Google Maps.
 
 #### 1.1.3. Products
 * **1.1.3.1.** Users shall be able to view page of products.
@@ -70,35 +74,29 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.6.2**  Customers shall be able to add/remove products to/from their lists.
 
 #### 1.1.7. Order
-* **1.1.7.1.** Registered users shall have an order page.
-* **1.1.7.2.** Registered users shall be able to see their active/inactive orders in the order page.
-* **1.1.7.3.** Registered users shall be able to see information about the orders:
-    * **1.1.7.3.1.** Order date
-    * **1.1.7.3.2.** Products' name
-    * **1.1.7.3.3.** Products' picture
-    * **1.1.7.3.4.** Total price
-    * **1.1.7.3.5.** Customer/Vendor name
-    * **1.1.7.3.6.** Cargo brand
-    * **1.1.7.3.7.** Delivery date
-    * **1.1.7.3.8.** Status: being prepared, on the way, delivered, cancelled, or returned
-* **1.1.7.4.** Customers shall be able to cancel any active order on the order page.
-* **1.1.7.5.** Customers shall be able to return an inactive order within 30 days after delivery.
-* **1.1.7.6.** Customers should be able to see all the money that they spent so far.
-* **1.1.7.7.** Vendors shall be able to cancel any active order.
+* **1.1.7.1.** Registered users shall have an Orders Page where all the active/inactive orders are listed.
+* **1.1.7.2.** Guests who previously placed an order shall be able to enter to the Order Details Page by providing their e-mail (the one given at the order) and Order Tracking Number.
+* **1.1.7.3.** All users shall be to see Order Details on the Order Details Page.
+* **1.1.7.4.** Users shall be able to cancel any active order on the Order Details Page.
+* **1.1.7.5.** Customers and guests shall be able to return an inactive order within 14 days after delivery.
+* **1.1.7.6.** Customers should be able to see their score based on the money that they spent so far on the platform.
+* **1.1.7.7.** Vendors should be able to see the money that they earned so far on the platform.
 
 #### 1.1.8. Purchase
-* **1.1.8.1.** Customers shall be able to purchase the products on their shopping cart.
-* **1.1.8.2.** Customers shall choose between those payment methods: credit/debit card, or EFT.
-* **1.1.8.3.** Customers shall provide card information or use a saved one if they chose credit/debit card.
-* **1.1.8.4.** Customers shall be able to view account number if they chose EFT.
-* **1.1.8.5.** Customers shall enter a new address or use a saved one.
-* **1.1.8.6.** Customers shall be able to use 3D secure system.
+* **1.1.8.1.** Customers and guests shall be able to purchase the products on their shopping cart.
+* **1.1.8.2.** Guests shall provide an e-mail address to proceed to payment.
+* **1.1.8.3.** Customers and guests shall choose between those payment methods: credit/debit card, or EFT.
+* **1.1.8.4.** Customers and guests shall provide card information if they chose credit/debit card. Customers  shall be able to use a saved one.
+* **1.1.8.5.** Customers and guests shall be able to view account number if they chose EFT.
+* **1.1.8.6.** Customers shall enter a new address or use a saved one. Guests shall enter an address.
+* **1.1.8.7.** Customers and guests shall be able to use 3D secure system.
+* **1.1.8.8.** Customers and guests shall receive an order tracking number upon payment.
 
 #### 1.1.9. Comment and Rate
-* **1.1.9.1.** Customers shall be able to comment on products and vendors.
-* **1.1.9.2.** Customers shall be able to rate products and vendors.
-* **1.1.9.3.** Users shall be able to view user comments about products and vendors.
-* **1.1.9.4.** Users shall be able to view rating of products and vendors.
+* **1.1.9.1.** Customers shall be able to comment on or rate the products they bought.
+* **1.1.9.2.** Users shall be able to view user comments and ratings about products.
+* **1.1.9.3.** Users shall be able to view average rating of vendors based on the ratings of the products they sell.
+* **1.1.9.4.** Guests shall be able to comment or rate the products they bought when entered with e-mail address and Order Tracking Number.
 
 #### 1.1.10. Notifications
 * **1.1.10.1.** Customers shall be able to choose to get notifications concerning one product or any product in a list, for certain events:
@@ -111,14 +109,17 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.11.1.** Customer users shall receive recommendations based on their activity.
 
 #### 1.1.12. Messaging System
-* **1.1.12.1.** Vendors and admins shall be able to communicate via messaging.
-* **1.1.12.2.** Customers and vendors shall be able to communicate via messaging.
+* **1.1.12.1.** Vendors and admins shall be able to communicate via messaging anytime.
+* **1.1.12.2.** Customers shall be able to start a conversation with a vendor anytime.
+* **1.1.12.3.** Vendors shall be able to reply to a customer anytime but start a conversation with the customer only during an active order.
 
 #### 1.1.13. Admin Panel
 * **1.1.13.1.** Admins shall be able to add/remove categories.
 * **1.1.13.2.** Admins shall be able to delete or suspend accounts.
+* **1.1.13.2.** Admins shall be prompted to confirm or not when a product is added.
 * **1.1.13.3.** Admins shall be able to delete products.
 * **1.1.13.4.** Admins shall be able to delete comments.
+
 
 </details>
 <details>
