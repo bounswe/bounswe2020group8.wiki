@@ -35,7 +35,7 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 
 ## Name and Role
 
-<img align="right" width="500" height="250" src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/avengers-endgame-old-captain-america-chris-evans-1566566101.jpg">
+<img align="right" width="400" height="200" src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/avengers-endgame-old-captain-america-chris-evans-1566566101.jpg">
 
 ### Persona
 ### Preconditions
