@@ -43,6 +43,9 @@ Menekşe is 30 years old. She is a lawyer specialized on commercial law, living 
 # Scenario 3
 
 ## Mehmet Erden (Guest)
+
+<img align="right" width="400" height="380" src="https://0.academia-photos.com/2407255/781525/3851108/s200_anil.askin.jpeg">
+
 ### Persona
 Mehmet is a 21 years old University student studying economics. He loves reading and he wants to buy a Kindle. He discovers our website, then he wants to filter the Kindle brand and sort them by the price, ascending. Then buy one that fits his needs and budget.  
 ### Preconditions
