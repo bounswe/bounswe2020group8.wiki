@@ -6,7 +6,7 @@
 <img align="right" width="400" height="500" src="https://www.abajournal.com/images/mag_images/0218FFASHION_ABA_Schivek_750px.jpg">
 
 ### Persona
-Menekşe is 30 years old. She is a lawyer specialized on commercial law, living in Istanbul. Since she meets with business people all the time, she wants to look perfect. She is a regular customer on our platform. Last week, she saw that pair of shoes which she fell in love with immediately. She bought them but she is not satisfied with what she got. The color was much brighter in the photos. Now she wants to return them. She also wants to share this issue with other users in a comment.
+Menekşe is 30 years old. She is a lawyer specialized in commercial law, living in Istanbul. Since she meets with business people all the time, she wants to look perfect. She is a regular customer on our platform. Last week, she saw that pair of shoes which she fell in love with immediately. She bought them but she is not satisfied with what she got. The color was much brighter in the photos. Now she wants to return them. She also wants to share this issue with other users in a comment.
 
 ### Preconditions
 * She is a customer user. She has an account and logged in the system with her account information.
@@ -24,8 +24,8 @@ Menekşe is 30 years old. She is a lawyer specialized on commercial law, living 
 1. The customer can view her order page. (Requirement 1.1.7.1)
 1. The customer can view orders on her order page. (Requirement 1.1.7.2)
 1. The customer can view details of an order. (Requirement 1.1.7.3)
-1. The customer can return a product within 30 days after delivery date. 
-1. The system provides information about return procedure upon a return request.
+1. The customer can return a product within 30 days after the delivery date. 
+1. The system provides information about the return procedure upon a return request.
 1. The customer can comment on the product. (Requirement 1.1.9.1)
 1. The customer can rate a product. (Requirement 1.1.9.2)
 
@@ -47,27 +47,29 @@ Menekşe is 30 years old. She is a lawyer specialized on commercial law, living 
 <img align="right" width="400" height="380" src="https://0.academia-photos.com/2407255/781525/3851108/s200_anil.askin.jpeg">
 
 ### Persona
-Mehmet is a 21 years old University student studying economics. He loves reading and he wants to buy a Kindle. He discovers our website, then he wants to filter the Kindle brand and sort them by the price, ascending. Then buy one that fits his needs and budget.  
+Mehmet is a 21 years old University student studying economics. He loves reading and he wants to buy a Kindle. He discovers our website, then he wants to filter the Kindle brand and sort them by the price, ascending. Then buy one that fits his needs and budget. 
+ 
 ### Preconditions
 * He is a guest user. He hasn't logged in to an account yet.
+
 ### Actions
 1. He searches for Kindle.
 2. He sorts by price, in ascending order.
 3. He goes to the specific page of Kindle he wants to buy.
 4. He looks at the rate of vendor and product.
-5. He goes to the comments and reads comments about product.
-6. He adds this Kindle to his cart gets a warning saying you should be logged in or sign in with google account to add a product to your cart.
-7. He signs up with his google account.
-8. He goes to cart page and confirms.
-9. He gives his address info for shipment and chooses to pay by credit card then completes the purchase.
+5. He goes to the comments and reads comments about the product.
+6. He adds this Kindle to his cart gets a warning saying that whether he should log in or continue as a guest.
+8. He goes to the cart page and confirms.
+9. He gives his address info and google account for shipment and chooses to pay by credit card then completes the purchase.
+
 ### Acceptance Criteria
 * The user can search for products. (Requirement 1.1.4.1.)
 * The user can sort search results. (Requirement 1.1.4.4.)
 * The user can view the product page. (Requirement 1.1.3.1.)
-* The user can view the rate of product. (Requirement 1.1.9.4.)
+* The user can view the rate of the product. (Requirement 1.1.9.4.)
 * The user can view the comments about a product. (Requirement 1.1.9.3.)
 * The user can add items to the cart. (Requirement 1.1.5.1.)
-* The user can sign up for a customer account by using their Google account. (Requirement 1.1.1.2.)
+* The user can buy a product as a guest user with the required info. (!!!)
 * Customer can pay via credit card. (Requirement 1.1.8.2.)
 * Customer can enter a new address. (Requirement 1.1.8.5.)
-* Customer can purchase the items in the cart. (Requirement 1.1.8.1.) 
+* Customers can purchase the items in the cart. (Requirement 1.1.8.1.) 
