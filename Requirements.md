@@ -35,12 +35,18 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.1.3** Users shall be able to login with their e-mail and password.
 * **1.1.2.4** Users should be able to login with their Google account.
 * **1.1.2.5** A customer shall be able to create a vendor account with the same credentials and vice versa.
+* **1.1.2.6** A user's customer and vendor accounts which are registered by same e-mail address shall be seperated and the user can only be logged into one of them at a time.
 
 #### 1.1.2 Profile
-* **1.1.2.1** Vendor users shall be able to edit certain fields in their profile page:
-    * **1.1.2.1.1** Name of the company.
-    * **1.1.2.1.2** Contact information of the company.
-    * **1.1.2.1.3** Location of the store through Google Maps.
+* **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
+     * **1.1.2.1.1** Password
+     * **1.1.2.1.2** Address
+     * **1.1.2.1.3** Phone number
+* **1.1.2.2** Vendors shall have a profile settings page where they can change their password after they confirm their current passwords.
+* **1.1.2.3** Vendor users shall have a public profile page where they can edit fields:
+     * **1.1.2.3.1** Name of the company.
+     * **1.1.2.3.2** Contact information of the company.
+     * **1.1.2.3.3** Location of the store through Google Maps.
 
 #### 1.1.3 Products
 * **1.1.3.1** Users shall be able to view the page of products.
