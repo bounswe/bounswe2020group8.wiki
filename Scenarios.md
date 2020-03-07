@@ -21,13 +21,13 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 1. She rates the product.
 
 ### Acceptance Criteria
-1. The customer can view her order page. (Requirement 1.1.7.1)
-1. The customer can view orders on her order page. (Requirement 1.1.7.2)
-1. The customer can view details of an order. (Requirement 1.1.7.3)
-1. The customer can return a product within 30 days after the delivery date. 
+1. The customer shall view her order page. (Requirement 1.1.7.1)
+1. The customer shall view orders on her order page. (Requirement 1.1.7.2)
+1. The customer shall view details of an order. (Requirement 1.1.7.3)
+1. The customer shall return a product within 30 days after the delivery date. 
 1. The system provides information about the return procedure upon a return request.
-1. The customer can comment on the product. (Requirement 1.1.9.1)
-1. The customer can rate a product. (Requirement 1.1.9.2)
+1. The customer shall comment on the product. (Requirement 1.1.9.1)
+1. The customer shall rate a product. (Requirement 1.1.9.2)
 
 
 
@@ -76,13 +76,13 @@ Mehmet is a 21 years old University student studying economics. He loves reading
 9. He gives his address info and google account for shipment and chooses to pay by credit card then completes the purchase.
 
 ### Acceptance Criteria
-* The user can search for products. (Requirement 1.1.4.1.)
-* The user can sort search results. (Requirement 1.1.4.4.)
-* The user can view the product page. (Requirement 1.1.3.1.)
-* The user can view the rate of the product. (Requirement 1.1.9.4.)
-* The user can view the comments about a product. (Requirement 1.1.9.3.)
-* The user can add items to the cart. (Requirement 1.1.5.1.)
-* The user can buy a product as a guest user with the required info. (!!!)
-* Customer can pay via credit card. (Requirement 1.1.8.2.)
-* Customer can enter a new address. (Requirement 1.1.8.5.)
-* Customers can purchase the items in the cart. (Requirement 1.1.8.1.) 
+* The user shall search for products. (Requirement 1.1.4.1.1)
+* The user shall sort search results. (Requirement 1.1.4.3)
+* The user shall view the product page. (Requirement 1.1.3.1)
+* The user shall view the rate of the product. (Requirement 1.1.9.3)
+* The user shall view the comments about a product. (Requirement 1.1.9.2)
+* The user shall add items to the cart. (Requirement 1.1.5.1)
+* The guest user shall buy a product with an email address. (Requirement 1.1.8.2)
+* The guest user shall pay via credit card. (Requirement 1.1.8.3)
+* The guest user shall enter an address. (Requirement 1.1.8.6)
+* The guest user shall purchase the items in the cart. (Requirement 1.1.8.1) 
