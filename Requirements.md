@@ -50,7 +50,7 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 #### 1.1.4 Search
 * **1.1.4.1** Users shall be able to search for products and vendors based on a match between keyword and :
     * **1.1.4.1.1** Product information: name, categories, material, brand, vendor, description, color, size.
-    * **1.1.4.1.1** Vendor information: name, information related to products that vendor is selling.
+    * **1.1.4.1.2** Vendor information: name, information related to products that vendor is selling.
 * **1.1.4.2** Users should be able to filter results according to:
     * **1.1.4.2.1** The average customer review
     * **1.1.4.2.2** Brand name
@@ -66,10 +66,10 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 
 #### 1.1.5 Shopping Cart
 * **1.1.5.1** Users shall be able to add products to their shopping cart.
-* **1.1.5.1** Users shall be able to see the price of each product in the cart.
-* **1.1.5.1** Users shall be able to increase or decrease the quantity of the products.
-* **1.1.5.1** Users shall be able to delete products from their carts.
-* **1.1.5.1** Users shall be able to see the total price of the cart.
+* **1.1.5.2** Users shall be able to see the price of each product in the cart.
+* **1.1.5.3** Users shall be able to increase or decrease the quantity of the products.
+* **1.1.5.4** Users shall be able to delete products from their carts.
+* **1.1.5.5** Users shall be able to see the total price of the cart.
 
 #### 1.1.6 Lists
 * **1.1.6.1**  Customers shall perform these operations on the lists: creating, naming, deleting.
