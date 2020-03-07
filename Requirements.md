@@ -2,9 +2,9 @@
 # GLOSSARY
 * **User**: A person who is using the platform.
 * **Customer**: A registered user who wants to buy.
-* **Profile**: An outline of user or customer's information. Holds personalised settings.
+* **Profile**: An outline of user or customer's information. Holds personalized settings.
 * **Vendor**:  A registered user who wants to sell.
-* **Shopping Cart**: List of products that user's intending to buy. Can be proceed to checkout.
+* **Shopping Cart**: List of products that user's intending to buy. Can proceed to checkout.
 * **Guest**: A user who is using the platform but has not signed in yet.
 * **Admin**: A registered user who can manage the platform.
 * **Admin Panel**: A tool that enables platform managers to control products/categories.
@@ -15,10 +15,11 @@
 * **Two-factor Authentication**: Requiring more than one method to grant access. More secure than traditional methods.
 * **Product Page**: Individual page that is showcasing one special product.
 * **Uptime**: The percentage of time the platform has been working and available.
-* **Order Tracking Number**: A unique 9 digit number associated to an order.
+* **Order Tracking Number**: A unique 9 digit number associated with an order.
 * **Orders Page**: A page where all the order history can be seen. Customers and vendors have an orders page.
 * **Order Details Page**: A page associated with one order, that contains Order Details.
-* **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, cancelled by customer, cancelled by vendor, returned), order date, delivery date if delivered.
+* **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, canceled by customer, canceled by vendor, returned), order date, delivery date if delivered.
+* **Semantic Search**: It denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
 
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
@@ -26,10 +27,10 @@
 <details>
 <summary> <b>  1.1 USER REQUIREMENTS </b> </summary>
 
-Our platform has four types of users: **guest**, **customer**, **vendor**, or **admin**. Registered user includes customer, vendor, and admin.
+Our platform has four types of users: **guest**, **customer**, **vendor**, or **admin**. The registered user includes customer, vendor, and admin.
 
 #### 1.1.1. Registration and Login
-* **1.1.1.1.** Guest users shall be able to register by providing an e-mail address and a password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
+* **1.1.1.1.** Guest users shall be able to register by providing an e-mail address and password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
 * **1.1.1.2.** Guest users should be able to sign up with their Google account.
 * **1.1.1.3.** Users shall be able to login with their e-mail and password.
 * **1.1.2.4.** Users should be able to login with their Google account.
@@ -38,10 +39,11 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 #### 1.1.2. Profile
 * **1.1.2.1.** Vendor users shall be able to edit certain fields in their profile page:
     * **1.1.2.1.1** Name of the company.
-    * **1.1.2.1.2** Location of the store through Google Maps.
+    * **1.1.2.1.2** Contact information of the company.
+    * **1.1.2.1.3** Location of the store through Google Maps.
 
 #### 1.1.3. Products
-* **1.1.3.1.** Users shall be able to view page of products.
+* **1.1.3.1.** Users shall be able to view the page of products.
 * **1.1.3.2.** Vendors shall be able to sell the same product.
 
 
@@ -66,7 +68,7 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.5.1.** Customers shall be able to add products to their shopping cart.
 * **1.1.5.1.** Customers shall be able to see the price of each product in the cart.
 * **1.1.5.1.** Customers shall be able to increase or decrease the quantity of the products.
-* **1.1.5.1.** Customers shall be able to delete products from their cart.
+* **1.1.5.1.** Customers shall be able to delete products from their carts.
 * **1.1.5.1.** Customers shall be able to see the total price of the cart.
 
 #### 1.1.6. Lists
@@ -79,24 +81,24 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.7.3.** All users shall be to see Order Details on the Order Details Page.
 * **1.1.7.4.** Users shall be able to cancel any active order on the Order Details Page.
 * **1.1.7.5.** Customers and guests shall be able to return an inactive order within 14 days after delivery.
-* **1.1.7.6.** Customers should be able to see their score based on the money that they spent so far on the platform.
+* **1.1.7.6.** Customers should be able to see their scores based on the money that they spent so far on the platform.
 * **1.1.7.7.** Vendors should be able to see the money that they earned so far on the platform.
 
 #### 1.1.8. Purchase
-* **1.1.8.1.** Customers and guests shall be able to purchase the products on their shopping cart.
+* **1.1.8.1.** Customers and guests shall be able to purchase the products on their shopping carts.
 * **1.1.8.2.** Guests shall provide an e-mail address to proceed to payment.
 * **1.1.8.3.** Customers and guests shall choose between those payment methods: credit/debit card, or EFT.
-* **1.1.8.4.** Customers and guests shall provide card information if they chose credit/debit card. Customers  shall be able to use a saved one.
-* **1.1.8.5.** Customers and guests shall be able to view account number if they chose EFT.
+* **1.1.8.4.** Customers and guests shall provide card information if they chose credit/debit card. Customers shall be able to use a saved one.
+* **1.1.8.5.** Customers and guests shall be able to view account numbers if they chose EFT.
 * **1.1.8.6.** Customers shall enter a new address or use a saved one. Guests shall enter an address.
-* **1.1.8.7.** Customers and guests shall be able to use 3D secure system.
+* **1.1.8.7.** Customers and guests shall be able to use a 3D secure system.
 * **1.1.8.8.** Customers and guests shall receive an order tracking number upon payment.
 
 #### 1.1.9. Comment and Rate
 * **1.1.9.1.** Customers shall be able to comment on or rate the products they bought.
 * **1.1.9.2.** Users shall be able to view user comments and ratings about products.
-* **1.1.9.3.** Users shall be able to view average rating of vendors based on the ratings of the products they sell.
-* **1.1.9.4.** Guests shall be able to comment or rate the products they bought when entered with e-mail address and Order Tracking Number.
+* **1.1.9.3.** Users shall be able to view the average rating of vendors based on the ratings of the products they sell.
+* **1.1.9.4.** Guests shall be able to comment or rate the products they bought when entered with an e-mail address and Order Tracking Number.
 
 #### 1.1.10. Notifications
 * **1.1.10.1.** Customers shall be able to choose to get notifications concerning one product or any product in a list, for certain events:
@@ -133,35 +135,39 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.2.1.5** System shall give a warning when the user tries to signup with a weak password.
 
 #### 1.2.2 Profile Management
-* **1.2.2.1**  System shall store profile pictures, user names, e-mail addresses, passwords, addresses, phone numbers, full names, birth dates of each registered customer.
-* **1.2.2.2** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names, location from Google Maps of each registered vendor.
+* **1.2.2.1**  System shall store user names, e-mail addresses, passwords, addresses, phone numbers, full names, and birth dates of each registered customer.
+* **1.2.2.2** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names, the location from Google Maps of each registered vendor.
 * **1.2.2.3** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names of each registered admin.
 
 #### 1.2.3 Search
 * **1.2.3.1** System shall allow keyword and semantic search for users.
 * **1.2.3.2** System shall allow users to filter products by product-rate, brand, vendor-rate, price, color, and shipment information.
-* **1.2.3.3** System shall allow users to sort by search results by their selling numbers, date of release, price, amount of user interaction and average rating.
+* **1.2.3.3** System shall allow users to sort by search results by their selling numbers, date of release, price, amount of user interaction and the average rating.
 * **1.2.3.4** System shall have categories for products has a similar feature.
 * **1.2.3.5** System shall allow users to search for products categorically.
 * **1.2.3.6** System shall distinguish the same products which are sold by different vendors.
 
 #### 1.2.4 Purchase
-* **1.2.4.1** System shall support usage of gift cards and discount codes.
-* **1.2.4.2** System shall support different types of purchase methods such as credit card, debit card and EFT.
+* **1.2.4.1** System shall support the usage of gift cards and discount codes.
+* **1.2.4.2** System shall support different types of purchase methods such as credit card, debit card, and EFT.
 * **1.2.4.3** System shall give the registered users the option to save their credit card information.
 * **1.2.4.4** System shall give options for using a new address or a saved address for the purchase.
-* **1.2.4.5** System shall support two-factor authentication for purchases which sends an SMS to buyer's registered phone number for confirmation of purchase.
+* **1.2.4.5** System shall support two-factor authentication for purchases which sends an e-mail to the buyer's registered mail address for confirmation of purchase.
 * **1.2.4.6** System shall allow customers to add products to their carts.
 * **1.2.4.7** System shall allow customers to remove products from their carts.
 * **1.2.4.8** System shall allow customers to buy products that are just in their carts.
 * **1.2.4.9** System shall allow customers to buy the products in their cart after they supply the information about their payment and address.
 
 #### 1.2.5 Comment and Rate
-* **1.2.5.1** System shall have a rating system out of ten for vendors and products.
-* **1.2.5.2** System shall allow registered customers, who ordered a product, to comment on the product which they bought.
-* **1.2.5.3** System shall allow registered customers, who ordered a product, to comment on vendors that sellers of the product they bought.
-* **1.2.5.4** System shall allow customers, who ordered a product, to rate on products that they bought.
-* **1.2.5.5** System shall allow customers, who ordered a product, to rate on vendors that sellers of the product they bought.
+* **1.2.5.1** System shall have a rating system out of five for vendors and products.
+* **1.2.5.2** System shall allow customers, who ordered a product, to comment on the product.
+* **1.2.5.3** System shall allow customers, who ordered a product, to comment on vendors.
+* **1.2.5.4** System shall allow guests, who ordered a product, to comment on only the product which they bought.
+* **1.2.5.5** System shall allow guests, who ordered a product, to comment on only vendors that sellers of the product they bought.
+* **1.2.5.6** System shall allow customers, who ordered a product, to rate on products.
+* **1.2.5.7** System shall allow customers, who ordered a product, to rate on vendors.
+* **1.2.5.8** System shall allow guests, who ordered a product, to rate on only products that they bought.
+* **1.2.5.9** System shall allow guests, who ordered a product, to rate on only vendors that sellers of the product they bought.
 
 #### 1.2.6 Product pages
 * **1.2.6.1** System shall hold product information on the product's page.
@@ -193,7 +199,7 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.2.11.2** System shall allow customers to cancel an active order.
 * **1.2.11.3** System shall support returning and refunding of delivered products.
 * **1.2.11.4** System shall contain shipment information accessible by customers and vendors.
-* **1.2.11.5** System shall allow customers to see the total amount of money they spent considering canceled and returned orders.
+* **1.2.11.5** System shall allow customers to see the total amount of money as points they collected.
 * **1.2.11.6** System shall allow vendors to see the total amount of money they earn considering canceled and returned orders.
 
 #### 1.2.12 Admin Permissions
