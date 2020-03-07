@@ -71,8 +71,8 @@ Mehmet is a 21 years old University student studying economics. He loves reading
 3. He goes to the specific page of Kindle he wants to buy.
 4. He looks at the rate of vendor and product.
 5. He goes to the comments and reads comments about the product.
-6. He adds this Kindle to his cart gets a warning saying that whether he should log in or continue as a guest.
-8. He goes to the cart page and confirms.
+6. He adds this Kindle to his cart.
+8. He goes to the cart page to confirm and gets a warning saying that whether he should log in or continue as a guest.
 9. He gives his address info and google account for shipment and chooses to pay by credit card then completes the purchase.
 
 ### Acceptance Criteria
@@ -82,7 +82,7 @@ Mehmet is a 21 years old University student studying economics. He loves reading
 * The user shall view the rate of the product. (Requirement 1.1.9.3)
 * The user shall view the comments about a product. (Requirement 1.1.9.2)
 * The user shall add items to the cart. (Requirement 1.1.5.1)
+* The guest user shall purchase the items in the cart with the required info. (Requirement 1.1.8.1) 
 * The guest user shall buy a product with an email address. (Requirement 1.1.8.2)
 * The guest user shall pay via credit card. (Requirement 1.1.8.3)
 * The guest user shall enter an address. (Requirement 1.1.8.6)
-* The guest user shall purchase the items in the cart. (Requirement 1.1.8.1) 
