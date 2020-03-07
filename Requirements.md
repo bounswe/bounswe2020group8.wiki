@@ -29,98 +29,98 @@
 
 Our platform has four types of users: **guest**, **customer**, **vendor**, or **admin**. The registered user includes customer, vendor, and admin.
 
-#### 1.1.1. Registration and Login
-* **1.1.1.1.** Guest users shall be able to register by providing an e-mail address and password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
-* **1.1.1.2.** Guest users should be able to sign up with their Google account.
-* **1.1.1.3.** Users shall be able to login with their e-mail and password.
-* **1.1.2.4.** Users should be able to login with their Google account.
-* **1.1.2.5.** A customer shall be able to create a vendor account with the same credentials and vice versa.
+#### 1.1.1 Registration and Login
+* **1.1.1.1** Guest users shall be able to register by providing an e-mail address and password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
+* **1.1.1.2** Guest users should be able to sign up with their Google account.
+* **1.1.1.3** Users shall be able to login with their e-mail and password.
+* **1.1.2.4** Users should be able to login with their Google account.
+* **1.1.2.5** A customer shall be able to create a vendor account with the same credentials and vice versa.
 
-#### 1.1.2. Profile
-* **1.1.2.1.** Vendor users shall be able to edit certain fields in their profile page:
+#### 1.1.2 Profile
+* **1.1.2.1** Vendor users shall be able to edit certain fields in their profile page:
     * **1.1.2.1.1** Name of the company.
     * **1.1.2.1.2** Contact information of the company.
     * **1.1.2.1.3** Location of the store through Google Maps.
 
-#### 1.1.3. Products
-* **1.1.3.1.** Users shall be able to view the page of products.
-* **1.1.3.2.** Vendors shall be able to sell the same product.
+#### 1.1.3 Products
+* **1.1.3.1** Users shall be able to view the page of products.
+* **1.1.3.2** Vendors shall be able to sell the same product.
 
 
-#### 1.1.4. Search
-* **1.1.4.1.** Users shall be able to search for products and vendors based on a match between keyword and :
+#### 1.1.4 Search
+* **1.1.4.1** Users shall be able to search for products and vendors based on a match between keyword and :
     * **1.1.4.1.1** Product information: name, categories, material, brand, vendor, description, color, size.
     * **1.1.4.1.1** Vendor information: name, information related to products that vendor is selling.
-* **1.1.4.2.** Users should be able to filter results according to:
-    * **1.1.4.2.1.** The average customer review
-    * **1.1.4.2.2.** Brand name
-    * **1.1.4.2.3.** Vendor name
-    * **1.1.4.2.4.** Minimum and maximum price
-    * **1.1.4.2.5.** Color
-* **1.1.4.3.** Users should be able to sort results according to:
-    * **1.1.4.3.1.** Hot sellers
-    * **1.1.4.3.2.** Newest ones
-    * **1.1.4.3.3.** Price, increasing or decreasing
-    * **1.1.4.3.4.** Average customer review
-    * **1.1.4.3.5.** Number of comments
+* **1.1.4.2** Users should be able to filter results according to:
+    * **1.1.4.2.1** The average customer review
+    * **1.1.4.2.2** Brand name
+    * **1.1.4.2.3** Vendor name
+    * **1.1.4.2.4** Minimum and maximum price
+    * **1.1.4.2.5** Color
+* **1.1.4.3** Users should be able to sort results according to:
+    * **1.1.4.3.1** Hot sellers
+    * **1.1.4.3.2** Newest ones
+    * **1.1.4.3.3** Price, increasing or decreasing
+    * **1.1.4.3.4** Average customer review
+    * **1.1.4.3.5** Number of comments
 
-#### 1.1.5. Shopping Cart
-* **1.1.5.1.** Customers shall be able to add products to their shopping cart.
-* **1.1.5.1.** Customers shall be able to see the price of each product in the cart.
-* **1.1.5.1.** Customers shall be able to increase or decrease the quantity of the products.
-* **1.1.5.1.** Customers shall be able to delete products from their carts.
-* **1.1.5.1.** Customers shall be able to see the total price of the cart.
+#### 1.1.5 Shopping Cart
+* **1.1.5.1** Customers shall be able to add products to their shopping cart.
+* **1.1.5.1** Customers shall be able to see the price of each product in the cart.
+* **1.1.5.1** Customers shall be able to increase or decrease the quantity of the products.
+* **1.1.5.1** Customers shall be able to delete products from their carts.
+* **1.1.5.1** Customers shall be able to see the total price of the cart.
 
-#### 1.1.6. Lists
+#### 1.1.6 Lists
 * **1.1.6.1**  Customers shall perform these operations on the lists: creating, naming, deleting.
 * **1.1.6.2**  Customers shall be able to add/remove products to/from their lists.
 
-#### 1.1.7. Order
-* **1.1.7.1.** Registered users shall have an Orders Page where all the active/inactive orders are listed.
-* **1.1.7.2.** Guests who previously placed an order shall be able to enter to the Order Details Page by providing their e-mail (the one given at the order) and Order Tracking Number.
-* **1.1.7.3.** All users shall be to see Order Details on the Order Details Page.
-* **1.1.7.4.** Users shall be able to cancel any active order on the Order Details Page.
-* **1.1.7.5.** Customers and guests shall be able to return an inactive order within 14 days after delivery.
-* **1.1.7.6.** Customers should be able to see their scores based on the money that they spent so far on the platform.
-* **1.1.7.7.** Vendors should be able to see the money that they earned so far on the platform.
+#### 1.1.7 Order
+* **1.1.7.1** Registered users shall have an Orders Page where all the active/inactive orders are listed.
+* **1.1.7.2** Guests who previously placed an order shall be able to enter to the Order Details Page by providing their e-mail (the one given at the order) and Order Tracking Number.
+* **1.1.7.3** All users shall be to see Order Details on the Order Details Page.
+* **1.1.7.4** Users shall be able to cancel any active order on the Order Details Page.
+* **1.1.7.5** Customers and guests shall be able to return an inactive order within 14 days after delivery.
+* **1.1.7.6** Customers should be able to see their scores based on the money that they spent so far on the platform.
+* **1.1.7.7** Vendors should be able to see the money that they earned so far on the platform.
 
-#### 1.1.8. Purchase
-* **1.1.8.1.** Customers and guests shall be able to purchase the products on their shopping carts.
-* **1.1.8.2.** Guests shall provide an e-mail address to proceed to payment.
-* **1.1.8.3.** Customers and guests shall choose between those payment methods: credit/debit card, or EFT.
-* **1.1.8.4.** Customers and guests shall provide card information if they chose credit/debit card. Customers shall be able to use a saved one.
-* **1.1.8.5.** Customers and guests shall be able to view account numbers if they chose EFT.
-* **1.1.8.6.** Customers shall enter a new address or use a saved one. Guests shall enter an address.
-* **1.1.8.7.** Customers and guests shall be able to use a 3D secure system.
-* **1.1.8.8.** Customers and guests shall receive an order tracking number upon payment.
+#### 1.1.8 Purchase
+* **1.1.8.1** Customers and guests shall be able to purchase the products on their shopping carts.
+* **1.1.8.2** Guests shall provide an e-mail address to proceed to payment.
+* **1.1.8.3** Customers and guests shall choose between those payment methods: credit/debit card, or EFT.
+* **1.1.8.4** Customers and guests shall provide card information if they chose credit/debit card. Customers shall be able to use a saved one.
+* **1.1.8.5** Customers and guests shall be able to view account numbers if they chose EFT.
+* **1.1.8.6** Customers shall enter a new address or use a saved one. Guests shall enter an address.
+* **1.1.8.7** Customers and guests shall be able to use a 3D secure system.
+* **1.1.8.8** Customers and guests shall receive an order tracking number upon payment.
 
-#### 1.1.9. Comment and Rate
-* **1.1.9.1.** Customers shall be able to comment on or rate the products they bought.
-* **1.1.9.2.** Users shall be able to view user comments and ratings about products.
-* **1.1.9.3.** Users shall be able to view the average rating of vendors based on the ratings of the products they sell.
-* **1.1.9.4.** Guests shall be able to comment or rate the products they bought when entered with an e-mail address and Order Tracking Number.
+#### 1.1.9 Comment and Rate
+* **1.1.9.1** Customers shall be able to comment on or rate the products they bought.
+* **1.1.9.2** Users shall be able to view user comments and ratings about products.
+* **1.1.9.3** Users shall be able to view the average rating of vendors based on the ratings of the products they sell.
+* **1.1.9.4** Guests shall be able to comment or rate the products they bought when entered with an e-mail address and Order Tracking Number.
 
-#### 1.1.10. Notifications
-* **1.1.10.1.** Customers shall be able to choose to get notifications concerning one product or any product in a list, for certain events:
+#### 1.1.10 Notifications
+* **1.1.10.1** Customers shall be able to choose to get notifications concerning one product or any product in a list, for certain events:
     * **1.1.10.1.1** A change in price
     * **1.1.10.1.2** Price of the product goes below a threshold
     * **1.1.10.1.3** An unavailable product becomes available
     * **1.1.10.1.4** A campaign
 
-#### 1.1.11. Recommendations
-* **1.1.11.1.** Customer users shall receive recommendations based on their activity.
+#### 1.1.11 Recommendations
+* **1.1.11.1** Customer users shall receive recommendations based on their activity.
 
-#### 1.1.12. Messaging System
-* **1.1.12.1.** Vendors and admins shall be able to communicate via messaging anytime.
-* **1.1.12.2.** Customers shall be able to start a conversation with a vendor anytime.
-* **1.1.12.3.** Vendors shall be able to reply to a customer anytime but start a conversation with the customer only during an active order.
+#### 1.1.12 Messaging System
+* **1.1.12.1** Vendors and admins shall be able to communicate via messaging anytime.
+* **1.1.12.2** Customers shall be able to start a conversation with a vendor anytime.
+* **1.1.12.3** Vendors shall be able to reply to a customer anytime but start a conversation with the customer only during an active order.
 
-#### 1.1.13. Admin Panel
-* **1.1.13.1.** Admins shall be able to add/remove categories.
-* **1.1.13.2.** Admins shall be able to delete or suspend accounts.
-* **1.1.13.2.** Admins shall be prompted to confirm or not when a product is added.
-* **1.1.13.3.** Admins shall be able to delete products.
-* **1.1.13.4.** Admins shall be able to delete comments.
+#### 1.1.13 Admin Panel
+* **1.1.13.1** Admins shall be able to add/remove categories.
+* **1.1.13.2** Admins shall be able to delete or suspend accounts.
+* **1.1.13.2** Admins shall be prompted to confirm or not when a product is added.
+* **1.1.13.3** Admins shall be able to delete products.
+* **1.1.13.4** Admins shall be able to delete comments.
 
 
 </details>
