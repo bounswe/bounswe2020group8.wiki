@@ -65,11 +65,11 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
     * **1.1.4.3.5** Number of comments
 
 #### 1.1.5 Shopping Cart
-* **1.1.5.1** Customers shall be able to add products to their shopping cart.
-* **1.1.5.1** Customers shall be able to see the price of each product in the cart.
-* **1.1.5.1** Customers shall be able to increase or decrease the quantity of the products.
-* **1.1.5.1** Customers shall be able to delete products from their carts.
-* **1.1.5.1** Customers shall be able to see the total price of the cart.
+* **1.1.5.1** Users shall be able to add products to their shopping cart.
+* **1.1.5.1** Users shall be able to see the price of each product in the cart.
+* **1.1.5.1** Users shall be able to increase or decrease the quantity of the products.
+* **1.1.5.1** Users shall be able to delete products from their carts.
+* **1.1.5.1** Users shall be able to see the total price of the cart.
 
 #### 1.1.6 Lists
 * **1.1.6.1**  Customers shall perform these operations on the lists: creating, naming, deleting.
@@ -153,10 +153,10 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.2.4.3** System shall give the registered users the option to save their credit card information.
 * **1.2.4.4** System shall give options for using a new address or a saved address for the purchase.
 * **1.2.4.5** System shall support two-factor authentication for purchases which sends an e-mail to the buyer's registered mail address for confirmation of purchase.
-* **1.2.4.6** System shall allow customers to add products to their carts.
-* **1.2.4.7** System shall allow customers to remove products from their carts.
-* **1.2.4.8** System shall allow customers to buy products that are just in their carts.
-* **1.2.4.9** System shall allow customers to buy the products in their cart after they supply the information about their payment and address.
+* **1.2.4.6** System shall allow users to add products to their carts.
+* **1.2.4.7** System shall allow users to remove products from their carts.
+* **1.2.4.8** System shall allow users to buy products that are just in their carts.
+* **1.2.4.9** System shall allow users to buy the products in their cart after they supply the information about their payment and address.
 
 #### 1.2.5 Comment and Rate
 * **1.2.5.1** System shall have a rating system out of five for vendors and products.
