@@ -16,7 +16,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
 * [Scenarios](https://github.com/bounswe/bounswe2020group8/wiki/Scenarios)
-* [Questions](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
+* [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
 
 
 <p align="center">
@@ -58,3 +58,4 @@
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%232)
 * [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%233)
 * [Meeting #4 (05.03.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%234)
+* [Customer Meeting #1 (05.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Customer-Meeting-%231)
