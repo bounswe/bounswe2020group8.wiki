@@ -38,7 +38,7 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 <img align="right" width="400" height="200" src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/avengers-endgame-old-captain-america-chris-evans-1566566101.jpg">
 
 ### Persona
-Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood crafts. One day he looked all the stuff accumulated in his workplace and decided to find new home for them using our platform. He is using the platform as a vendor for 2 months.
+Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood crafts. One day he looked all the stuff accumulated in his workplace and decided to find new home for them using our platform. He is using the platform as a vendor for 2 months. Now, a customer asks him about a product, a wooden bowl.
 ### Preconditions
 * He registered as a vendor.
 * He put some products on the platform.
@@ -46,7 +46,7 @@ Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 y
 
 ### Actions
 
-1. He logins.
+1. He logins as a vendor.
 1. He sees a notification that indicates a message has been sent.
 1. He opens the message and reads it. A customer is asking a detail about a product he is selling.
 1. He answers the customer's message.
