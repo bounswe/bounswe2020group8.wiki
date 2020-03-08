@@ -38,18 +38,18 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 <img align="right" width="400" height="200" src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/avengers-endgame-old-captain-america-chris-evans-1566566101.jpg">
 
 ### Persona
-Altan is 63 years old. He is a veteran, who served Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood carfts. One day he looked all the stuff accumulated in his workplace and decided to find new home for them using our platform. He is registered as a vendor some time ago.
+Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood crafts. One day he looked all the stuff accumulated in his workplace and decided to find new home for them using our platform. He is using the platform as a vendor for 2 months.
 ### Preconditions
-* He recently received a new custom order, a wooden bowl.
+* He registered as a vendor.
+* He put some products on the platform.
+* He received a message from a customer about a product.
 
 ### Actions
 
-1. He checks the orders he received.
-1. He chooses one of them and reads the detailed explanation.
-1. He sends a message to his customer to ask a specific detail. 
-1. He visits his inbox.
-1. He opens customer's response and reads it.
-1. He updates the current state of the order to inform the customer.
+1. He logins.
+1. He sees a notification that indicates a message has been sent.
+1. He opens the message and reads it. A customer is asking a detail about a product he is selling.
+1. He answers the customer's message.
 
 ### Acceptance Criteria
 
