@@ -33,9 +33,9 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.1.1** Guest users shall be able to register by providing an e-mail address and password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
 * **1.1.1.2** Guest users should be able to sign up with their Google account.
 * **1.1.1.3** Users shall be able to login with their e-mail and password.
-* **1.1.2.4** Users should be able to login with their Google account.
-* **1.1.2.5** A customer shall be able to create a vendor account with the same credentials and vice versa.
-* **1.1.2.6** A user's customer and vendor accounts which are registered by same e-mail address shall be separated and the user can only be logged into one of them at a time.
+* **1.1.1.4** Users should be able to login with their Google account.
+* **1.1.1.5** A customer shall be able to create a vendor account with the same credentials and vice versa.
+* **1.1.1.6** A user's customer and vendor accounts which are registered by same e-mail address shall be separated and the user can only be logged into one of them at a time.
 
 #### 1.1.2 Profile
 * **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
