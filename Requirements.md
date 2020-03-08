@@ -35,7 +35,7 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.1.3** Users shall be able to login with their e-mail and password.
 * **1.1.2.4** Users should be able to login with their Google account.
 * **1.1.2.5** A customer shall be able to create a vendor account with the same credentials and vice versa.
-* **1.1.2.6** A user's customer and vendor accounts which are registered by same e-mail address shall be seperated and the user can only be logged into one of them at a time.
+* **1.1.2.6** A user's customer and vendor accounts which are registered by same e-mail address shall be separated and the user can only be logged into one of them at a time.
 
 #### 1.1.2 Profile
 * **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
@@ -43,7 +43,7 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
      * **1.1.2.1.2** Address
      * **1.1.2.1.3** Phone number
 * **1.1.2.2** Vendors shall have a profile settings page where they can change their password after they confirm their current passwords.
-* **1.1.2.3** Vendor users shall have a public profile page where they can edit fields:
+* **1.1.2.3** Vendors shall have a public profile page where they can edit fields:
      * **1.1.2.3.1** Name of the company.
      * **1.1.2.3.2** Contact information of the company.
      * **1.1.2.3.3** Location of the store through Google Maps.
@@ -54,28 +54,29 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 
 
 #### 1.1.4 Search
-* **1.1.4.1** Users shall be able to search for products and vendors based on a match between keyword and :
-    * **1.1.4.1.1** Product information: name, categories, material, brand, vendor, description, color, size.
-    * **1.1.4.1.2** Vendor information: name, information related to products that vendor is selling.
-* **1.1.4.2** Users should be able to filter results according to:
-    * **1.1.4.2.1** The average customer review
-    * **1.1.4.2.2** Brand name
-    * **1.1.4.2.3** Vendor name
-    * **1.1.4.2.4** Minimum and maximum price
-    * **1.1.4.2.5** Color
-* **1.1.4.3** Users should be able to sort results according to:
-    * **1.1.4.3.1** Hot sellers
-    * **1.1.4.3.2** Newest ones
-    * **1.1.4.3.3** Price, increasing or decreasing
-    * **1.1.4.3.4** Average customer review
-    * **1.1.4.3.5** Number of comments
+* **1.1.4.1** Users shall be able to choose to search for products or vendors.
+* **1.1.4.2** Users shall be able to search for products based on a match between keyword and product title, category, material, brand, vendor, description, color, size.
+* **1.1.4.3** Users shall be able to search for vendors based on a match between keyword and vendor name.
+* **1.1.4.4** Users shall be able to do semantic search for products.
+* **1.1.4.5** Users should be able to filter results according to:
+    * **1.1.4.5.1** The average customer review
+    * **1.1.4.5.2** Brand name
+    * **1.1.4.5.3** Vendor name
+    * **1.1.4.5.4** Minimum and maximum price
+    * **1.1.4.5.5** Color
+* **1.1.4.6** Users should be able to sort results according to:
+    * **1.1.4.6.1** Hot sellers
+    * **1.1.4.6.2** Newest ones
+    * **1.1.4.6.3** Price, increasing or decreasing
+    * **1.1.4.6.4** Average customer review
+    * **1.1.4.6.5** Number of comments
 
 #### 1.1.5 Shopping Cart
-* **1.1.5.1** Users shall be able to add products to their shopping cart.
-* **1.1.5.2** Users shall be able to see the price of each product in the cart.
-* **1.1.5.3** Users shall be able to increase or decrease the quantity of the products.
-* **1.1.5.4** Users shall be able to delete products from their carts.
-* **1.1.5.5** Users shall be able to see the total price of the cart.
+* **1.1.5.1** Customers and guests shall be able to add products to their shopping cart.
+* **1.1.5.2** Customers and guests shall be able to see the price of each product in the cart.
+* **1.1.5.3** Customers and guests shall be able to increase or decrease the quantity of the products.
+* **1.1.5.4** Customers and guests shall be able to delete products from their carts.
+* **1.1.5.5** Customers and guests shall be able to see the total price of the cart.
 
 #### 1.1.6 Lists
 * **1.1.6.1**  Customers shall perform these operations on the lists: creating, naming, deleting.
@@ -98,7 +99,8 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 * **1.1.8.5** Customers and guests shall be able to view account numbers if they chose EFT.
 * **1.1.8.6** Customers shall enter a new address or use a saved one. Guests shall enter an address.
 * **1.1.8.7** Customers and guests shall be able to use a 3D secure system.
-* **1.1.8.8** Customers and guests shall receive an order tracking number upon payment.
+* **1.1.8.8** Customers and guests shall receive an Order Tracking Number upon payment.
+* **1.1.8.9** Customers and guests shall receive an e-mail about the details of the order.
 
 #### 1.1.9 Comment and Rate
 * **1.1.9.1** Customers shall be able to comment on or rate the products they bought.
