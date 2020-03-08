@@ -24,7 +24,7 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 1. The customer shall view her order page. (Requirement 1.1.7.1)
 1. The customer shall view orders on her order page. (Requirement 1.1.7.2)
 1. The customer shall view details of an order. (Requirement 1.1.7.3)
-1. The customer shall return a product within 30 days after the delivery date. 
+1. The customer shall return a product within 14 days after the delivery date. (Requirement 1.1.7.5)
 1. The system provides information about the return procedure upon a return request.
 1. The customer shall comment on the product. (Requirement 1.1.9.1)
 1. The customer shall rate a product. (Requirement 1.1.9.2)
@@ -46,12 +46,16 @@ Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 y
 
 ### Actions
 
-1. He logins as a vendor.
-1. He sees a notification that indicates a message has been sent.
+1. He logins as a vendor with his e-mail address and password.
+1. He sees that a message has been sent.
 1. He opens the message and reads it. A customer is asking a detail about a product he is selling.
 1. He answers the customer's message.
 
 ### Acceptance Criteria
+1. Users shall be able to login with their e-mail and password. (Requirement 1.1.1.3)
+1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.6)
+1. Customers shall be able to start a conversation with a vendor anytime. (Requirement 1.1.12.2)
+1. Vendors shall be able to reply to a customer anytime. (Requirement 1.1.12.3)
 
 # Scenario 3
 
