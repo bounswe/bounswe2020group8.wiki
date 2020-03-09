@@ -7,10 +7,6 @@
 
 ![](https://user-images.githubusercontent.com/36336198/76250118-b49aaf80-6255-11ea-80af-41aa6f860ca7.jpeg)
 
-1. He searches for Kindle.
-
-![](https://user-images.githubusercontent.com/44112869/76203794-48de2580-6208-11ea-9546-4325c55c6d7f.png)
-
 2. She clicks return on the order with shoes that she wants to return.
 
 ![](https://user-images.githubusercontent.com/36336198/76250182-db58e600-6255-11ea-8d2f-453d4bdda8b4.jpeg)
