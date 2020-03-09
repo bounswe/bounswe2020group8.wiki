@@ -13,12 +13,11 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 * She has given an order to buy a product. After a while, she took her product.
 
 ### Actions
-1. She visits her order page and sees all her orders up to now.
-1. She clicks on the order with shoes that she wants to return. An order details page opens up.
-1. She clicks the return button on the order details page. An information box appears saying success and giving information about the procedure.
-1. She returns to the orders page again.
-1. She writes a comment and shares it.
-1. She rates the product.
+1. She visits her order page.
+1. She clicks return on the order with shoes that she wants to return. 
+1. A pop up opens asking details of the return request.
+1. An information box appears saying success and giving information about the procedure.
+1. She writes a comment, rates the product and shares it.
 
 ### Acceptance Criteria
 1. The customer shall view her order page. (Requirement 1.1.7.1)
