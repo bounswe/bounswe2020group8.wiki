@@ -28,7 +28,31 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 1. The customer shall comment on the product. (Requirement 1.1.9.1)
 1. The customer shall rate a product. (Requirement 1.1.9.2)
 
+# Mockup 1
 
+1. She visits her order page.
+
+![](https://user-images.githubusercontent.com/36336198/76250118-b49aaf80-6255-11ea-80af-41aa6f860ca7.jpeg)
+
+2. She clicks return on the order with shoes that she wants to return.
+
+![](https://user-images.githubusercontent.com/36336198/76250182-db58e600-6255-11ea-8d2f-453d4bdda8b4.jpeg)
+
+3. A pop up opens asking details of the return request.
+
+![](https://user-images.githubusercontent.com/36336198/76250228-f4fa2d80-6255-11ea-832f-bc4530c8d573.jpeg)
+
+4. An information box appears saying success and giving information about the procedure.
+
+![](https://user-images.githubusercontent.com/36336198/76250287-1824dd00-6256-11ea-8733-56335f192ff7.jpeg)
+
+5. She clicks on comment and rate.
+
+![](https://user-images.githubusercontent.com/36336198/76250361-45718b00-6256-11ea-9289-2d184558fc0a.jpeg)
+
+6. She writes a comment, rates the product and shares it.
+
+![](https://user-images.githubusercontent.com/36336198/76250377-4f938980-6256-11ea-8738-9564dec37a16.jpeg)
 
 # Scenario 2
 
@@ -55,6 +79,20 @@ Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 y
 1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.6)
 1. Customers shall be able to start a conversation with a vendor anytime. (Requirement 1.1.12.2)
 1. Vendors shall be able to reply to a customer anytime. (Requirement 1.1.12.3)
+
+# Mockup 2
+
+1. He logins as a vendor with his e-mail address and password.
+
+![](https://github.com/bounswe/bounswe2020group8/blob/master/mockups/mockup-2-1.png)
+
+2. He sees that a message has been sent.
+
+![](https://github.com/bounswe/bounswe2020group8/blob/master/mockups/mockup-2-2.png)
+
+3. He opens the message and reads it. A customer is asking a detail about a product he is selling.
+
+4. He answers the customer's message.
 
 # Scenario 3
 
@@ -89,3 +127,46 @@ Mehmet is a 21 years old University student studying economics. He loves reading
 * The guest user shall buy a product with an email address. (Requirement 1.1.8.2)
 * The guest user shall pay via credit card. (Requirement 1.1.8.3)
 * The guest user shall enter an address. (Requirement 1.1.8.6)
+
+# Mockup 3
+
+0. He enters the website
+
+![](https://user-images.githubusercontent.com/44112869/76203676-16342d00-6208-11ea-85d6-0f13cc747a2b.png)
+
+1. He searches for Kindle.
+
+![](https://user-images.githubusercontent.com/44112869/76203794-48de2580-6208-11ea-9546-4325c55c6d7f.png)
+
+2. He sorts by price, in ascending order.
+
+![](https://user-images.githubusercontent.com/44112869/76203806-4c71ac80-6208-11ea-9a75-be4562d748bb.png)
+
+3. He goes to the specific page of Kindle he wants to buy.
+4. He looks at the rate of vendor and product.
+
+![](https://user-images.githubusercontent.com/44112869/76203812-4ed40680-6208-11ea-9ba4-60f11c7bfee9.png)
+
+5. He goes to the comments and reads comments about the product.
+
+![](https://user-images.githubusercontent.com/44112869/76203819-509dca00-6208-11ea-9cee-7de4105fe36d.png)
+
+6. He adds this Kindle to his cart.
+
+![](https://user-images.githubusercontent.com/44112869/76203825-52678d80-6208-11ea-91ff-1ece0eca8a19.png)
+
+7. He goes to the cart page to confirm and gets a warning saying that whether he should log in or continue as a guest.
+
+
+![](https://user-images.githubusercontent.com/44112869/76203828-54315100-6208-11ea-8457-169d49016381.png)
+
+
+9. He gives his address info and google account for shipment and chooses to pay by credit card then completes the purchase.
+
+
+![](https://user-images.githubusercontent.com/44112869/76203830-55fb1480-6208-11ea-9815-f02a86befd94.png)
+
+![](https://user-images.githubusercontent.com/44112869/76203832-572c4180-6208-11ea-8c41-e70f4f93b003.png)
+
+
+![](https://user-images.githubusercontent.com/44112869/76203835-58f60500-6208-11ea-8f1e-4437c1e4cefa.png)
