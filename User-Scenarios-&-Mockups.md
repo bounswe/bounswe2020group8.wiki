@@ -92,7 +92,11 @@ Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 y
 
 3. He opens the message and reads it. A customer is asking a detail about a product he is selling.
 
+![](https://user-images.githubusercontent.com/57778844/76346581-508bf000-6316-11ea-8d1c-14a8e0d48294.jpg)
+
 4. He answers the customer's message.
+
+![](https://user-images.githubusercontent.com/57778844/76346588-5386e080-6316-11ea-91ca-7bf19b779896.jpg)
 
 # Scenario 3
 
