@@ -15,9 +15,8 @@
 
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
-* [Scenarios](https://github.com/bounswe/bounswe2020group8/wiki/Scenarios)
-* [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2020group8/wiki/Scenarios)
+* [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
 
 <p align="center">
 :mag: <b>Research</b>
