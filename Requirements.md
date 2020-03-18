@@ -20,14 +20,13 @@
 * **Order Details Page**: A page associated with one order, that contains Order Details.
 * **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, canceled by customer, canceled by vendor, returned), order date, delivery date if delivered.
 * **Semantic Search**: It denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
+* **Campaign**: A special offer for potential buyers (customers or guests) made by vendors to increase sales. A campaign might be valid for a specified period of time.
 
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
 
 <details>
 <summary> <b>  1.1 USER REQUIREMENTS </b> </summary>
-
-Our platform has four types of users: **guest**, **customer**, **vendor**, or **admin**. The registered user includes customer, vendor, and admin.
 
 #### 1.1.1 Registration and Login
 * **1.1.1.1** Guest users shall be able to register by providing an e-mail address and password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
@@ -50,26 +49,24 @@ Our platform has four types of users: **guest**, **customer**, **vendor**, or **
 
 #### 1.1.3 Products
 * **1.1.3.1** Users shall be able to view the page of products.
-* **1.1.3.2** Vendors shall be able to sell the same product.
-
 
 #### 1.1.4 Search
 * **1.1.4.1** Users shall be able to choose to search for products or vendors.
-* **1.1.4.2** Users shall be able to search for products based on a match between keyword and product title, category, material, brand, vendor, description, color, size.
-* **1.1.4.3** Users shall be able to search for vendors based on a match between keyword and vendor name.
-* **1.1.4.4** Users shall be able to do semantic search for products.
-* **1.1.4.5** Users should be able to filter results according to:
-    * **1.1.4.5.1** The average customer review
-    * **1.1.4.5.2** Brand name
-    * **1.1.4.5.3** Vendor name
-    * **1.1.4.5.4** Minimum and maximum price
-    * **1.1.4.5.5** Color
-* **1.1.4.6** Users should be able to sort results according to:
-    * **1.1.4.6.1** Hot sellers
-    * **1.1.4.6.2** Newest ones
-    * **1.1.4.6.3** Price, increasing or decreasing
-    * **1.1.4.6.4** Average customer review
-    * **1.1.4.6.5** Number of comments
+    * **1.1.4.1.1** Users shall be able to search for products based on a match between keyword and product title, category, material, brand, vendor, description, color, size.
+    * **1.1.4.1.2** Users shall be able to search for vendors based on a match between keyword and vendor name.
+* **1.1.4.2** Users shall be able to do semantic search for products.
+* **1.1.4.3** Users shall be able to filter results according to:
+    * **1.1.4.3.1** The average customer review
+    * **1.1.4.3.2** Brand name
+    * **1.1.4.3.3** Vendor name
+    * **1.1.4.3.4** Minimum and maximum price
+    * **1.1.4.3.5** Color
+* **1.1.4.4** Users shall be able to sort results according to:
+    * **1.1.4.4.1** Hot sellers
+    * **1.1.4.4.2** Newest ones
+    * **1.1.4.4.3** Price, increasing or decreasing
+    * **1.1.4.4.4** Average customer review
+    * **1.1.4.4.5** Number of comments
 
 #### 1.1.5 Shopping Cart
 * **1.1.5.1** Customers and guests shall be able to add products to their shopping cart.
