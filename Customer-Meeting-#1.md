@@ -15,3 +15,5 @@
 - [ ] Ömer Topuz 
 
 # Details
+
+You can find Questions&Answers [here](https://github.com/bounswe/bounswe2020group8/wiki/Questions).
