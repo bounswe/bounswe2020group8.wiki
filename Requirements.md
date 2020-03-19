@@ -222,7 +222,7 @@
 <details>
 <summary> <b> 2.1 SECURITY </b> </summary>
 
-* **2.1.1** Each user should have a password that contains numbers or characters between 6 and 20; the password must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
+* **2.1.1** Each user shall have a password that contains numbers or characters between 6 and 20; the password must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
 * **2.1.2** All user passwords shall be stored with encryption in the database using SHA-256. 
 
 </details>
@@ -231,7 +231,7 @@
 <summary> <b> 2.2 PRIVACY </b> </summary>
 
 * **2.2.1** All user data shall be processed according to KVKK and GDPR.
-* **2.2.1** The system shall take consent from the user to store the location of the user.
+* **2.2.2** The system shall take consent from the user to store the location of the user.
 </details>
 
 
@@ -261,7 +261,7 @@
 </details>
 
 <details>
-<summary> <b> 2.6 ANNOTATIONS </b> </summary>
+<summary> <b> 2.6 STANDARTS </b> </summary>
 
 * **2.6.1** System shall follow the standards introduced by the World Wide Web Consortium (W3C).
 * **2.6.2** Platform should support the W3C Activity Streams protocol.
