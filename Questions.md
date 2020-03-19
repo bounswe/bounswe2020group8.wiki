@@ -93,6 +93,8 @@
    Yes, it is mandatory. If the user chooses, we can apply an exact search.
 
 **24.** What is the return policy? Is cargo charge on the customer? If not, is a cargo code OK?
+   
+   There will be a button for return. After clicking, one will receive a cargo code to return the good without extra cost.
 
 **25.** Will return reason be asked?
 
@@ -100,7 +102,11 @@
 
 **26.** Is this kind of notification possible: New arrivals that match a set of properties: category, color, size.
 
+  Yes.
+
 **27.** Vendor: is the name of the person necessary?
+
+  Yes.
 
 **28.** Validation of requirement 1.1.4.1.
 
