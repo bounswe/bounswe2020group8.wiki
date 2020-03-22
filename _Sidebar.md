@@ -16,6 +16,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2020group8/wiki/User-Scenarios-&-Mockups)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Use-Case-Diagram)
 * [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
 
 <p align="center">
@@ -25,6 +26,7 @@
 ---
 
 * [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
+* [Use Case Research](https://github.com/bounswe/bounswe2020group8/wiki/About-Use-Case-Diagram-and-Examples)
 
 
 
