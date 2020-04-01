@@ -1,3 +1,4 @@
 Here is our Use Case Diagram:
 
-![Use case diagram](https://user-images.githubusercontent.com/32341138/77248968-d5e49e00-6c4e-11ea-8a81-8d62e5a65924.png)
+![Use case diagram](https://user-images.githubusercontent.com/32341138/78146168-764e7580-743a-11ea-9116-5923815300d8.png)
+
