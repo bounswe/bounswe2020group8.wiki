@@ -21,6 +21,8 @@
 * **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, canceled by customer, canceled by vendor, returned), order date, delivery date if delivered.
 * **Semantic Search**: It denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
 * **Campaign**: A special offer for potential buyers (customers or guests) made by vendors to increase sales. A campaign might be valid for a specified period of time.
+* **Credential**: An e-mail & password pair, or a Google account; used to authorize a user while logging in.
+* **Strong Password**: A string that contains numbers or characters of length between 6 and 20. It must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
 
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
@@ -29,12 +31,13 @@
 <summary> <b>  1.1 USER REQUIREMENTS </b> </summary>
 
 #### 1.1.1 Registration and Login
-* **1.1.1.1** Guest users shall be able to register by providing an e-mail address and password. If a guest user wants to register as a vendor, they shall also provide at least one location of their store through Google Maps.
-* **1.1.1.2** Guest users should be able to sign up with their Google account.
-* **1.1.1.3** Users shall be able to login with their e-mail and password.
-* **1.1.1.4** Users should be able to login with their Google account.
-* **1.1.1.5** A customer shall be able to create a vendor account with the same credentials and vice versa.
-* **1.1.1.6** Users shall choose to login as a customer or a vendor.
+* **1.1.1.1** Users shall be able to register as a customer by providing an e-mail address, and a strong password. 
+* **1.1.1.1** Users shall be able to register as a vendor by providing an e-mail address, a strong password, and one or more location of their stores through Google Maps. 
+* **1.1.1.2** Users should be able to use a Google account instead of e-mail & password while registering.
+* **1.1.1.3** Registered users shall be able to login as a customer or a vendor.
+* **1.1.1.4** Registered users shall be able to login with their e-mail and password.
+* **1.1.1.5** Registered users should be able to login with their Google account.
+* **1.1.1.6** A customer shall be able to create a vendor account with the same credentials and vice versa.
 
 #### 1.1.2 Profile
 * **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
@@ -222,7 +225,7 @@
 <details>
 <summary> <b> 2.1 SECURITY </b> </summary>
 
-* **2.1.1** Each user shall have a password that contains numbers or characters between 6 and 20; the password must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
+* **2.1.1** Each user shall have a strong password.
 * **2.1.2** All user passwords shall be stored with encryption in the database using SHA-256. 
 
 </details>
