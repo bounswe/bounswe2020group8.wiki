@@ -86,10 +86,16 @@
 * **1.1.7.1** Registered users shall have an Orders Page where all the active/inactive orders are listed.
 * **1.1.7.2** Guests who previously placed an order shall be able to enter to the Order Details Page by providing their e-mail (the one given at the order) and Order Tracking Number.
 * **1.1.7.3** All users shall be to see Order Details on the Order Details Page.
-* **1.1.7.4** Users shall be able to cancel any active order on the Order Details Page.
+* **1.1.7.4** Users shall be able to cancel orders that have not been shipped yet on the Order Details Page.
 * **1.1.7.5** Customers and guests shall be able to return an inactive order within 14 days after delivery.
-* **1.1.7.6** Customers should be able to see their scores based on the money that they spent so far on the platform.
-* **1.1.7.7** Vendors should be able to see the money that they earned so far on the platform.
+* **1.1.7.6** Customers and guests who want to return a product shall choose a cargo company from the contracted ones for delivery.
+* **1.1.7.7** Customers and guests who have chosen a company that transports returns for free, shall receive a cargo code to send the product free of charge.
+* **1.1.7.8** Vendor shall accept the return or not, according to the condition of the product.
+* **1.1.7.9** Upon acceptance of return of a product by vendor, customer/guest shall get refund.
+* **1.1.7.10** Upon acceptance, customers shall also get cancellation of increase in points due to that product(s).
+* **1.1.7.11** Upon rejection of a return request, customer/guest shall receive the products again.
+* **1.1.7.12** Customers shall be able to see their scores based on the money that they spent so far on the platform.
+* **1.1.7.13** Vendors shall be able to see the money that they earned so far on the platform.
 
 #### 1.1.8 Purchase
 * **1.1.8.1** Customers and guests shall be able to purchase the products on their shopping carts.
