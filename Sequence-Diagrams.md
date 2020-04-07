@@ -8,7 +8,7 @@
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/add_product.png)
 ### 5. Add to Cart
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/addToCart.png)
-### 6. Message to Admin
+### 6. Send Message
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/sendMessage.png)
 ### 7. Search for a Product
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/search.png)
