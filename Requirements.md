@@ -91,22 +91,24 @@
 * **1.1.7.6** Customers and guests who want to return a product shall choose a cargo company from the contracted ones for delivery.
 * **1.1.7.7** Customers and guests who have chosen a company that transports returns for free, shall receive a cargo code to send the product free of charge.
 * **1.1.7.8** Vendor shall accept the return or not, according to the condition of the product.
-* **1.1.7.9** Upon acceptance of return of a product by vendor, customer/guest shall get refund.
-* **1.1.7.10** Upon acceptance, customers shall also get cancellation of increase in points due to that product(s).
+* **1.1.7.9** Upon acceptance of a return request, customer/guest shall get refund.
+* **1.1.7.10** Upon acceptance of a return request, customers shall also get cancellation of increase in points due to that product(s).
 * **1.1.7.11** Upon rejection of a return request, customer/guest shall receive the products again.
 * **1.1.7.12** Customers shall be able to see their scores based on the money that they spent so far on the platform.
 * **1.1.7.13** Vendors shall be able to see the money that they earned so far on the platform.
 
 #### 1.1.8 Purchase
-* **1.1.8.1** Customers and guests shall be able to purchase the products on their shopping carts.
-* **1.1.8.2** Guests shall provide an e-mail address to proceed to payment.
-* **1.1.8.3** Customers and guests shall choose between those payment methods: credit/debit card, or EFT.
-* **1.1.8.4** Customers and guests shall provide card information if they chose credit/debit card. Customers shall be able to use a saved one.
-* **1.1.8.5** Customers and guests shall be able to view account numbers if they chose EFT.
-* **1.1.8.6** Customers shall enter a new address or use a saved one. Guests shall enter an address.
-* **1.1.8.7** Customers and guests shall be able to use a 3D secure system.
-* **1.1.8.8** Customers and guests shall receive an Order Tracking Number upon payment.
-* **1.1.8.9** Customers and guests shall receive an e-mail about the details of the order.
+* **1.1.8.1** Customers and guests shall be able to purchase the products in their shopping carts.
+* **1.1.8.2** Guests shall login, or provide an e-mail address to proceed to payment.
+* **1.1.8.3** Customers and guests shall choose between those payment methods: credit/debit card, EFT.
+* **1.1.8.4** Customers who have chosen credit/debit card shall either provide card information or use a saved one in case there is any.
+* **1.1.8.5** Guests who have chosen credit/debit card shall provide card information.
+* **1.1.8.6** Customers and guests who have chosen EFT shall receive the IBAN number.
+* **1.1.8.7** Customers shall either enter a new address or use a saved one.
+* **1.1.8.8** Guests shall enter an address.
+* **1.1.8.9** Customers and guests shall be able to use a 3D secure system.
+* **1.1.8.10** Customers and guests shall receive an Order Tracking Number upon payment.
+* **1.1.8.11** Customers and guests shall receive an e-mail about the details of the order.
 
 #### 1.1.9 Comment and Rate
 * **1.1.9.1** Customers shall be able to comment on or rate the products they bought.
@@ -132,9 +134,9 @@
 #### 1.1.13 Admin Panel
 * **1.1.13.1** Admins shall be able to add/remove categories.
 * **1.1.13.2** Admins shall be able to delete or suspend accounts.
-* **1.1.13.2** Admins shall be prompted to confirm or not when a product is added.
-* **1.1.13.3** Admins shall be able to delete products.
-* **1.1.13.4** Admins shall be able to delete comments.
+* **1.1.13.3** Admins shall confirm or not when a product is added.
+* **1.1.13.4** Admins shall be able to delete products.
+* **1.1.13.5** Admins shall be able to delete comments.
 
 
 </details>
