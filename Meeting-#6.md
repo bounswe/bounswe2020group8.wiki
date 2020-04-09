@@ -1,6 +1,6 @@
     Date: 09.05.2020
     Time: 12.00 - 13.00
-    Location: Zoom meeting
+    Platform: Zoom meeting
 
 Attendees
 - [x]  Yasin Kaya
@@ -18,15 +18,18 @@ Attendees
 # Agenda
 
 1. Splitting the tasks of the remaining assignments
-2. Going over the issues
+2. Going over the issues/feedbacks
 
 # Meeting Notes
 
-1.
+1. We took suggestions for our project name. Everybody adds their suggestions to [the relevant issue](https://github.com/bounswe/bounswe2020group8/issues/27). Göksu will create a Doodle for decision.
+2. We discussed our open issues. 
+3. We looked over the unhandled feedbacks. This week, we will take action, according to given feedback. Afra Akbaş, Göksu Başer, Oğuzhan Özboyacı are responsible for the [requirements review](https://github.com/bounswe/bounswe2020group8/issues/29).
+4. We decided to complete and review the sequence diagram. Onur Enginer, Ömer Topuz, Nursima Çelik, Yasin Kaya will make some necessary changes.
 
 # Action List
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
 | 1 | Requirements review | Afra Akbaş, Göksu Başer, Oğuzhan Özboyacı | 14.04.2020 23.59 |  |
-| 2 | Sequence review | Onur Enginer, Ömer Topuz, Nursima Çelik, Yasin Kaya | 17.03.2020 23.59 | |
+| 2 | Sequence diagram review | Onur Enginer, Ömer Topuz, Nursima Çelik, Yasin Kaya | 17.03.2020 23.59 | |
 | 3 | Create doodle for group name | Göksu Başer | 12.04.2020 23.59 |  |
