@@ -22,7 +22,7 @@ Attendees
 
 # Meeting Notes
 
-1. We took suggestions for our project name. Everybody adds their suggestions to [the relevant issue](https://github.com/bounswe/bounswe2020group8/issues/27). Göksu will create a Doodle for decision.
+1. We took suggestions for our project name. Everybody adds their suggestions to [the relevant issue](https://github.com/bounswe/bounswe2020group8/issues/27). Alperen will create a Doodle for decision.
 2. We discussed our open issues. 
 3. We looked over the unhandled feedbacks. This week, we will take action, according to given feedback. Afra Akbaş, Göksu Başer, Oğuzhan Özboyacı are responsible for the [requirements review](https://github.com/bounswe/bounswe2020group8/issues/29).
 4. We decided to complete and review the sequence diagram. Onur Enginer, Ömer Topuz, Nursima Çelik, Yasin Kaya will make some necessary changes.
@@ -32,4 +32,4 @@ Attendees
 | :-------: | ----------- | ----------- | :------: | :-------------: |
 | 1 | Requirements review | Afra Akbaş, Göksu Başer, Oğuzhan Özboyacı | 14.04.2020 23.59 |  |
 | 2 | Sequence diagram review | Onur Enginer, Ömer Topuz, Nursima Çelik, Yasin Kaya | 17.03.2020 23.59 | |
-| 3 | Create doodle for group name | Göksu Başer | 12.04.2020 23.59 |  |
+| 3 | Create doodle for group name | Alperen Durak | 12.04.2020 23.59 |  |
