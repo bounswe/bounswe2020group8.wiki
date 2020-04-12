@@ -18,7 +18,7 @@
 * **Order Tracking Number**: A unique 9 digit number associated with an order.
 * **Orders Page**: A page where all the order history can be seen. Customers and vendors have an orders page.
 * **Order Details Page**: A page associated with one order, that contains Order Details.
-* **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, canceled by customer, canceled by vendor, returned), order date, delivery date if delivered.
+* **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, canceled by the customer, canceled by the vendor, returned), order date, delivery date if delivered.
 * **Semantic Search**: It denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
 * **Campaign**: A special offer for potential buyers (customers or guests) made by vendors to increase sales. A campaign might be valid for a specified period of time.
 * **Credential**: An e-mail & password pair, or a Google account; used to authorize a user while logging in.
@@ -32,12 +32,12 @@
 
 #### 1.1.1 Registration and Login
 * **1.1.1.1** Users shall be able to register as a customer by providing an e-mail address, and a strong password. 
-* **1.1.1.1** Users shall be able to register as a vendor by providing an e-mail address, a strong password, and one or more location of their stores through Google Maps. 
-* **1.1.1.2** Users should be able to use a Google account instead of e-mail & password while registering.
-* **1.1.1.3** Registered users shall be able to login as a customer or a vendor.
-* **1.1.1.4** Registered users shall be able to login with their e-mail and password.
-* **1.1.1.5** Registered users should be able to login with their Google account.
-* **1.1.1.6** A customer shall be able to create a vendor account with the same credentials and vice versa.
+* **1.1.1.2** Users shall be able to register as a vendor by providing an e-mail address, a strong password, and one or more locations of their stores through Google Maps. 
+* **1.1.1.3** Users should be able to use a Google account instead of e-mail & password while registering.
+* **1.1.1.4** Registered users shall be able to log in as a customer or a vendor.
+* **1.1.1.5** Registered users shall be able to login with their e-mail and password.
+* **1.1.1.6** Registered users should be able to login with their Google account.
+* **1.1.1.7** A customer shall be able to create a vendor account with the same credentials and vice versa.
 
 #### 1.1.2 Profile
 * **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
@@ -57,7 +57,7 @@
 * **1.1.4.1** Users shall be able to choose to search for products or vendors.
     * **1.1.4.1.1** Users shall be able to search for products based on a match between keyword and product title, category, material, brand, vendor, description, color, size.
     * **1.1.4.1.2** Users shall be able to search for vendors based on a match between keyword and vendor name.
-* **1.1.4.2** Users shall be able to do semantic search for products.
+* **1.1.4.2** Users shall be able to do a semantic search for products.
 * **1.1.4.3** Users shall be able to filter results according to:
     * **1.1.4.3.1** The average customer review
     * **1.1.4.3.2** Brand name
@@ -91,19 +91,19 @@
 * **1.1.7.6** Customers and guests who want to return a product shall choose a cargo company from the contracted ones for delivery.
 * **1.1.7.7** Customers and guests who have chosen a company that transports returns for free, shall receive a cargo code to send the product free of charge.
 * **1.1.7.8** Vendor shall accept the return or not, according to the condition of the product.
-* **1.1.7.9** Upon acceptance of a return request, customer/guest shall get refund.
-* **1.1.7.10** Upon acceptance of a return request, customers shall also get cancellation of increase in points due to that product(s).
-* **1.1.7.11** Upon rejection of a return request, customer/guest shall receive the products again.
+* **1.1.7.9** Upon acceptance of a return request, the customer/guest shall get a refund.
+* **1.1.7.10** Upon acceptance of a return request, customers shall also get cancellation of an increase in points due to that product(s).
+* **1.1.7.11** Upon rejection of a return request, the customer/guest shall receive the products again.
 * **1.1.7.12** Customers shall be able to see their scores based on the money that they spent so far on the platform.
 * **1.1.7.13** Vendors shall be able to see the money that they earned so far on the platform.
 
 #### 1.1.8 Purchase
 * **1.1.8.1** Customers and guests shall be able to purchase the products in their shopping carts.
-* **1.1.8.2** Guests shall login, or provide an e-mail address to proceed to payment.
+* **1.1.8.2** Guests shall log in, or provide an e-mail address to proceed to payment.
 * **1.1.8.3** Customers and guests shall choose between those payment methods: credit/debit card, EFT.
 * **1.1.8.4** Customers who have chosen credit/debit card shall either provide card information or use a saved one in case there is any.
 * **1.1.8.5** Guests who have chosen credit/debit card shall provide card information.
-* **1.1.8.6** Customers and guests who have chosen EFT shall receive the IBAN number.
+* **1.1.8.6** Customers and guests who have chosen EFT shall receive the IBAN.
 * **1.1.8.7** Customers shall either enter a new address or use a saved one.
 * **1.1.8.8** Guests shall enter an address.
 * **1.1.8.9** Customers and guests shall be able to use a 3D secure system.
@@ -124,12 +124,13 @@
     * **1.1.10.1.4** A campaign
 
 #### 1.1.11 Recommendations
-* **1.1.11.1** Customer users shall receive recommendations based on their activity.
+* **1.1.11.1** Customer users shall receive product recommendations based on their activity.
 
 #### 1.1.12 Messaging System
 * **1.1.12.1** Vendors and admins shall be able to communicate via messaging anytime.
-* **1.1.12.2** Customers shall be able to start a conversation with a vendor anytime.
-* **1.1.12.3** Vendors shall be able to reply to a customer anytime but start a conversation with the customer only during an active order.
+* **1.1.12.2** Customers shall be able to start a conversation with a vendor after purchasing a product from that vendor.
+* **1.1.12.3** Vendors shall be able to start a conversation with the customer only during an active order.
+* **1.1.12.4** Vendors shall be able to reply to a customer until the period of order cancellation ends.
 
 #### 1.1.13 Admin Panel
 * **1.1.13.1** Admins shall be able to add/remove categories.
@@ -233,7 +234,7 @@
 <details>
 <summary> <b> 2.1 SECURITY </b> </summary>
 
-* **2.1.1** Each user shall have a strong password.
+* **2.1.1** Each user should have a strong password.
 * **2.1.2** All user passwords shall be stored with encryption in the database using SHA-256. 
 
 </details>
@@ -242,7 +243,9 @@
 <summary> <b> 2.2 PRIVACY </b> </summary>
 
 * **2.2.1** All user data shall be processed according to KVKK and GDPR.
-* **2.2.2** The system shall take consent from the user to store the location of the user.
+* **2.2.2** The system shall take consent from the user to store the name, age, and gender of the user while he/she signs up.
+* **2.2.3** The system shall take consent from the user to store the location of the user.
+* **2.2.4** The system shall take consent from the user to store the card information of the user after he/she made a purchase.
 </details>
 
 
