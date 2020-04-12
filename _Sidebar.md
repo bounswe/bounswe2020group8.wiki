@@ -40,7 +40,7 @@
 ---
 
 * [Afra Akbaş](https://github.com/bounswe/bounswe2020group8/wiki/Afra-Akba%C5%9F)
-* Ali Alperen Durak
+* [Ali Alperen Durak](https://github.com/bounswe/bounswe2020group8/wiki/Ali-Alperen-Durak)
 * [Burak Berk Özer](https://github.com/bounswe/bounswe2020group8/wiki/Burak-Berk-Özer)
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2020group8/wiki/A.-Emre-Y%C4%B1lmaz)
 * [Göksu Başer](https://github.com/bounswe/bounswe2020group8/wiki/G%C3%B6ksu-Ba%C5%9Fer)
