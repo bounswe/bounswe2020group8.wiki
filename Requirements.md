@@ -145,22 +145,22 @@
 <summary> <b> 1.2 SYSTEM REQUIREMENTS </b> </summary>
 
 #### 1.2.1. Registration and Login
-* **1.2.1.1** System shall allow guests to register via e-mail and password or their google account as a customer, vendor, or admin.
-* **1.2.1.2** System shall allow users to login via their e-mail and password or their google account.
+* **1.2.1.1** System shall allow guest users to register via e-mail and password or their google account as a customer, vendor.
+* **1.2.1.2** System shall allow guest users to login via their e-mail and password or their google account.
 * **1.2.1.3** System shall require users to verify their e-mail via a link sent to their e-mail.
-* **1.2.1.4** System shall send an information message to the user after 5 unsuccessful login attempts.
-* **1.2.1.5** System shall give a warning when the user tries to signup with a weak password.
+* **1.2.1.4** System shall send an warning message after 5 unsuccessful login attempts to the mail address that wants to login, about someone else may try to login with his/her account.
+* **1.2.1.5** System shall give a warning when the user tries to signup with shorter than 8 character, at least an uppercase character, a lowercase character and a number.
 
 #### 1.2.2 Profile Management
 * **1.2.2.1**  System shall store user names, e-mail addresses, passwords, addresses, phone numbers, full names, and birth dates of each registered customer.
 * **1.2.2.2** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names, the location from Google Maps of each registered vendor.
-* **1.2.2.3** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names of each registered admin.
+* **1.2.2.3** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names of each registered vendor; profile pictures, user names, e-mail addresses, passwords,  phone numbers, full names of each registered customer. 
 
 #### 1.2.3 Search
 * **1.2.3.1** System shall allow keyword and semantic search for users.
 * **1.2.3.2** System shall allow users to filter products by product-rate, brand, vendor-rate, price, color, and shipment information.
 * **1.2.3.3** System shall allow users to sort by search results by their selling numbers, date of release, price, amount of user interaction and the average rating.
-* **1.2.3.4** System shall have categories for products has a similar feature.
+* **1.2.3.4** System shall have categories for products that has similar feature.
 * **1.2.3.5** System shall allow users to search for products categorically.
 * **1.2.3.6** System shall distinguish the same products which are sold by different vendors.
 
@@ -171,9 +171,9 @@
 * **1.2.4.4** System shall give options for using a new address or a saved address for the purchase.
 * **1.2.4.5** System shall support two-factor authentication for purchases which sends an e-mail to the buyer's registered mail address for confirmation of purchase.
 * **1.2.4.6** System shall allow users to add products to their carts.
-* **1.2.4.7** System shall allow users to remove products from their carts.
-* **1.2.4.8** System shall allow users to buy products that are just in their carts.
-* **1.2.4.9** System shall allow users to buy the products in their cart after they supply the information about their payment and address.
+* **1.2.4.7** System shall allow customers and guest users to remove products from their carts.
+* **1.2.4.8** System shall allow customers and guest users to buy products that are just in their carts.
+* **1.2.4.9** System shall allow customers and guest users to buy the products in their cart after they supply the information about their payment and address.
 
 #### 1.2.5 Comment and Rate
 * **1.2.5.1** System shall have a rating system out of five for vendors and products.
