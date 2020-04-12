@@ -23,6 +23,8 @@
 * **Campaign**: A special offer for potential buyers (customers or guests) made by vendors to increase sales. A campaign might be valid for a specified period of time.
 * **Credential**: An e-mail & password pair, or a Google account; used to authorize a user while logging in.
 * **Strong Password**: A string that contains numbers or characters of length between 6 and 20. It must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
+* **Gift Card**: A special code used in place of a specified amount of money. This code can be obtained in several different ways. Such as from special events or returned orders if the customer agrees with the vendor or some vendors may sell gift cards as gifts for other customers.
+* **Discount Code**: A special code that provides a discount to certain items. This code can be obtained from special events
 
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
@@ -101,8 +103,8 @@
 * **1.1.8.1** Customers and guests shall be able to purchase the products in their shopping carts.
 * **1.1.8.2** Guests shall log in, or provide an e-mail address to proceed to payment.
 * **1.1.8.3** Customers and guests shall choose between those payment methods: credit/debit card, EFT.
-* **1.1.8.4** Customers who have chosen credit/debit card shall either provide card information or use a saved one in case there is any.
-* **1.1.8.5** Guests who have chosen credit/debit card shall provide card information.
+* **1.1.8.4** Customers who have chosen credit/debit cards shall either provide card information or use a saved one in case there is any.
+* **1.1.8.5** Guests who have chosen credit/debit cards shall provide card information.
 * **1.1.8.6** Customers and guests who have chosen EFT shall receive the IBAN.
 * **1.1.8.7** Customers shall either enter a new address or use a saved one.
 * **1.1.8.8** Guests shall enter an address.
@@ -145,87 +147,80 @@
 <summary> <b> 1.2 SYSTEM REQUIREMENTS </b> </summary>
 
 #### 1.2.1. Registration and Login
-* **1.2.1.1** System shall allow guest users to register via e-mail and password or their google account as a customer, vendor.
-* **1.2.1.2** System shall allow guest users to login via their e-mail and password or their google account.
-* **1.2.1.3** System shall require users to verify their e-mail via a link sent to their e-mail.
-* **1.2.1.4** System shall send an warning message after 5 unsuccessful login attempts to the mail address that wants to login, about someone else may try to login with his/her account.
-* **1.2.1.5** System shall give a warning when the user tries to signup with shorter than 8 character, at least an uppercase character, a lowercase character and a number.
+* **1.2.1.1** The system shall allow guest users to register via e-mail and password or their google account as a customer, vendor.
+* **1.2.1.2** The system shall allow guest users to login via their e-mail and password or their google account.
+* **1.2.1.3** The system shall require users to verify their e-mail via a link sent to their e-mail.
+* **1.2.1.4** The system shall send a warning message after 5 unsuccessful login attempts to the mail address that wants to log in, about someone else may try to login with his/her account.
+* **1.2.1.5** The system shall give a warning when the user tries to signup with shorter than 8 characters, at least an uppercase character, a lowercase character, and a number.
 
 #### 1.2.2 Profile Management
-* **1.2.2.1**  System shall store user names, e-mail addresses, passwords, addresses, phone numbers, full names, and birth dates of each registered customer.
-* **1.2.2.2** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names, the location from Google Maps of each registered vendor.
-* **1.2.2.3** System shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names of each registered vendor; profile pictures, user names, e-mail addresses, passwords,  phone numbers, full names of each registered customer. 
+* **1.2.2.1**  The system shall store user names, e-mail addresses, passwords, addresses, phone numbers, full names, and birth dates of each registered customer.
+* **1.2.2.2** The system shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names, the location from Google Maps of each registered vendor.
+* **1.2.2.3** The system shall store profile pictures, user names, e-mail addresses, passwords, store address, phone numbers, full names of each registered vendor; profile pictures, user names, e-mail addresses, passwords,  phone numbers, full names of each registered customer. 
 
 #### 1.2.3 Search
-* **1.2.3.1** System shall allow keyword and semantic search for users.
-* **1.2.3.2** System shall allow users to filter products by product-rate, brand, vendor-rate, price, color, and shipment information.
-* **1.2.3.3** System shall allow users to sort by search results by their selling numbers, date of release, price, amount of user interaction and the average rating.
-* **1.2.3.4** System shall have categories for products that has similar feature.
-* **1.2.3.5** System shall allow users to search for products categorically.
-* **1.2.3.6** System shall distinguish the same products which are sold by different vendors.
+* **1.2.3.1** The system shall allow keyword and semantic search for users.
+* **1.2.3.2** The system shall allow users to filter products by product-rate, brand, vendor-rate, price, color, and shipment information.
+* **1.2.3.3** The system shall allow users to sort by search results by their selling numbers, date of release, price, amount of user interaction and the average rating.
+* **1.2.3.4** The system shall have categories for products that have a similar feature.
+* **1.2.3.5** The system shall allow users to search for products categorically.
+* **1.2.3.6** The system shall distinguish the same products which are sold by different vendors.
 
 #### 1.2.4 Purchase
-* **1.2.4.1** System shall support the usage of gift cards and discount codes.
-* **1.2.4.2** System shall support different types of purchase methods such as credit card, debit card, and EFT.
-* **1.2.4.3** System shall give the registered users the option to save their credit card information.
-* **1.2.4.4** System shall give options for using a new address or a saved address for the purchase.
-* **1.2.4.5** System shall support two-factor authentication for purchases which sends an e-mail to the buyer's registered mail address for confirmation of purchase.
-* **1.2.4.6** System shall allow users to add products to their carts.
-* **1.2.4.7** System shall allow customers and guest users to remove products from their carts.
-* **1.2.4.8** System shall allow customers and guest users to buy products that are just in their carts.
-* **1.2.4.9** System shall allow customers and guest users to buy the products in their cart after they supply the information about their payment and address.
+* **1.2.4.1** The system shall support the usage of gift cards and discount codes.
+* **1.2.4.2** The system shall support different types of purchase methods such as credit card, debit card, and EFT.
+* **1.2.4.3** The system shall give the registered users the option to save their credit card information.
+* **1.2.4.4** The system shall give options for using a new address or a saved address for the purchase.
+* **1.2.4.5** The system shall allow users to add products to their carts.
+* **1.2.4.6** The system shall allow customers and guest users to remove products from their carts.
+* **1.2.4.7** The system shall allow customers and guest users to buy products that are just in their carts.
+* **1.2.4.8** The system shall allow customers and guest users to buy the products in their cart after they supply the information about their payment and address.
 
 #### 1.2.5 Comment and Rate
-* **1.2.5.1** System shall have a rating system out of five for vendors and products.
-* **1.2.5.2** System shall allow customers, who ordered a product, to comment on the product.
-* **1.2.5.3** System shall allow customers, who ordered a product, to comment on vendors.
-* **1.2.5.4** System shall allow guests, who ordered a product, to comment on only the product which they bought.
-* **1.2.5.5** System shall allow guests, who ordered a product, to comment on only vendors that sellers of the product they bought.
-* **1.2.5.6** System shall allow customers, who ordered a product, to rate on products.
-* **1.2.5.7** System shall allow customers, who ordered a product, to rate on vendors.
-* **1.2.5.8** System shall allow guests, who ordered a product, to rate on only products that they bought.
-* **1.2.5.9** System shall allow guests, who ordered a product, to rate on only vendors that sellers of the product they bought.
+* **1.2.5.1** The system shall have a rating system out of five for the products.
+* **1.2.5.2** The system shall allow customers and guest users, who ordered a product, to comment on those products.
+* **1.2.5.3** The system shall allow customers and guest users, who ordered a product, to rate on those products.
 
 #### 1.2.6 Product pages
-* **1.2.6.1** System shall hold product information on the product's page.
-* **1.2.6.2** System shall have pictures of products.
-* **1.2.6.3** System shall support comments for products.
-* **1.2.6.4** System shall support product rate.
-* **1.2.6.5** System shall hold the property of the products.
-* **1.2.6.6** System shall support vendor rate.
+* **1.2.6.1** The system shall hold product information on the product's page.
+* **1.2.6.2** The system shall have pictures of products.
+* **1.2.6.3** The system shall support comments for products.
+* **1.2.6.4** The system shall support product rate.
+* **1.2.6.5** The system shall hold the property of the products.
+* **1.2.6.6** The system shall support vendor rate.
 
 #### 1.2.7 Lists
-* **1.2.7.1** System shall allow users to create, edit, delete lists.
-* **1.2.7.2** System shall allow products to be transferred from lists to cart.
-* **1.2.7.3** System shall allow products to be added in lists.
-* **1.2.7.4** System shall keep the lists private for each user.
+* **1.2.7.1** The system shall allow users to create, edit, delete lists.
+* **1.2.7.2** The system shall allow products to be transferred from lists to cart.
+* **1.2.7.3** The system shall allow products to be added in lists.
+* **1.2.7.4** The system shall keep the lists private for each user.
 
 #### 1.2.8 Google Accounts and Maps Synchronization
-* **1.2.8.1** System shall support Google Maps
-* **1.2.8.2** System shall support the synchronization of Google accounts and Google Maps.
+* **1.2.8.1** The system shall support Google Maps
+* **1.2.8.2** The system shall support the synchronization of Google accounts and Google Maps.
 
 #### 1.2.9 Recommendation System
-* **1.2.9.1** System shall recommend users similar products related to their search history.
+* **1.2.9.1** The system shall recommend users similar products related to their search history.
 
 #### 1.2.10 Messaging System
-* **1.2.10.1** System shall have a private chat platform for customer and vendor communication.
-* **1.2.10.2** System shall allow customers and vendors to ask for live help from admins.
+* **1.2.10.1** The system shall have a private chat platform for customer and vendor communication.
+* **1.2.10.2** The system shall allow customers and vendors to ask for live help from admins.
 
 #### 1.2.11 Order Page
-* **1.2.11.1** System shall allow customers and vendors to see their active and delivered orders.
-* **1.2.11.2** System shall allow customers to cancel an active order.
-* **1.2.11.3** System shall support returning and refunding of delivered products.
-* **1.2.11.4** System shall contain shipment information accessible by customers and vendors.
-* **1.2.11.5** System shall allow customers to see the total amount of money as points they collected.
-* **1.2.11.6** System shall allow vendors to see the total amount of money they earn considering canceled and returned orders.
+* **1.2.11.1** The system shall allow customers and vendors to see their active and delivered orders.
+* **1.2.11.2** The system shall allow customers to cancel an active order.
+* **1.2.11.3** The system shall support returning and refunding of delivered products.
+* **1.2.11.4** The system shall contain shipment information accessible by customers and vendors.
+* **1.2.11.5** The system shall allow customers to see the total amount of money as points they collected.
+* **1.2.11.6** The system shall allow vendors to see the total amount of money they earn considering canceled and returned orders.
 
 #### 1.2.12 Admin Permissions
 * **1.2.12.1** Admins shall be allowed to delete or suspend accounts violating.
 * **1.2.12.2** Admins shall be allowed to create a new category.
 
 #### 1.2.13 Notification System
-* **1.2.13.1** System shall provide e-mail notification for any product if the price of the product decreases.
-* **1.2.13.2** System shall allow customers to set alarm for any product for a certain price and notify them via e-mail.
+* **1.2.13.1** The system shall provide e-mail notification for any product if the price of the product decreases.
+* **1.2.13.2** The system shall allow customers to set alarm for any product for a certain price and notify them via e-mail.
 
 </details>
 
@@ -269,14 +264,14 @@
 <details>
 <summary> <b> 2.5 PERFORMANCE </b> </summary>
 
-* **2.5.1** System shall respond to any user under 3 seconds. 
-* **2.5.2** System should guarantee to work for at least 10000 users simultaneously, without crushing.
+* **2.5.1** The system shall respond to any user under 3 seconds. 
+* **2.5.2** The system should guarantee to work for at least 10000 users simultaneously, without crushing.
 
 </details>
 
 <details>
 <summary> <b> 2.6 STANDARTS </b> </summary>
 
-* **2.6.1** System shall follow the standards introduced by the World Wide Web Consortium (W3C).
+* **2.6.1** The system shall follow the standards introduced by the World Wide Web Consortium (W3C).
 * **2.6.2** Platform should support the W3C Activity Streams protocol.
  </details>
