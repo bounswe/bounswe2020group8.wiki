@@ -64,8 +64,16 @@ _Yasin Kaya_
 
 ***
 
-6- Ali Alperen Durak: 
-https://github.com/facebook/react
+6- [Angular Cli](https://github.com/angular/angular-cli)
+
+Angular is typescript based frontend language developed by Google.
+
+* It has detailed read-me part includes installation, debug, testing and packages that we need.
+* It has comprehensive and structural wiki page. I can find anything I want to see.
+* Issues are also detailed and well-grouped. Also they pinned important issues.
+
+_Ali Alperen Durak_
+
 
 ***
 
