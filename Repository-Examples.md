@@ -69,7 +69,7 @@ _Yasin Kaya_
 Angular is typescript based frontend language developed by Google.
 
 * It has detailed read-me part includes installation, debug, testing and packages that we need.
-* It has comprehensive and structural wiki page. I can find anything I want to see.
+* It has comprehensive and structural wiki page. I can find anything I want.
 * Issues are also detailed and well-grouped. Also they pinned important issues.
 
 _Ali Alperen Durak_
