@@ -5,7 +5,7 @@
 ### 3. Cancel Order
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/orderCancel.png)
 ### 4. Add Product
-![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/add_product.png)
+![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/addProduct.png)
 ### 5. Add to Cart
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/addToCart.png)
 ### 6. Send Message
