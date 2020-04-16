@@ -40,6 +40,8 @@
 * **1.1.1.5** Registered users shall be able to login with their e-mail and password.
 * **1.1.1.6** Registered users should be able to login with their Google account.
 * **1.1.1.7** A customer shall be able to create a vendor account with the same credentials and vice versa.
+* **1.1.1.8** A customer shall be able to allow the system to store the password, the email, and the phone of the user while signing up.
+* **1.1.1.9** A vendor shall be able to allow the system to store the location, the name, and the contact information of him/her while signing up.
 
 #### 1.1.2 Profile
 * **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
@@ -111,6 +113,7 @@
 * **1.1.8.9** Customers and guests shall be able to use a 3D secure system.
 * **1.1.8.10** Customers and guests shall receive an Order Tracking Number upon payment.
 * **1.1.8.11** Customers and guests shall receive an e-mail about the details of the order.
+* **1.1.8.12** Customers and guests shall be able to allow the system to store the card information of him/her after he/she made a purchase.
 
 #### 1.1.9 Comment and Rate
 * **1.1.9.1** Customers shall be able to comment on or rate the products they bought.
@@ -152,6 +155,8 @@
 * **1.2.1.3** The system shall require users to verify their e-mail via a link sent to their e-mail.
 * **1.2.1.4** The system shall send a warning message after 5 unsuccessful login attempts to the mail address that wants to log in, about someone else may try to login with his/her account.
 * **1.2.1.5** The system shall give a warning when the user tries to signup with shorter than 8 characters, at least an uppercase character, a lowercase character, and a number.
+* **1.2.1.6** The system shall take consent from the customer user to store the password, the email, and the phone of the user while signing up.
+* **1.2.1.7** The system shall take consent from the vendor user to store the location, the name, and the contact information of him/her while signing up.
 
 #### 1.2.2 Profile Management
 * **1.2.2.1**  The system shall store user names, e-mail addresses, passwords, addresses, phone numbers, full names, and birth dates of each registered customer.
@@ -175,6 +180,7 @@
 * **1.2.4.6** The system shall allow customers and guest users to remove products from their carts.
 * **1.2.4.7** The system shall allow customers and guest users to buy products that are just in their carts.
 * **1.2.4.8** The system shall allow customers and guest users to buy the products in their cart after they supply the information about their payment and address.
+* **1.2.4.9** The system shall take consent from the customer and guest user to store the card information of him/her after he/she made a purchase.
 
 #### 1.2.5 Comment and Rate
 * **1.2.5.1** The system shall have a rating system out of five for the products.
@@ -238,9 +244,9 @@
 <summary> <b> 2.2 PRIVACY </b> </summary>
 
 * **2.2.1** All user data shall be processed according to KVKK and GDPR.
-* **2.2.2** The system shall take consent from the user to store the name, age, and gender of the user while he/she signs up.
-* **2.2.3** The system shall take consent from the user to store the location of the user.
-* **2.2.4** The system shall take consent from the user to store the card information of the user after he/she made a purchase.
+* **2.2.2** The system shall take consent from the customer user to store the password, the email, and the phone of the user while signing up.
+* **2.2.3** The system shall take consent from the vendor user to store the location, the name, and the contact information of him/her while signing up.
+* **2.2.4** The system shall take consent from the customer and guest user to store the card information of him/her after he/she made a purchase.
 </details>
 
 
