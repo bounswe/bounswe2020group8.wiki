@@ -1,4 +1,4 @@
-    Date: 09.05.2020
+    Date: 09.04.2020
     Time: 12.00 - 13.00
     Platform: Zoom meeting
 
