@@ -46,4 +46,4 @@
 | 9 | Write non-functional requirements  | Burak Berk Özer, Afra Akbaş | 25.02.2020 23.59 | 23.02.2020 22.00 | 
 | 10 | Determine the questions for customer  | Everyone | No time limit | - |
 | 11 | Create questions page  | Ömer Topuz | Until customer meeting | 02.03.2020 12.47 |
-| 12 | Meeting customer  | Everyone | TBA |
+| 12 | Meeting customer  | Everyone | TBA | 05.03.2020 14.00 |
