@@ -30,7 +30,7 @@ Attendees
 # Action List
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
-| 1 | System Requirements review | Göksu Başer, Oğuzhan Özboyacı | 14.04.2020 23.59 |  |
+| 1 | System Requirements review | Göksu Başer, Oğuzhan Özboyacı | 14.04.2020 23.59 | 16.04.2020 00.17|
 | 2 | User and Non-Functional Requirements review | Afra Akbaş | 14.04.2020 23.59 | 16.04.2020 15.00 |
 | 3 | Sequence diagram review | Onur Enginer, Ömer Topuz, Nursima Çelik, Yasin Kaya | 17.04.2020 23.59 | 14.04.2020 15.00|
 | 4 | Create doodle for group name | Alperen Durak | 12.04.2020 23.59 | 12.04.2020 22.38 |
