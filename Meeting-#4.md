@@ -37,5 +37,5 @@ Attendees
 | 2 | Creating mockup#1 | Göksu Başer, Burak Berk Özer | 8.03.2020 23.59 | 08.03.2020 13.11 |
 | 3 | Creating mockup#2 | Oğuzhan Özboyacı, Nursima Çelik | 8.03.2020 23.59 | 9.03.2020 12.00 |
 | 4 | Creating mockup#3 | Yasin Kaya, Afra Akbaş | 8.03.2020 23.59 | 9.03.2020 23.35 |
-| 5 | Taking notes on customer meeting | Yasin Kaya | During customer meeting | During customer meeting |
+| 5 | Taking notes on customer meeting | Yasin Kaya | During customer meeting | 05.03.2020 14.00 |
 | 6 | Editing requirements according to customer meeting | Nursima Çelik | 8.03.2020 23.59 | 08.03.2020 19.54 |
