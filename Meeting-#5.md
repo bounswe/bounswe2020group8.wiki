@@ -33,7 +33,7 @@ Attendees
 | :-------: | ----------- | ----------- | :------: | :-------------: |
 | 1 | Research about the use case diagram | Afra Akbaş, Ömer Topuz, Alperen Durak | 17.03.2020 23.59 | 21.03.2020 23.00 |
 | 2 | Research about the class diagram | Göksu Başer, Burak Berk Özer, Yasin Kaya, Oğuzhan Özboyacı | 17.03.2020 23.59 | 17.03.2020 23.59 |
-| 3 | Research about the sequence diagram | Onur Enginer, Nursima Çelik | 17.03.2020 23.59 |  |
+| 3 | Research about the sequence diagram | Onur Enginer, Nursima Çelik | 17.03.2020 23.59 | 23.03.2020 20.00 |
 | 4 | Creating the use case diagram | Afra Akbaş, Ömer Topuz, Alperen Durak | 19.03.2020 23.59 | 22.03.2020 14.00 |
 | 5 | Creating the class diagram | Göksu Başer, Burak Berk Özer, Yasin Kaya, Oğuzhan Özboyacı | 19.03.2020 23.59 | 17.03.2020 23.59 |
-| 6 | Creating the sequence diagram | Nursima Çelik, Onur Enginer | 19.03.2020 23.59 |  |
+| 6 | Creating the sequence diagram | Nursima Çelik, Onur Enginer | 19.03.2020 23.59 | 24.03.2020 02.07 |
