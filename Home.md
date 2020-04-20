@@ -1,10 +1,6 @@
-![logo](https://user-images.githubusercontent.com/33669453/75683533-5e070180-5ca8-11ea-8302-8e9e5debb8de.jpg)
-
-
-
-
+![logo](https://user-images.githubusercontent.com/44346432/79807089-9b1b7600-8372-11ea-93fb-0d6fd950a082.jpg)
 # About Us
 
-Welcome to our wiki! We are a bunch of computer engineering students from Boğaziçi University. You can check out our work using sidebar.
+Welcome to our wiki! We are a bunch of computer engineering students from Boğaziçi University. You can check out our work using the sidebar.
 
 # Project
