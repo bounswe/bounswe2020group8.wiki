@@ -9,6 +9,7 @@
 
 <p align="center">
 :computer: <b>Project Plan</b>
+
 * [Project Plan](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan)
 
 </p>
