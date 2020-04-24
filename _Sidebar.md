@@ -7,6 +7,16 @@
 
 ***
 
+* [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
+* [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
+* [User Scenarios & Mockups](https://github.com/bounswe/bounswe2020group8/wiki/User-Scenarios-&-Mockups)
+* Software Design
+    * [Class Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Class-Diagram)
+    * [Use Case Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Use-Case-Diagram)
+    * [Sequence Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Sequence-Diagrams)
+* [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
+
+
 <p align="center">
 :computer: <b>Project Plan</b>
 
@@ -16,15 +26,6 @@
 </p>
 
 ---
-
-* [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
-* [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
-* [User Scenarios & Mockups](https://github.com/bounswe/bounswe2020group8/wiki/User-Scenarios-&-Mockups)
-* Software Design
-    * [Class Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Class-Diagram)
-    * [Use Case Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Use-Case-Diagram)
-    * [Sequence Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Sequence-Diagrams)
-* [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
 
 <p align="center">
 :mag: <b>Research</b>
@@ -70,3 +71,4 @@
 * [Meeting #5 (12.03.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%235)
 * [Meeting #6 (09.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%236)
 * [Meeting #7 (16.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%237)
+* [Meeting #8 (24.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%238)
