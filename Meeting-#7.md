@@ -31,5 +31,5 @@ Attendees
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
 | 1 | Creating our group logo | Göksu Başer | 21.04.2020 23.59 |  |
-| 2 | Creating the project plan | Afra Akbaş, Onur Enginer, Oğuzhan Özboyacı, Nursima Çelik, Yasin Kaya | 21.04.2020 23.59 |  |
+| 2 | Creating the project plan | Afra Akbaş, Onur Enginer, Oğuzhan Özboyacı, Nursima Çelik, Yasin Kaya | 21.04.2020 23.59 | 19.04.2020 22.00 |
 | 3 | Preparation of RAM | Burak Berk Özer, Ömer Topuz, Ali Alperen Durak, Emre Yılmaz | 21.03.2020 23.59 | |
