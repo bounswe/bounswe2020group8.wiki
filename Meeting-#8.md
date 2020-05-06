@@ -32,7 +32,7 @@ Attendees
 # Action List
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
-| 1 | Writing an executive summary | Oğuzhan Özboyacı, Afra Akbaş | 01.05.2020 23.59 |  |
+| 1 | Writing an executive summary | Oğuzhan Özboyacı, Afra Akbaş | 01.05.2020 23.59 | 01.05.2020 12.00 |
 | 2 | List and status of deliverables | Afra Akbaş, Göksu Başer | 01.05.2020 23.59 |  |
 | 3 | Evaluation of status of deliverables | Afra Akbaş, Göksu Başer | 01.05.2020 23.59 | |
 | 4 | Evaluation of tools and processes | Yasin Kaya | 01.05.2020 23.59 | |
