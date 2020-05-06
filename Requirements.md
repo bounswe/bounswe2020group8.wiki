@@ -20,7 +20,6 @@
 * **Order Details Page**: A page associated with one order, that contains Order Details.
 * **Order Details**:  Order Tracking Number, products' names, products' pictures, products' prices, total price, cargo brand, customer/vendor name, status (being prepared, on the way, delivered, canceled by the customer, canceled by the vendor, returned), order date, delivery date if delivered.
 * **Semantic Search**: It denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
-* **Campaign**: A special offer for potential buyers (customers or guests) made by vendors to increase sales. A campaign might be valid for a specified period of time.
 * **Credential**: An e-mail & password pair, or a Google account; used to authorize a user while logging in.
 * **Strong Password**: A string that contains numbers or characters of length between 6 and 20. It must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
 * **Gift Card**: A special code used in place of a specified amount of money. This code can be obtained in several different ways. Such as from special events or returned orders if the customer agrees with the vendor or some vendors may sell gift cards as gifts for other customers.
@@ -40,8 +39,8 @@
 * **1.1.1.5** Registered users shall be able to login with their e-mail and password.
 * **1.1.1.6** Registered users should be able to login with their Google account.
 * **1.1.1.7** A customer shall be able to create a vendor account with the same credentials and vice versa.
-* **1.1.1.8** A customer shall be able to allow the system to store the password, the email, and the phone of the user while signing up.
-* **1.1.1.9** A vendor shall be able to allow the system to store the location, the name, and the contact information of him/her while signing up.
+* **1.1.1.8** A customer shall accept system to store the password, the email, and the phone of the user to sign up.
+* **1.1.1.9** A vendor shall accept system to store the location, the name, and their contact information to sign up.
 
 #### 1.1.2 Profile
 * **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
@@ -126,7 +125,6 @@
     * **1.1.10.1.1** A change in price
     * **1.1.10.1.2** Price of the product goes below a threshold
     * **1.1.10.1.3** An unavailable product becomes available
-    * **1.1.10.1.4** A campaign
 
 #### 1.1.11 Recommendations
 * **1.1.11.1** Customer users shall receive product recommendations based on their activity.
