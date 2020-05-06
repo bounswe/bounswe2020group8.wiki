@@ -1,9 +1,9 @@
 
 # GLOSSARY
 * **User**: A person who is using the platform.
-* **Customer**: A registered user who wants to buy.
+* **Customer**: A registered user who wants to buy and verified their e-mail.
 * **Profile**: An outline of user or customer's information. Holds personalized settings.
-* **Vendor**:  A registered user who wants to sell.
+* **Vendor**:  A registered user who wants to sell and verified their e-mail.
 * **Shopping Cart**: List of products that user's intending to buy. Can proceed to checkout.
 * **Guest**: A user who is using the platform but has not signed in yet.
 * **Admin**: A registered user who can manage the platform.
@@ -41,6 +41,8 @@
 * **1.1.1.7** A customer shall be able to create a vendor account with the same credentials and vice versa.
 * **1.1.1.8** A customer shall accept system to store the password, the email, and the phone of the user to sign up.
 * **1.1.1.9** A vendor shall accept system to store the location, the name, and their contact information to sign up.
+* **1.1.1.10** Registered users shall be able to verify their e-mail by clicking the link that is sent to their e-mail address.
+
 
 #### 1.1.2 Profile
 * **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
@@ -151,7 +153,7 @@
 * **1.2.1.1** The system shall allow guest users to register via e-mail and password or their google account as a customer, vendor.
 * **1.2.1.2** The system shall allow guest users to login via their e-mail and password or their google account.
 * **1.2.1.3** The system shall require users to verify their e-mail via a link sent to their e-mail.
-* **1.2.1.4** The system shall send a warning message after 5 unsuccessful login attempts to the mail address that wants to log in, about someone else may try to login with his/her account.
+* **1.2.1.4** The system shall send a warning message after 5 unsuccessful login attempts to the mail address that wants to be logged in, about someone else may try to login with his/her account.
 * **1.2.1.5** The system shall give a warning when the user tries to signup with shorter than 8 characters, at least an uppercase character, a lowercase character, and a number.
 * **1.2.1.6** The system shall take consent from the customer user to store the password, the email, and the phone of the user while signing up.
 * **1.2.1.7** The system shall take consent from the vendor user to store the location, the name, and the contact information of him/her while signing up.
@@ -176,7 +178,7 @@
 * **1.2.4.4** The system shall give options for using a new address or a saved address for the purchase.
 * **1.2.4.5** The system shall allow users to add products to their carts.
 * **1.2.4.6** The system shall allow customers and guest users to remove products from their carts.
-* **1.2.4.7** The system shall allow customers and guest users to buy products that are just in their carts.
+* **1.2.4.7** The system shall allow customers and guest users to buy products that are in their carts only.
 * **1.2.4.8** The system shall allow customers and guest users to buy the products in their cart after they supply the information about their payment and address.
 * **1.2.4.9** The system shall take consent from the customer and guest user to store the card information of him/her after he/she made a purchase.
 
@@ -233,7 +235,7 @@
 <details>
 <summary> <b> 2.1 SECURITY </b> </summary>
 
-* **2.1.1** Each user should have a strong password.
+* **2.1.1** Each user shall have a strong password.
 * **2.1.2** All user passwords shall be stored with encryption in the database using SHA-256. 
 
 </details>
