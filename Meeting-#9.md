@@ -1,4 +1,4 @@
-    Date: 07.05.2020
+    Date: 30.04.2020
     Time: 12.00 - 12.45
     Platform: Hangout meeting
 
