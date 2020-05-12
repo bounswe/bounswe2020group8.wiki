@@ -24,7 +24,8 @@
 
 * [Project Plan](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group8/wiki/RAM)
-* [Milestone 1- Report](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Report)
+* [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Report)
+* [Milestone 1 - Deliverables](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Deliverables)
 </p>
 
 
