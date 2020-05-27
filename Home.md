@@ -5,4 +5,4 @@ Welcome to our wiki! We are a bunch of computer engineering students from Boğaz
 
 # Project
 
-Our website is now on [AWS](http://35.176.181.234).
+[Our website](http://35.176.181.234) is now available!
