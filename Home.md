@@ -4,3 +4,5 @@
 Welcome to our wiki! We are a bunch of computer engineering students from Boğaziçi University. You can check out our work using the sidebar.
 
 # Project
+
+Our website is now on [AWS](http://35.176.181.234).
