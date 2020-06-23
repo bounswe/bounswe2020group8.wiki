@@ -70,7 +70,7 @@
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%232)
 * [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%233)
 * [Meeting #4 (05.03.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%234)
-* [Customer Meeting #1 (05.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Customer-Meeting-%231)
+* [Customer Meeting #1 (05.03.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Customer-Meeting-%231)
 * [Meeting #5 (12.03.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%235)
 * [Meeting #6 (09.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%236)
 * [Meeting #7 (16.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%237)
