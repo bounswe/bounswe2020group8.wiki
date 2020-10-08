@@ -1,6 +1,7 @@
     Date: 07.10.2020
     Time: 19.00 - 19.45
     Platform: Hangout meeting
+    Note taker: Öncel Keleş
 
 Attendees
 - [x]  Yasin Kaya
