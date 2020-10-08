@@ -8,7 +8,7 @@ Attendees
 - [x]  Göksu Başer
 - [x]  Burak Berk Özer
 - [x]  Onur Enginer
-- [x]  Afra Akbaş
+- [x]  Afra Arslan
 - [ ]  Nursima Çelik
 - [x]  Öncel Keleş
 - [x]  Muhammet Tayyip Yazıcı
