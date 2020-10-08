@@ -42,7 +42,7 @@ Attendees
 # Action List
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
-| 1 | Making a Trello Board | Öncel Keleş | 23.10.2020 00.00 | |
+| 1 | Creating a Trello board | Öncel Keleş | 23.10.2020 00.00 | |
 | 2 | Cleaning open Github issues | Özgürcan Öztaş | 23.10.2020 00.00 | |
 | 3 | Adding new members to the Github page(access) | Nursima Çelik | 23.10.2020 00.00 | |
 | 4 | Research about necessary languages (Mobile-Kotlin, Backend-Nodejs, Frontend-React) | Everyone | 23.10.2020 00.00 | |
