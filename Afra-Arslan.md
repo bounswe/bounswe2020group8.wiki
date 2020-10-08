@@ -14,6 +14,6 @@ I'm a senior computer engineering student at Boğaziçi University. I'm interest
 # Contact
 [Email](akbasafra.aa@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/afra-akba%C5%9F-563bb5130/)
+[LinkedIn](https://www.linkedin.com/in/afra-arslan/)
 
-[Github](https://github.com/afra-akbas-2015400024)
+[Github](https://github.com/afraarslan)
