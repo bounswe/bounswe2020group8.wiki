@@ -46,18 +46,22 @@
 </p>
 
 ---
-
+\- **Current Members** \-
 * [Afra Arslan](https://github.com/bounswe/bounswe2020group8/wiki/Afra-Arslan)
-* [Ali Alperen Durak](https://github.com/bounswe/bounswe2020group8/wiki/Ali-Alperen-Durak)
 * [Burak Berk Özer](https://github.com/bounswe/bounswe2020group8/wiki/Burak-Berk-Özer)
-* [Emre Yılmaz](https://github.com/bounswe/bounswe2020group8/wiki/A.-Emre-Y%C4%B1lmaz)
 * [Göksu Başer](https://github.com/bounswe/bounswe2020group8/wiki/G%C3%B6ksu-Ba%C5%9Fer)
 * [Nursima Çelik](https://github.com/bounswe/bounswe2020group8/wiki/Nursima-%C3%87elik-(Communicator)) (Communicator)
-* [Oğuzhan Özboyacı](https://github.com/bounswe/bounswe2020group8/wiki/O%C4%9Fuzhan-%C3%96ZBOYACI)
 * [Onur Enginer](https://github.com/bounswe/bounswe2020group8/wiki/Onur-Enginer)
 * [Yasin Kaya](https://github.com/bounswe/bounswe2020group8/wiki/Yasin-Kaya)
-* [Ömer Topuz](https://github.com/bounswe/bounswe2020group8/wiki/Ömer-Topuz)
 * [Özgürcan Öztaş](https://github.com/bounswe/bounswe2020group8/wiki/Ozgurcan-Oztas)
+
+\- **Former Members** \-
+
+* [Ali Alperen Durak](https://github.com/bounswe/bounswe2020group8/wiki/Ali-Alperen-Durak)
+* [Emre Yılmaz](https://github.com/bounswe/bounswe2020group8/wiki/A.-Emre-Y%C4%B1lmaz)
+* [Oğuzhan Özboyacı](https://github.com/bounswe/bounswe2020group8/wiki/O%C4%9Fuzhan-%C3%96ZBOYACI)
+* [Ömer Topuz](https://github.com/bounswe/bounswe2020group8/wiki/Ömer-Topuz)
+
 
 
 
@@ -67,6 +71,7 @@
 
 ---
 
+\- **CMPE 352 Meetings** \-
 * [Meeting #1 (14.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%231)
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%232)
 * [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%233)
@@ -78,4 +83,6 @@
 * [Meeting #8 (24.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%238)
 * [Meeting #9 (30.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%239)
 * [Meeting #10 (07.05.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2310)
+
+\- **CMPE 451 Meetings** \-
 * [Meeting #11 (07.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2311)
