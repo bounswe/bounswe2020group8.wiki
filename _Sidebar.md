@@ -57,6 +57,7 @@
 * [Onur Enginer](https://github.com/bounswe/bounswe2020group8/wiki/Onur-Enginer)
 * [Yasin Kaya](https://github.com/bounswe/bounswe2020group8/wiki/Yasin-Kaya)
 * [Ömer Topuz](https://github.com/bounswe/bounswe2020group8/wiki/Ömer-Topuz)
+* [Özgürcan Öztaş](https://github.com/bounswe/bounswe2020group8/wiki/Ozgurcan-Oztas)
 
 
 
