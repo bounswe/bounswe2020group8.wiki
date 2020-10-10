@@ -52,6 +52,6 @@ Attendees
 | 3 | Create your own wiki page | Özgürcan Öztaş, Öncel Keleş, Muhammed Tayyip Yazıcı, Ahmet Yiğit Gedik, Kaan Durak, Nazım Berke Metin | 23.10.2020 00.00 | |
 | 4 | Review & update old wiki pages | Özgürcan Öztaş | 23.10.2020 00.00 | 10.10.2020 03.30 |
 | 5 | Construct & request branch protection rules | Özgürcan Öztaş | 23.10.2020 00.00 | 07.10.2020 20.30 |
-| 6 | Add generalized meeting template file to the repository| Özgürcan Öztaş | 23.10.2020 00.00 | |
+| 6 | Add generalized meeting template to the repository| Özgürcan Öztaş | 23.10.2020 00.00 | 10.10.2020 14.00 |
 | 7 | Adding new members to the Github page(access) | Nursima Çelik | 23.10.2020 00.00 | |
 | 8 | Research about necessary languages (Mobile-Kotlin, Backend-Nodejs, Frontend-React) | Everyone | 23.10.2020 00.00 | |
