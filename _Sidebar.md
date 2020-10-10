@@ -71,6 +71,9 @@
 
 ---
 
+\- **Meeting Notes Template** \-
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-Notes-Template)
+
 \- **CMPE 352 Meetings** \-
 * [Meeting #1 (14.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%231)
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%232)
