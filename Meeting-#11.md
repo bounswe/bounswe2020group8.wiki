@@ -14,7 +14,7 @@ Attendees
 - [x]  Muhammet Tayyip Yazıcı
 - [x]  Özgürcan Öztaş
 - [ ]  Ahmet Yiğit Gedik
-- [ ]  Kaan Durak
+- [ ]  Kaan Dura
 - [x]  Nazım Berke Metin
 
 
@@ -49,7 +49,7 @@ Attendees
 | :-------: | ----------- | ----------- | :------: | :-------------: |
 | 1 | Creating a Trello board | Öncel Keleş | 23.10.2020 00.00 | |
 | 2 | Cleaning open Github issues | Özgürcan Öztaş | 23.10.2020 00.00 | 07.10.2020 22.30 |
-| 3 | Create your own wiki page | Özgürcan Öztaş, Öncel Keleş, Muhammed Tayyip Yazıcı, Ahmet Yiğit Gedik, Kaan Durak, Nazım Berke Metin | 23.10.2020 00.00 | |
+| 3 | Create your own wiki page | Özgürcan Öztaş, Öncel Keleş, Muhammed Tayyip Yazıcı, Ahmet Yiğit Gedik, Kaan Dura, Nazım Berke Metin | 23.10.2020 00.00 | |
 | 4 | Review & update old wiki pages | Özgürcan Öztaş | 23.10.2020 00.00 | 10.10.2020 03.30 |
 | 5 | Construct & request branch protection rules | Özgürcan Öztaş | 23.10.2020 00.00 | 07.10.2020 20.30 |
 | 6 | Add generalized meeting template to the repository| Özgürcan Öztaş | 23.10.2020 00.00 | 10.10.2020 14.00 |
