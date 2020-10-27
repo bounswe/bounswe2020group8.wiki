@@ -23,6 +23,7 @@
 ---
 
 * [Project Plan](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan)
+* [Development Division](https://github.com/bounswe/bounswe2020group8/wiki/Development-Division)
 * [RAM](https://github.com/bounswe/bounswe2020group8/wiki/RAM)
 * [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M1-Group8.pdf)
 * [Milestone 1 - Deliverables](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Deliverables)
