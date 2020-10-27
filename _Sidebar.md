@@ -56,6 +56,7 @@
 * [Özgürcan Öztaş](https://github.com/bounswe/bounswe2020group8/wiki/Ozgurcan-Oztas)
 * [Öncel Keleş](https://github.com/bounswe/bounswe2020group8/wiki/Öncel-Keleş)
 * [Kaan Dura](https://github.com/bounswe/bounswe2020group8/wiki/Kaan-Dura)
+* [Muhammet Tayyip Yazici](https://github.com/bounswe/bounswe2020group8/wiki/Muhammet-Tayyip-Yazici)
 
 \- **Former Members** \-
 
