@@ -93,5 +93,7 @@
 
 \- **CMPE 451 Meetings** \-
 * [Meeting #11 (07.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2311)
-* [Meeting #12 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
-* [Meeting #13 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
+* [Meeting #12 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
+
+\- **CMPE 451 Lab Meetings** \-
+* [Lab Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
