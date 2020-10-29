@@ -97,3 +97,6 @@
 
 \- **CMPE 451 Lab Meetings** \-
 * [Lab Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
+
+\- **CMPE 451 Meeting Recordings** \-
+* [Meeting #12 (27.10.2020)](https://drive.google.com/drive/folders/1rwnPaIMPOwvxiNv22aaitS5thyctyCsR?usp=sharing)
