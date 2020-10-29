@@ -47,7 +47,7 @@ Attendees
 # Action List
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
-| 1 | Creating a Trello board | Öncel Keleş | 23.10.2020 00.00 | |
+| 1 | Creating a Trello board | Öncel Keleş | 23.10.2020 00.00 | 10.10.2020 22.00|
 | 2 | Cleaning open Github issues | Özgürcan Öztaş | 23.10.2020 00.00 | 07.10.2020 22.30 |
 | 3 | Create your own wiki page | Özgürcan Öztaş, Öncel Keleş, Muhammed Tayyip Yazıcı, Ahmet Yiğit Gedik, Kaan Dura, Nazım Berke Metin | 23.10.2020 00.00 | |
 | 4 | Review & update old wiki pages | Özgürcan Öztaş | 23.10.2020 00.00 | 10.10.2020 03.30 |
