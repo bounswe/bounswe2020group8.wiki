@@ -51,7 +51,7 @@
 * [Afra Arslan](https://github.com/bounswe/bounswe2020group8/wiki/Afra-Arslan)
 * [Burak Berk Özer](https://github.com/bounswe/bounswe2020group8/wiki/Burak-Berk-Özer)
 * [Göksu Başer](https://github.com/bounswe/bounswe2020group8/wiki/G%C3%B6ksu-Ba%C5%9Fer)
-* [Nursima Çelik](https://github.com/bounswe/bounswe2020group8/wiki/Nursima-%C3%87elik-(Communicator)) (former communicator)
+* [Nursima Çelik](https://github.com/bounswe/bounswe2020group8/wiki/Nursima-%C3%87elik) (former communicator)
 * [Onur Enginer](https://github.com/bounswe/bounswe2020group8/wiki/Onur-Enginer)
 * [Yasin Kaya](https://github.com/bounswe/bounswe2020group8/wiki/Yasin-Kaya)
 * [Özgürcan Öztaş](https://github.com/bounswe/bounswe2020group8/wiki/Ozgurcan-Oztas) (Communicator)
