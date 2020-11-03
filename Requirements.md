@@ -22,7 +22,6 @@
 * **Semantic Search**: It denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
 * **Credential**: An e-mail & password pair, or a Google account; used to authorize a user while logging in.
 * **Strong Password**: A string that contains numbers or characters of length between 6 and 20. It must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
-* **Discount Code**: A special code that provides a discount to certain items. This code can be obtained from special events
 * **Popular Vendor**: Vendor who has high ratings.
 
 # REQUIREMENTS
