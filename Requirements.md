@@ -31,8 +31,8 @@
 <summary> <b>  1.1 USER REQUIREMENTS </b> </summary>
 
 #### 1.1.1 Registration and Login
-* **1.1.1.1** Users shall be able to register as a customer by providing an e-mail address, and a strong password. 
-* **1.1.1.2** Users shall be able to register as a vendor by providing an e-mail address, a strong password, and one or more locations of their stores through Google Maps. 
+* **1.1.1.1** Users shall be able to register as a customer by providing an e-mail address, a strong password and name/surname.
+* **1.1.1.2** Users shall be able to register as a vendor by providing an e-mail address, a strong password, one or more locations of their stores through Google Maps, and name and title of the company. 
 * **1.1.1.3** Users should be able to use a Google account instead of e-mail & password while registering.
 * **1.1.1.4** Registered users shall be able to log in as a customer or a vendor.
 * **1.1.1.5** Registered users shall be able to login with their e-mail and password.
@@ -41,29 +41,32 @@
 * **1.1.1.8** A customer shall accept system to store the password, the email, and the phone of the user to sign up.
 * **1.1.1.9** A vendor shall accept system to store the location, the name, and their contact information to sign up.
 * **1.1.1.10** Registered users shall be able to verify their e-mail by clicking the link that is sent to their e-mail address.
+* **1.1.1.11** For users who are in the verification process shall not login the application unless complete the verification process
+* **1.1.1.12** Customers or vendors shall be able to select "Forgot your password" when they have forgotten their password and select their new password.
 
 
 #### 1.1.2 Profile
-* **1.1.2.1** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
-     * **1.1.2.1.1** Password
+* **1.1.2.1** Customers shall be able to change their name/surname or password after a confirmation of current password.
+* **1.1.2.2** Customers shall have a profile settings page where after they confirm their current passwords they can edit their: 
      * **1.1.2.1.2** Address
      * **1.1.2.1.3** Phone number
      * **1.1.2.1.4** Payment method
      * **1.1.2.1.5** Birthday date
-
-* **1.1.2.2** Vendors shall have a profile settings page where they can change their password after they confirm their current passwords.
-* **1.1.2.3** Vendors shall have a public profile page where they can edit fields:
+* **1.1.2.3** Vendors shall have a profile settings page where they can change their password after they confirm their current passwords.
+* **1.1.2.4** Vendors shall have a public profile page where they can edit fields:
      * **1.1.2.3.1** Name of the company.
      * **1.1.2.3.2** Contact information of the company.
      * **1.1.2.3.3** Location of the store through Google Maps.
 
 #### 1.1.3 Products
 * **1.1.3.1** Users shall be able to view the page of products.
+* **1.1.3.2** Page of the products shall contain price, expected delivery date, images of the product(if possible), technical features, availability at the moment, comments, rating, and its current vendor.
+* **1.1.3.3** Vendors shall be able to request to create, update or delete the page of products from admins.
 
 #### 1.1.4 Search
 * **1.1.4.1** Users shall be able to choose to search for products or vendors.
-    * **1.1.4.1.1** Users shall be able to search for products based on a match between keyword and product title, category, material, brand, vendor, description, color, size.
-    * **1.1.4.1.2** Users shall be able to search for vendors based on a match between keyword and vendor name.
+    * **1.1.4.1.1** Users shall be able to search for products based on one of the followings: product title, category, brand, vendor, color.
+    * **1.1.4.1.2** Users shall be able to search for vendors based on vendor name.
 * **1.1.4.2** Users shall be able to do a semantic search for products.
 * **1.1.4.3** Users shall be able to filter results according to:
     * **1.1.4.3.1** The average customer review
@@ -72,7 +75,7 @@
     * **1.1.4.3.4** Minimum and maximum price
     * **1.1.4.3.5** Color
 * **1.1.4.4** Users shall be able to sort results according to:
-    * **1.1.4.4.1** Hot sellers
+    * **1.1.4.4.1** Popular sellers" and "Popular vendors" is defined in "Glossary" as "Vendors who has high ratings.
     * **1.1.4.4.2** Newest ones
     * **1.1.4.4.3** Price, increasing or decreasing
     * **1.1.4.4.4** Average customer review
@@ -84,10 +87,14 @@
 * **1.1.5.3** Customers and guests shall be able to increase or decrease the quantity of the products.
 * **1.1.5.4** Customers and guests shall be able to delete products from their carts.
 * **1.1.5.5** Customers and guests shall be able to see the total price of the cart.
+* **1.1.5.6** Customers shall be able to redirected their current page to the page of the product they have clicked on.
 
 #### 1.1.6 Lists
-* **1.1.6.1**  Customers shall perform these operations on the lists: creating, naming, deleting.
-* **1.1.6.2**  Customers shall be able to add/remove products to/from their lists.
+* **1.1.6.1** Customers shall perform these operations on the lists: creating, naming, deleting.
+* **1.1.6.2** Customers shall be able to add/remove products to/from their lists.
+* **1.1.6.3** Customers are provided with one list namely "Watchlist" and one list namely "Favlist" by default and Requirements (1.1.6.1) is not applicable to these two lists.
+* **1.1.6.4** Watchlist is the default list given by the application which enables user to get notified if one or many events happen in Requirements (1.1.10.1).
+* **1.1.6.5** Favlist is the default list given by the application which lets user to collect their liked products into one list.
 
 #### 1.1.7 Order
 * **1.1.7.1** Registered users shall have an Orders Page where all the active/inactive orders are listed.
