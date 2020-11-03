@@ -23,6 +23,7 @@
 * **Credential**: An e-mail & password pair, or a Google account; used to authorize a user while logging in.
 * **Strong Password**: A string that contains numbers or characters of length between 6 and 20. It must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain white space.
 * **Discount Code**: A special code that provides a discount to certain items. This code can be obtained from special events
+* **Popular Vendor**: Vendor who has high ratings.
 
 # REQUIREMENTS
 ## 1. FUNCTIONAL REQUIREMENTS
@@ -75,7 +76,7 @@
     * **1.1.4.3.4** Minimum and maximum price
     * **1.1.4.3.5** Color
 * **1.1.4.4** Users shall be able to sort results according to:
-    * **1.1.4.4.1** Popular sellers" and "Popular vendors" is defined in "Glossary" as "Vendors who has high ratings.
+    * **1.1.4.4.1** Popular sellers" and "Popular vendors" is defined in "Glossary" as "Vendors who has high ratings".
     * **1.1.4.4.2** Newest ones
     * **1.1.4.4.3** Price, increasing or decreasing
     * **1.1.4.4.4** Average customer review
