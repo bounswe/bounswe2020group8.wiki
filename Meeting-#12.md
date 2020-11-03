@@ -84,4 +84,4 @@ Attendees
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
 | 1 | Ask customer the questions at the next meeting | Everyone | 02.11.2020 17.00 | |
-| 2 | Updating Requirements page accordingly | Burak Berk Özer | 02.11.2020 17.00 | 03.11.2020 14.45 |
+| 2 | Updating Requirements page accordingly | Öncel Keleş | 02.11.2020 17.00 | 10.11.2020 23.59 |
