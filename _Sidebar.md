@@ -15,6 +15,7 @@
     * [Use Case Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Use-Case-Diagram)
     * [Sequence Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Sequence-Diagrams)
 * [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
+* [Project Divisions & Tools](https://github.com/bounswe/bounswe2020group8/wiki/Project-Divisions-&-Tools)
 
 
 <p align="center">
