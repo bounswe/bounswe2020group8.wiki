@@ -21,7 +21,6 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 
 ### Acceptance Criteria
 1. The customer shall view her order page. (Requirement 1.1.7.1)
-1. The customer shall view orders on her order page. (Requirement 1.1.7.2)
 1. The customer shall view details of an order. (Requirement 1.1.7.3)
 1. The customer shall return a product within 14 days after the delivery date. (Requirement 1.1.7.5)
 1. The system provides information about the return procedure upon a return request.
@@ -61,24 +60,25 @@ Menekşe is 30 years old. She is a lawyer specialized in commercial law, living 
 <img align="right" width="400" height="200" src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/avengers-endgame-old-captain-america-chris-evans-1566566101.jpg">
 
 ### Persona
-Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood crafts. One day he looked all the stuff accumulated in his workplace and decided to find new home for them using our platform. He is using the platform as a vendor for 2 months. Now, a customer asks him about a product, a wooden bowl.
+Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 years. Now he is enjoying his retirement by making custom decorative wood crafts. One day he looked all the stuff accumulated in his workplace and decided to find new home for them using our platform. He is using the platform as a vendor for 2 months. Now, a customer who bought a wooden bowl from him, asks him about how to wash the bowl without harming.
+
 ### Preconditions
 * He registered as a vendor.
 * He put some products on the platform.
-* He received a message from a customer about a product.
+* He received a message from a customer who bought a product from him.
 
 ### Actions
 
 1. He logins as a vendor with his e-mail address and password.
 1. He sees that a message has been sent.
-1. He opens the message and reads it. A customer is asking a detail about a product he is selling.
+1. He opens the message and reads it. A customer is asking a detail about a wooden bowl he sold to her.
 1. He answers the customer's message.
 
 ### Acceptance Criteria
-1. Users shall be able to login with their e-mail and password. (Requirement 1.1.1.3)
-1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.6)
-1. Customers shall be able to start a conversation with a vendor anytime. (Requirement 1.1.12.2)
-1. Vendors shall be able to reply to a customer anytime. (Requirement 1.1.12.3)
+1. Users shall be able to login with their e-mail and password. (Requirement 1.1.1.5)
+1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.4)
+1. Customers shall be able to start a conversation with a vendor after purchasing a product from that vendor. (Requirement 1.1.12.2)
+1. Vendors shall be able to reply to a customer when the customer started a conversation. (Requirement 1.1.12.2)
 
 # Mockup 2
 
@@ -90,7 +90,7 @@ Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 y
 
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/mockups/mockup-2-2.png)
 
-3. He opens the message and reads it. A customer is asking a detail about a product he is selling.
+3. He opens the message and reads it. A customer is asking a detail about a product he is sold to her.
 
 ![](https://user-images.githubusercontent.com/57778844/76346581-508bf000-6316-11ea-8d1c-14a8e0d48294.jpg)
 
@@ -122,15 +122,14 @@ Adam is 21 years old. He is a student at Yale University, studying economics. He
 
 ### Acceptance Criteria
 * The user shall search for products. (Requirement 1.1.4.1.1)
-* The user shall sort search results. (Requirement 1.1.4.3)
+* The user shall sort search results. (Requirement 1.1.4.4)
 * The user shall view the product page. (Requirement 1.1.3.1)
-* The user shall view the rate of the product. (Requirement 1.1.9.3)
-* The user shall view the comments about a product. (Requirement 1.1.9.2)
+* The user shall view the rate and comments of the product. (Requirement 1.1.9.2)
 * The user shall add items to the cart. (Requirement 1.1.5.1)
 * The guest user shall purchase the items in the cart with the required info. (Requirement 1.1.8.1) 
 * The guest user shall buy a product with an email address. (Requirement 1.1.8.2)
 * The guest user shall pay via credit card. (Requirement 1.1.8.3)
-* The guest user shall enter an address. (Requirement 1.1.8.6)
+* The guest user shall enter an address. (Requirement 1.1.8.8)
 
 # Mockup 3
 
