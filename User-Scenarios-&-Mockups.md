@@ -90,7 +90,7 @@ Altan is 63 years old. He is a veteran, who served for Turkish Military for 30 y
 
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/mockups/mockup-2-2.png)
 
-3. He opens the message and reads it. A customer is asking a detail about a product he is sold to her.
+3. He opens the message and reads it. A customer is asking a detail about a product he sold to her.
 
 ![](https://user-images.githubusercontent.com/57778844/76346581-508bf000-6316-11ea-8d1c-14a8e0d48294.jpg)
 
