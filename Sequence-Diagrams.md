@@ -1,7 +1,7 @@
 ### 1. Comment
-![](https://user-images.githubusercontent.com/44271977/79221117-ea871100-7e5d-11ea-84b9-3b3c45f31e5b.png)
+![Comment](https://user-images.githubusercontent.com/32341138/98641195-6c7be180-233c-11eb-807a-7eca0a913037.png)
 ### 2. Purchase Order
-![](https://user-images.githubusercontent.com/33669453/79224394-ac8ceb80-7e63-11ea-820d-c42ab3982a33.png)
+![Purchase Order](https://user-images.githubusercontent.com/32341138/98641184-68e85a80-233c-11eb-9ed0-f1a4b71b2eae.png)
 ### 3. Cancel Order
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/orderCancel.png)
 ### 4. Add Product
