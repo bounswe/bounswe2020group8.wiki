@@ -13,7 +13,7 @@
 ### 7. Check Messages
 ![](https://user-images.githubusercontent.com/44271977/98650702-4fe6a600-234a-11eb-8e12-f887b1941a89.png)
 ### 8. Search for a Product
-<!--![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/search.png)-->
+![search](https://user-images.githubusercontent.com/36455845/98672653-2ab46080-2367-11eb-9292-709e7a400769.png)
 ### 9. Report User
 ![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/report.png)
 
