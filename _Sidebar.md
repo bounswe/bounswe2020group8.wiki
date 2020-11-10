@@ -16,6 +16,7 @@
     * [Sequence Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Sequence-Diagrams)
 * [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
 * [Project Divisions & Tools](https://github.com/bounswe/bounswe2020group8/wiki/Project-Divisions-&-Tools)
+* [Branch Naming Convention](https://github.com/bounswe/bounswe2020group8/wiki/Branch-Naming-Convention)
 
 
 <p align="center">
