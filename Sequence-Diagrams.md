@@ -3,9 +3,9 @@
 ### 2. Purchase Order
 ![Purchase Order](https://user-images.githubusercontent.com/32341138/98641184-68e85a80-233c-11eb-9ed0-f1a4b71b2eae.png)
 ### 3. Cancel Order
-![](https://github.com/bounswe/bounswe2020group8/blob/master/Sequence%20Diagrams/orderCancel.png)
+![](https://user-images.githubusercontent.com/9327203/98776253-9fd37480-23ff-11eb-8b69-d738fb346dd6.png)
 ### 4. Add Product
-![](https://user-images.githubusercontent.com/33669453/79224312-8b2bff80-7e63-11ea-8a13-95b0f646b701.png)
+![](https://user-images.githubusercontent.com/9327203/98776172-85999680-23ff-11eb-9fef-684f6dbfc011.png)
 ### 5. Confirm Products
 ![](https://user-images.githubusercontent.com/44271977/98650861-86242580-234a-11eb-841a-6e2b62cf1d3d.png)
 ### 6. Add to Cart
