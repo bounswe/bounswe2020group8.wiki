@@ -173,3 +173,33 @@ Adam is 21 years old. He is a student at Yale University, studying economics. He
 
 
 ![](https://user-images.githubusercontent.com/44112869/76203835-58f60500-6208-11ea-8f1e-4437c1e4cefa.png)
+
+
+
+# Scenario 4
+
+## Cüneyt Özdemir (Guest)
+
+<img align="right" width="400" height="200" src="https://cdn.bolgegundem.com/d/other/cuneytistanbul.jpg">
+
+### Persona
+Cüneyt is 50 years old. He is a journalist, who worked for various Turkish Media channels for years. Now he is enjoying his time by making youtube videos about agenda of Turkey and the whole world. One day one of his subscribers recommended him a new e-commerce website and he should check it out. Now, before shooting a video of the site, he decided to check out this website briefly.
+
+### Preconditions
+* He is a guest user, he hasn't logged in to an account yet.
+
+### Actions
+
+1. He opens the website.
+1. He scrolls down to look at the listed products.
+1. He clicks the login button.
+1. He signs up using google sign up as customer.
+1. He gets an e-mail to verify his sign-up credentials.
+1. He verifies the e-mail and directed to the website's login page.
+1. He enters his login information and clicks login.
+1. He is redirected to the home page as logged in.
+
+### Acceptance Criteria
+1. Users should be able to use a Google account instead of e-mail & password while registering. (Requirement 1.1.1.3)
+1. Registered users shall be able to verify their e-mail by clicking the link that is sent to their e-mail address. (Requirement 1.1.1.10)
+1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.4)
