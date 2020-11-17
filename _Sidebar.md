@@ -102,6 +102,10 @@
 * [Meeting #12 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
 * [Customer Meeting #2 (30.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Customer-Meeting-%232)
 
+\- **CMPE 451 Backend Meetings** \-
+* [Meeting #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Backend-Meeting-%232)
+
+
 \- **CMPE 451 Lab Meetings** \-
 * [Lab Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
 
