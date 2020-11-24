@@ -209,7 +209,7 @@ Cüneyt is 50 years old. He is a journalist, who worked for various Turkish Medi
 
 ## Mehmet Unutkan (Guest)
 
-<img align="right" width="400" height="200" src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fbpconf.com%2Fpredrag-ivanovic%2F&psig=AOvVaw29JzKtQimHeioohqTnct77&ust=1606296898211000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICzqLjwmu0CFQAAAAAdAAAAABAF">
+<img align="right" width="375" height="211" src="https://i4.hurimg.com/i/hurriyet/75/750x422/5f3d1d85c9de3d2e948a9753.gif">
 
 ### Persona
 Mehmet is 43 years old. He is a cook, who worked for various kitchens and restaurants for years. He usually enjoys his time by shopping online in mainstream shopping sites. However he uses different password each time. Therefore he often forgets them. One day one of his colleague recommended him a new e-commerce website and he should check it out. Now, he is in his home, decided to download the Carousel app and create a profile.
