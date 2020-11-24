@@ -202,3 +202,43 @@ Cüneyt is 50 years old. He is a journalist, who worked for various Turkish Medi
 1. Users should be able to use a Google account instead of e-mail & password while registering. (Requirement 1.1.1.3)
 1. Registered users shall be able to verify their e-mail by clicking the link that is sent to their e-mail address. (Requirement 1.1.1.10)
 1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.4)
+
+
+
+# Scenario 5
+
+## Mehmet Unutkan (Guest)
+
+<img align="right" width="400" height="200" src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fbpconf.com%2Fpredrag-ivanovic%2F&psig=AOvVaw29JzKtQimHeioohqTnct77&ust=1606296898211000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICzqLjwmu0CFQAAAAAdAAAAABAF">
+
+### Persona
+Mehmet is 43 years old. He is a cook, who worked for various kitchens and restaurants for years. He usually enjoys his time by shopping online in mainstream shopping sites. However he uses different password each time. Therefore he often forgets them. One day one of his colleague recommended him a new e-commerce website and he should check it out. Now, he is in his home, decided to download the Carousel app and create a profile.
+
+### Preconditions
+* He is a guest user, he hasn't logged in to an account yet.
+
+### Actions
+
+1. He opens the app.
+1. He scrolls to look at the listed products.
+1. He clicks the account button.
+1. He clicks the SIGN UP button.
+1. He chooses to the SIGN UP As CUSTOMER button.
+1. He enters his Name, Surname, Email adress and a password of "111" to remember.
+1. He accepts terms and conditions.
+1. He clicks the SIGN UP button.
+1. He reads the warning message and enters his informations again.
+1. He uses "ABC32abc32" as his password this time.
+1. He gets an e-mail to verify his sign-up credentials.
+1. He verifies the e-mail and directed to the website's login page however he continues with his phone.
+1. He enters his login information but enters "111" as his password and clicks login.
+1. He reads error message.
+1. He clicks the Forgot my password button.
+1. He gets an e-mail to reset his password.
+1. He resets his password to "MHT11mht11".
+1. He uses his phone to login with correct password.
+
+### Acceptance Criteria
+1. Users should be able to use a Google account instead of e-mail & password while registering. (Requirement 1.1.1.3)
+1. Registered users shall be able to verify their e-mail by clicking the link that is sent to their e-mail address. (Requirement 1.1.1.10)
+1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.4)
