@@ -193,13 +193,12 @@ Cüneyt is 50 years old. He is a journalist, who worked for various Turkish Medi
 1. He opens the website.
 1. He scrolls down to look at the listed products.
 1. He clicks the login button.
-1. He signs up using google sign up as customer.
-1. He gets an e-mail to verify his sign-up credentials.
-1. He verifies the e-mail and directed to the website's login page.
-1. He enters his login information and clicks login.
+1. He tries his usual password, but gets an error as it is weak.
+1. He decides to sign up using google sign up as a customer.
 1. He is redirected to the home page as logged in.
 
 ### Acceptance Criteria
+1. Users shall be able to register as a customer by providing an e-mail address, a strong password and name/surname
 1. Users should be able to use a Google account instead of e-mail & password while registering. (Requirement 1.1.1.3)
 1. Registered users shall be able to verify their e-mail by clicking the link that is sent to their e-mail address. (Requirement 1.1.1.10)
 1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.4)
