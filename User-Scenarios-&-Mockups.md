@@ -239,6 +239,10 @@ Mehmet is 43 years old. He is a cook, who worked for various kitchens and restau
 1. He uses his phone to login with correct password.
 
 ### Acceptance Criteria
-1. Users should be able to use a Google account instead of e-mail & password while registering. (Requirement 1.1.1.3)
+1. Users shall be able to register as a customer by providing an e-mail address, a strong password, and name/surname. (Requirement 1.1.1.1)
 1. Registered users shall be able to verify their e-mail by clicking the link that is sent to their e-mail address. (Requirement 1.1.1.10)
-1. Users shall choose to login as a customer or a vendor. (Requirement 1.1.1.4)
+1. Users shall choose to log in as a customer or a vendor. (Requirement 1.1.1.4)
+1. Registered users shall be able to login with their e-mail and password. (Requirement 1.1.1.5)
+1. Registered users shall be able to login with their e-mail and password. (Requirement 1.1.1.5)
+1. A customer shall accept the system to store the password, the email, and the phone of the user to sign up. (Requirement 1.1.1.8)
+1. Customers or vendors shall be able to select "Forgot your password" when they have forgotten their password and select their new password. (Requirement 1.1.1.12)
