@@ -200,7 +200,7 @@
 * **1.2.5.1** The system shall have a rating system out of five for the products.
 * **1.2.5.2** The system shall allow customers and guest users, who ordered a product, to comment on those products.
 * **1.2.5.3** The system shall allow customers and guest users, who ordered a product, to rate on those products.
-* **1.2.5.4** There should be a list of banned words.
+* **1.2.5.4** There should be a list of banned words and the system should not allow users to use a banned word in their comments.
 * **1.2.5.5** Users should not be able to add links to comments.
 * **1.2.5.6** If the 1.2.5.4 and 1.2.5.5 are not selected for development, there shall be a confirmation system for the comments.
 #### 1.2.6 Product pages
