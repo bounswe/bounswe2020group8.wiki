@@ -105,9 +105,11 @@
 \- **CMPE 451 Backend Meetings** \-
 * [Meeting #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Backend-Meeting-%232)
 
-
 \- **CMPE 451 Lab Meetings** \-
 * [Lab Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
 
 \- **CMPE 451 Meeting Recordings** \-
 * [Meeting #12 (27.10.2020)](https://drive.google.com/drive/folders/1rwnPaIMPOwvxiNv22aaitS5thyctyCsR?usp=sharing)
+
+\- **CMPE 451 Milestone Reports** \-
+* [Milestone Report 1](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
