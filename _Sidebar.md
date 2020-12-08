@@ -29,8 +29,6 @@
 * [Development Division](https://github.com/bounswe/bounswe2020group8/wiki/Development-Division)
 * [RAM](https://github.com/bounswe/bounswe2020group8/wiki/RAM)
 * [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
-* [Milestone 1 - Deliverables](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Deliverables)
-* [Milestone 2](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M2-Group8.pdf)
 </p>
 
 
@@ -113,3 +111,5 @@
 
 \- **CMPE 352 Milestone Reports** \-
 * [Milestone Report 1](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M1-Group8.pdf)
+* [Milestone 1 - Deliverables](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Deliverables)
+* [Milestone 2](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M2-Group8.pdf)
