@@ -246,3 +246,47 @@ Mehmet is 43 years old. He is a cook, who worked for various kitchens and restau
 1. Registered users shall be able to login with their e-mail and password. (Requirement 1.1.1.5)
 1. A customer shall accept the system to store the password, the email, and the phone of the user to sign up. (Requirement 1.1.1.8)
 1. Customers or vendors shall be able to select "Forgot your password" when they have forgotten their password and select their new password. (Requirement 1.1.1.12)
+
+
+
+# Scenario 6
+
+## Kerim Genç (Vendor)
+
+<img align="right" width="375" height="211" src="https://i4.hurimg.com/i/hurriyet/75/750x422/5f3d1d85c9de3d2e948a9753.gif">
+
+### Persona
+Kerim is 25 years old. He is a business manager of a Teknosa store. He had signup to Carousel before but did not place any products before. The store he manages just received new Apple Watch Series 5 products with white and black colors. In the pandemic conditions, he decides to try selling these new products online from the Carousel app.
+
+### Preconditions
+* He is a vendor user, he has already signed up.
+
+### Actions
+
+1. He opens the website with a wrong URL http://www.carousel.ml/logggin
+1. He clicks Login on the Header.
+1. He clicks Add Product on the side profile menu.
+1. He clicks Create Main Product at the bottom.
+1. He enters the form and submits.
+1. He finds his newly added Main Product from the table and clicks List Child Products.
+1. He clicks Create a New Product From This Main Product.
+1. He fills up the form for Apple Watch Series 5 with white color.
+1. He clicks submit.
+1. He again finds his newly added Main Product from the table and clicks List Child Products.
+1. He clicks Create a New Product From This Main Product.
+1. He fills up the form for Apple Watch Series 5 with black color.
+1. He clicks submit.
+1. MEANWHILE, admin checks these products requests and accepts them.
+1. He(Kerim) signs out in order to look for his products.
+1. He searches for "watch".
+1. He clicks on Apple Watch from the search results.
+1. He sees both of the products he added on the product page.
+
+
+### Acceptance Criteria
+1. Registered users shall be able to login with their e-mail and password. (Requirement 1.1.1.5 )
+1. Vendors shall be able to request to create, update or delete the page of products from admins.(Requirement1.1.3.3 )
+1. Admins shall be able to confirm if a product information is editted by the vendors(Requirement 1.1.13.6 )
+1. Users shall be able to choose to search for products or vendors.(Requirement 1.1.4.1  )
+1. The system shall hold product information on the product's page.(Requirement 1.2.6.1 )
+1. The system shall have pictures of products. (Requirement 1.1.4.1)
