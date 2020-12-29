@@ -253,7 +253,7 @@ Mehmet is 43 years old. He is a cook, who worked for various kitchens and restau
 
 ## Kerim Genç (Vendor)
 
-<img align="right" width="375" height="211" src="https://i4.hurimg.com/i/hurriyet/75/750x422/5f3d1d85c9de3d2e948a9753.gif">
+<img align="right" width="375" height="211" src="https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2020/12/25/thumbs_b_c_f4ce95bb053b4c81094502d22d3b3de1.jpg">
 
 ### Persona
 Kerim is 25 years old. He is a business manager of a Teknosa store. He had signup to Carousel before but did not place any products before. The store he manages just received new Apple Watch Series 5 products with white and black colors. In the pandemic conditions, he decides to try selling these new products online from the Carousel app.
