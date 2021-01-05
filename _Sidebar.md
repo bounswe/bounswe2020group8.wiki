@@ -84,6 +84,7 @@
 \- **CMPE 451 Meetings** \-
 * [Meeting #11 (07.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2311)
 * [Meeting #12 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
+* [Meeting #13 (03.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2313-(03.01.2021))
 * [Customer Meeting #2 (30.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Customer-Meeting-%232)
 
 \- **CMPE 451 Backend Meetings** \-
