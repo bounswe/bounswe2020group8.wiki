@@ -27,8 +27,6 @@
 * [Project Plan (CMPE451)](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan-(CMPE451))
 * [Development Division](https://github.com/bounswe/bounswe2020group8/wiki/Development-Division)
 * [RAM](https://github.com/bounswe/bounswe2020group8/wiki/RAM)
-* [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
-* [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
 </p>
 
 
@@ -70,9 +68,6 @@
 * [Oğuzhan Özboyacı](https://github.com/bounswe/bounswe2020group8/wiki/O%C4%9Fuzhan-%C3%96ZBOYACI)
 * [Ömer Topuz](https://github.com/bounswe/bounswe2020group8/wiki/Ömer-Topuz)
 
-
-
-
 <p align="center">
 :page_with_curl: <b>Meeting Notes</b>
 </p>
@@ -81,6 +76,10 @@
 
 \- **Meeting Notes Template** \-
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-Notes-Template)
+
+\- **CMPE 451 Milestone Reports** \-
+* [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
+* [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
 
 \- **CMPE 451 Meetings** \-
 * [Meeting #11 (07.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2311)
