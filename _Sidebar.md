@@ -28,6 +28,7 @@
 * [Development Division](https://github.com/bounswe/bounswe2020group8/wiki/Development-Division)
 * [RAM](https://github.com/bounswe/bounswe2020group8/wiki/RAM)
 * [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
+* [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
 </p>
 
 
