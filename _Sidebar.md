@@ -7,11 +7,9 @@
 
 ***
 
-
-
-
 <p align="center">
 :computer: <b>Project</b>
+</p>
 
 ---
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
@@ -28,9 +26,7 @@
 * [Development Division](https://github.com/bounswe/bounswe2020group8/wiki/Development-Division)
 * [Project Divisions & Tools](https://github.com/bounswe/bounswe2020group8/wiki/Project-Divisions-&-Tools)
 * [Branch Naming Convention](https://github.com/bounswe/bounswe2020group8/wiki/Branch-Naming-Convention)
-</p>
-
-
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-Notes-Template)
 
 
 
@@ -62,31 +58,39 @@
 * [Ömer Topuz](https://github.com/bounswe/bounswe2020group8/wiki/Ömer-Topuz)
 
 <p align="center">
+:page_with_curl: <b>Milestones</b>
+</p>
+
+---
+\- **CMPE451** \-
+* [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
+* [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
+
+\- **CMPE 352** \-
+* [Milestone Report 1](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M1-Group8.pdf)
+* [Milestone 1 - Deliverables](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Deliverables)
+* [Milestone 2](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M2-Group8.pdf)
+
+
+<p align="center">
 :page_with_curl: <b>Meeting Notes</b>
 </p>
 
 ---
 
-\- **Meeting Notes Template** \-
-* [Meeting Notes Template](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-Notes-Template)
-
-\- **CMPE 451 Milestones** \-
-* [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
-* [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
-
 \- **CMPE 451 Meetings** \-
-* [Meeting #15 (12.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2314)
-* [Meeting #14 (03.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2313)
+* [Meeting #15 (12.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2315)
+* [Meeting #14 (03.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2314)
 * [Customer Meeting #2 (30.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Customer-Meeting-%232)
-* [Meeting #13 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
-* [Meeting #12 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
+* [Meeting #13 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2313)
+* [Meeting #12 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
 * [Meeting #11 (07.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2311)
 
-    \- **CMPE 451 Backend Meetings** \-
+    \- **Backend Meetings** \-
     * [Meeting #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Backend-Meeting-%232)
 
 
-    \- **CMPE 451 Meeting Recordings** \-
+    \- **Meeting Recordings** \-
     * [Meeting #12 (27.10.2020)](https://drive.google.com/drive/folders/1rwnPaIMPOwvxiNv22aaitS5thyctyCsR?usp=sharing)
 
 \- **CMPE 352 Meetings** \-
@@ -102,10 +106,6 @@
 * [Meeting #9 (30.04.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%239)
 * [Meeting #10 (07.05.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2310)
 
-\- **CMPE 352 Milestone Reports** \-
-* [Milestone Report 1](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M1-Group8.pdf)
-* [Milestone 1 - Deliverables](https://github.com/bounswe/bounswe2020group8/wiki/Milestone-1-Deliverables)
-* [Milestone 2](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M2-Group8.pdf)
 
 \- **CMPE 352 Project Plan** \-
 * [Project Plan](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan)
