@@ -62,10 +62,12 @@ Attendees
 ## Android
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
-| 1 | Recommendation System | Nursima Kaya |  |  |
-| 2 | Messaging | Onur Enginer |  |  |
-| 3 | Vendor Profile | Göksu Başer |  |  |
-| 4 | Vendor Order | Nazım Berke Metin |  |  |
-| 5 | Connecting comment and rating to the backend | Onur Enginer |  |  |
-| 6 | Testing | Everyone |  |  |
+| 1 | List backend connection | Onur Enginer | Waiting Backend |  |
+| 2 | Comment and rating backend connection | Onur Enginer | Waiting Backend |  |
+| 3 | Recommendation System | Nursima Kaya | 20.01.2021 23.59 |  |
+| 4 | Messaging | Onur Enginer | 23.01.2021 23.59 |  |
+| 5 | Vendor Profile | Göksu Başer | 20.01.2021 23.59 |  |
+| 6 | Vendor Order | Nazım Berke Metin | 20.01.2021 23.59 |  |
+| 7 | Writing Tests | Everyone | 22.01.2021 23.59 |  |
+| 8 | Testing and Debugging | Everyone | 24.01.2021 23.59 |  |
 
