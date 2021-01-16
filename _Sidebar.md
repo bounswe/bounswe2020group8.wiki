@@ -7,6 +7,13 @@
 
 ***
 
+
+
+
+<p align="center">
+:computer: <b>Project</b>
+
+---
 * [Communication Plan](https://github.com/bounswe/bounswe2020group8/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2020group8/wiki/Requirements)
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2020group8/wiki/User-Scenarios-&-Mockups)
@@ -14,30 +21,16 @@
     * [Class Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Class-Diagram)
     * [Use Case Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Use-Case-Diagram)
     * [Sequence Diagram](https://github.com/bounswe/bounswe2020group8/wiki/Sequence-Diagrams)
-* [Questions and Answers](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
+* [Customer Q&A](https://github.com/bounswe/bounswe2020group8/wiki/Questions)
+* [Project Plan (CMPE451)](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan-(CMPE451))
+* [RAM](https://github.com/bounswe/bounswe2020group8/wiki/RAM)
+
+* [Development Division](https://github.com/bounswe/bounswe2020group8/wiki/Development-Division)
 * [Project Divisions & Tools](https://github.com/bounswe/bounswe2020group8/wiki/Project-Divisions-&-Tools)
 * [Branch Naming Convention](https://github.com/bounswe/bounswe2020group8/wiki/Branch-Naming-Convention)
-
-
-<p align="center">
-:computer: <b>Project Plan</b>
-
----
-
-* [Project Plan (CMPE451)](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan-(CMPE451))
-* [Development Division](https://github.com/bounswe/bounswe2020group8/wiki/Development-Division)
-* [RAM](https://github.com/bounswe/bounswe2020group8/wiki/RAM)
 </p>
 
 
-<p align="center">
-:mag: <b>Research</b>
-</p>
-
----
-
-* [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
-* [Use Case Research](https://github.com/bounswe/bounswe2020group8/wiki/About-Use-Case-Diagram-and-Examples)
 
 
 
@@ -77,24 +70,24 @@
 \- **Meeting Notes Template** \-
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-Notes-Template)
 
-\- **CMPE 451 Milestone Reports** \-
+\- **CMPE 451 Milestones** \-
 * [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
 * [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
 
 \- **CMPE 451 Meetings** \-
-* [Meeting #11 (07.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2311)
-* [Meeting #12 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
-* [Meeting #13 (03.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2313-(03.01.2021))
+* [Meeting #15 (12.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2314)
+* [Meeting #14 (03.01.2021)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2313)
 * [Customer Meeting #2 (30.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Customer-Meeting-%232)
+* [Meeting #13 (28.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2312)
+* [Meeting #12 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
+* [Meeting #11 (07.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%2311)
 
-\- **CMPE 451 Backend Meetings** \-
-* [Meeting #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Backend-Meeting-%232)
+    \- **CMPE 451 Backend Meetings** \-
+    * [Meeting #2 (17.11.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Backend-Meeting-%232)
 
-\- **CMPE 451 Lab Meetings** \-
-* [Lab Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group8/wiki/27.10.2020-Lab-Meeting-Notes)
 
-\- **CMPE 451 Meeting Recordings** \-
-* [Meeting #12 (27.10.2020)](https://drive.google.com/drive/folders/1rwnPaIMPOwvxiNv22aaitS5thyctyCsR?usp=sharing)
+    \- **CMPE 451 Meeting Recordings** \-
+    * [Meeting #12 (27.10.2020)](https://drive.google.com/drive/folders/1rwnPaIMPOwvxiNv22aaitS5thyctyCsR?usp=sharing)
 
 \- **CMPE 352 Meetings** \-
 * [Meeting #1 (14.02.2020)](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-%231)
@@ -116,3 +109,12 @@
 
 \- **CMPE 352 Project Plan** \-
 * [Project Plan](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan)
+
+<p align="center">
+:mag: <b>Research</b>
+</p>
+
+---
+
+* [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
+* [Use Case Research](https://github.com/bounswe/bounswe2020group8/wiki/About-Use-Case-Diagram-and-Examples)
