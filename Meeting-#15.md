@@ -46,9 +46,9 @@ Attendees
 ## Backend
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
-| 1 | Doc. Split/Add doc. | Muhammet Tayyip Yazıcı |  | |
+| 1 | Doc. Split/Add doc. | Muhammet Tayyip Yazıcı | 15.01.2021 23.59 | 14.01.2021 23.59 |
 | 2 | Activity Streams | Özgürcan Öztaş |  |  |
-| 3 | Recommendation System | Muhammet Tayyip Yazıcı |  |  |
+| 3 | Recommendation System | Muhammet Tayyip Yazıcı | 22.01.2021 23.59 |  |
 | 4 | Notifications | Özgürcan Öztaş |  |  |
 | 4 | Messaging | Özgürcan Öztaş |  |  |
 | 5 | Testing | Backend |  |  |
