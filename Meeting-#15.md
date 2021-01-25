@@ -56,8 +56,9 @@ Attendees
 ## Frontend
 | Action No | Action Name | Responsible | Deadline | Completion Time |
 | :-------: | ----------- | ----------- | :------: | :-------------: |
-
-
+| 1 | Vendor order page & change status | Öncel Keleş |  |  |
+| 2 | Guest purchase flow & order track | Öncel Keleş |  |  |
+| 3 | Testing | Öncel Keleş |  |  |
 
 ## Android
 | Action No | Action Name | Responsible | Deadline | Completion Time |
