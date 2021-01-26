@@ -290,3 +290,47 @@ Kerim is 25 years old. He is a business manager of a Teknosa store. He had signu
 1. Users shall be able to choose to search for products or vendors.(Requirement 1.1.4.1  )
 1. The system shall hold product information on the product's page.(Requirement 1.2.6.1 )
 1. The system shall have pictures of products. (Requirement 1.1.4.1)
+
+
+# Scenario 7
+
+## Fikret Caliskan (Vendor)
+
+### Persona
+Fikret is 49 years old. He is married, and he wants to buy a gift to his wife, since the valentines day is getting closer. But one issue is that, both his wife and he use the same account for shopping. Since she might see the gift that he bought, if he uses their account, he decides to purchase the gift as an guest user.
+
+### Preconditions
+* He has an account.
+* He is not logged in.
+
+### Actions
+
+1. He enters the website.
+1. He adds an product to cart.
+1. He purchases the product as a guest user.
+1. He logs in.
+1. He puts a product to his watchlist
+1. MEANWHILE, vendor makes a discount on the product.
+1. He sees the notification for product discount.
+1. He adds the discounted product to his cart.
+1. He goes to his active orders.
+1. He sends a message to vendor.
+
+
+### Acceptance Criteria
+1. Registered users shall be able to login with their e-mail and password. (Requirement 1.1.1.5 )
+1. Vendors shall be able to request to create, update or delete the page of products from admins.(Requirement1.1.3.3 )
+1. Admins shall be able to confirm if a product information is editted by the vendors(Requirement 1.1.13.6 )
+1. Customers and guests shall be able to add products to their shopping cart.(Requirement 1.1.5.1)
+1. Customers are provided with one list namely "Watchlist" and one list namely "Favlist" by default and Requirements (1.1.6.1) is not applicable to these two lists.(Requirements 1.1.6.3)
+1. Registered users shall have an Orders Page where all the active/inactive orders are listed.(Requirements 1.1.7.1)
+1. Guests who previously placed an order shall be able to enter to the Order Details Page by providing their Order Tracking Number.(Requirements 1.1.7.2)
+1. All users shall be to see Order Details on the Order Details Page.(Requirements 1.1.7.3)
+1. Customers and guests shall be able to purchase the products in their shopping carts.(Requirements 1.1.8.1)
+1. Guests shall log in, or provide an e-mail address to proceed to payment.(Requirements 1.1.8.2)
+1. Customers shall be able to choose to get notifications concerning one product or any product in their watchlists, for certain events:
+Price of the product goes below a threshold (Requirements 1.1.10.1.1)
+1. Vendors and admins shall be able to communicate via messaging anytime.(Requirements 1.1.12.1)
+1. Admins shall be able to confirm if a product information is editted by the vendors. (Requirements 1.1.13.6)
+
+
