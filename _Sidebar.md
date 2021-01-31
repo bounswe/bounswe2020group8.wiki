@@ -29,6 +29,15 @@
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2020group8/wiki/Meeting-Notes-Template)
 
 
+---
+<p align="center">
+:phone: <b>User Manuals</b>
+</p>
+
+
+\- **User Manuals** \-
+* [Web User Manual](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/Web_User_Manual.pdf)
+* [Android App User Manual]()
 
 
 ---
