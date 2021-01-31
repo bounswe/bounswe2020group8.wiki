@@ -35,7 +35,7 @@
 </p>
 
 * [Web User Manual](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/Web_User_Manual.pdf)
-* [Android App User Manual]()
+* [Android App User Manual](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/User_Manual_Android.pdf)
 
 
 ---
