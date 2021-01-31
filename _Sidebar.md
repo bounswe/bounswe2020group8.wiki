@@ -31,7 +31,7 @@
 
 ---
 <p align="center">
-:phone: <b>User Manuals</b>
+📜  <b>User Manuals</b>
 </p>
 
 
