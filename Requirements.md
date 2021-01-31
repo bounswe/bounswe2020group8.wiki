@@ -103,13 +103,14 @@
 #### 1.1.8 Purchase
 * **1.1.8.1** Customers and guests shall be able to purchase the products in their shopping carts.
 * **1.1.8.2** Guests shall log in, or provide an e-mail address to proceed to payment.
-* **1.1.8.3** Customers who have chosen credit/debit cards shall either provide card information or use a saved one in case there is any.
-* **1.1.8.4** Guests who have chosen credit/debit cards shall provide card information.
-* **1.1.8.5** Customers shall either enter a new address or use a saved one.
-* **1.1.8.6** Guests shall enter an address.
-* **1.1.8.7** Customers and guests shall receive an Order Tracking Number upon payment.
-* **1.1.8.8** Customers and guests shall receive an e-mail about the details of the order.
-* **1.1.8.9** Customers and guests shall be able to allow the system to store the card information of him/her after he/she made a purchase.
+* **1.1.8.3** Customers and guests shall choose between those payment methods: credit or debit card.
+* **1.1.8.4** Customers who have chosen credit/debit cards shall either provide card information or use a saved one in case there is any.
+* **1.1.8.5** Guests who have chosen credit/debit cards shall provide card information.
+* **1.1.8.6** Customers shall either enter a new address or use a saved one.
+* **1.1.8.7** Guests shall enter an address.
+* **1.1.8.8** Customers and guests shall receive an Order Tracking Number upon payment.
+* **1.1.8.9** Customers and guests shall receive an e-mail about the details of the order.
+* **1.1.8.10** Customers and guests shall be able to allow the system to store the card information of him/her after he/she made a purchase.
 
 #### 1.1.9 Comment and Rate
 * **1.1.9.1** Customers shall be able to comment on or rate the products they bought.
