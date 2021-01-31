@@ -30,11 +30,13 @@
 
 
 
+
+---
 <p align="center">
 :phone: <b>Group Members</b>
 </p>
 
----
+
 \- **Current Members** \-
 * [Afra Arslan](https://github.com/bounswe/bounswe2020group8/wiki/Afra-Arslan)
 * [Burak Berk Özer](https://github.com/bounswe/bounswe2020group8/wiki/Burak-Berk-Özer)
