@@ -59,11 +59,13 @@
 * [Oğuzhan Özboyacı](https://github.com/bounswe/bounswe2020group8/wiki/O%C4%9Fuzhan-%C3%96ZBOYACI)
 * [Ömer Topuz](https://github.com/bounswe/bounswe2020group8/wiki/Ömer-Topuz)
 
+
+---
 <p align="center">
 :page_with_curl: <b>Milestones</b>
 </p>
 
----
+
 \- **CMPE451** \-
 * [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
 * [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
@@ -74,11 +76,12 @@
 * [Milestone 2](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M2-Group8.pdf)
 
 
+
+---
 <p align="center">
 :page_with_curl: <b>Meeting Notes</b>
 </p>
 
----
 
 \- **CMPE 451 Meetings** \-
 
@@ -114,11 +117,12 @@
 \- **CMPE 352 Project Plan** \-
 * [Project Plan](https://github.com/bounswe/bounswe2020group8/wiki/Project-Plan)
 
+
+
+---
 <p align="center">
 :mag: <b>Research</b>
 </p>
-
----
 
 * [Repository Examples](https://github.com/bounswe/bounswe2020group8/wiki/Repository-Examples)
 * [Use Case Research](https://github.com/bounswe/bounswe2020group8/wiki/About-Use-Case-Diagram-and-Examples)
