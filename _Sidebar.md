@@ -76,6 +76,7 @@
 \- **CMPE451** \-
 * [Milestone 1 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone1.pdf)
 * [Milestone 2 - Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_Milestone2.pdf)
+* [Final Report](https://github.com/bounswe/bounswe2020group8/blob/development/deliverables/CmpE451_MilestoneFinal%20(2).pdf)
 
 \- **CMPE 352** \-
 * [Milestone Report 1](https://github.com/bounswe/bounswe2020group8/blob/master/deliverables/M1-Group8.pdf)
